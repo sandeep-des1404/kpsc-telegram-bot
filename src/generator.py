@@ -16,16 +16,34 @@ def client():
     return _client
 
 
+FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash",
+                   "gemini-3.5-flash", "gemini-3.1-flash-lite",
+                   "gemma-4-26b-a4b-it"]
+
+
 def _json(prompt):
-    resp = client().models.generate_content(
-        model=config.GEMINI_MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.6,
-        ),
-    )
-    return json.loads(resp.text)
+    models = [config.GEMINI_MODEL] + [m for m in FALLBACK_MODELS
+                                      if m != config.GEMINI_MODEL]
+    last_err = None
+    for model in models:
+        try:
+            resp = client().models.generate_content(
+                model=model,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.6,
+                    http_options=types.HttpOptions(
+                        timeout=45000,
+                        retry_options=types.HttpRetryOptions(attempts=1),
+                    ),
+                ),
+            )
+            return json.loads(resp.text)
+        except Exception as e:
+            print(f"[gemini] {model} failed: {str(e)[:120]}")
+            last_err = e
+    raise last_err
 
 
 STYLE = """You are the editor of a Kannada Telegram channel for KPSC/KAS/PSI/FDA exam aspirants.

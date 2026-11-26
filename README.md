@@ -77,4 +77,4 @@ set DRY_RUN=1 && python -m src.main deepdive   # prints instead of posting
 - **Sources**: edit `FEEDS` in `src/sources.py`.
 - **Topics**: edit `NOTABLE_DAYS` in `src/sources.py`.
 - **Style/language**: edit `STYLE` prompt in `src/generator.py`.
-- **Model**: set repo variable `GEMINI_MODEL` (default `gemini-2.5-flash`).
+- **Model**: set repo variable `GEMINI_MODEL` (default `gemini-3.8-flash`).

@@ -14,7 +14,7 @@ CHANNEL_ID = os.environ.get("CHANNEL_ID") or "@spardha_sandesha"
 CHANNEL_USERNAME = (os.environ.get("CHANNEL_USERNAME") or "spardha_sandesha").lstrip("@")
 CHANNEL_NAME = os.environ.get("CHANNEL_NAME") or "Spardha Sandesha 🎯📩"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY_KPSC", "")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 
 STATE_DIR = os.path.join(os.path.dirname(__file__), "..", "state")
