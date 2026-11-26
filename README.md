@@ -30,10 +30,11 @@ Indian Express, PIB. Content written by Gemini in Kannada.
 4. **Push this folder to a private GitHub repo.**
 5. **Add repo secrets** — Settings → Secrets and variables → Actions:
    - `TELEGRAM_BOT_TOKEN` — from BotFather
-   - `CHANNEL_ID` — `@yourchannelname`
-   - `CHANNEL_USERNAME` — `yourchannelname` (no @, used for post links)
-   - `CHANNEL_NAME` — your channel's display name (e.g. `KPSC Monk`)
    - `GEMINI_API_KEY` — from AI Studio
+
+   (`CHANNEL_ID`, `CHANNEL_USERNAME`, `CHANNEL_NAME` default to
+   `@spardha_sandesha` / `Spardha Sandesha` in `src/config.py` — override
+   with secrets only if you rename the channel.)
 6. **Test** — Actions tab → "KPSC channel bot" → Run workflow → mode `quiz`.
    A quiz poll should land in your channel within a minute.
 
