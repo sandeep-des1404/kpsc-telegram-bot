@@ -1,6 +1,15 @@
 import os
 
-BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+# load .env locally (GitHub Actions injects real secrets instead)
+_env = os.path.join(os.path.dirname(__file__), "..", ".env")
+if os.path.exists(_env):
+    for line in open(_env, encoding="utf-8"):
+        line = line.strip()
+        if line and "=" in line and not line.startswith("#"):
+            k, _, v = line.partition("=")
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+BOT_TOKEN = os.environ.get("TELEGRAM_KPSC_BOT_TOKEN", "")
 CHANNEL_ID = os.environ.get("CHANNEL_ID") or "@spardha_sandesha"
 CHANNEL_USERNAME = (os.environ.get("CHANNEL_USERNAME") or "spardha_sandesha").lstrip("@")
 CHANNEL_NAME = os.environ.get("CHANNEL_NAME") or "Spardha Sandesha 🎯📩"

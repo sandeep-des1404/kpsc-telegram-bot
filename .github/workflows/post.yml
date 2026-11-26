@@ -73,7 +73,7 @@ jobs:
 
       - name: Run bot
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_KPSC_BOT_TOKEN: ${{ secrets.TELEGRAM_KPSC_BOT_TOKEN }}
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           CHANNEL_USERNAME: ${{ secrets.CHANNEL_USERNAME }}
           CHANNEL_NAME: ${{ secrets.CHANNEL_NAME }}

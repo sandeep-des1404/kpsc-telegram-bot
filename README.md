@@ -29,7 +29,7 @@ Indian Express, PIB. Content written by Gemini in Kannada.
 3. **Gemini API key** — free at https://aistudio.google.com/apikey
 4. **Push this folder to a private GitHub repo.**
 5. **Add repo secrets** — Settings → Secrets and variables → Actions:
-   - `TELEGRAM_BOT_TOKEN` — from BotFather
+   - `TELEGRAM_KPSC_BOT_TOKEN` — from BotFather
    - `GEMINI_API_KEY` — from AI Studio
 
    (`CHANNEL_ID`, `CHANNEL_USERNAME`, `CHANNEL_NAME` default to
@@ -57,7 +57,8 @@ That's it — the schedule takes over from there.
 ```bash
 pip install -r requirements.txt
 playwright install chromium
-set TELEGRAM_BOT_TOKEN=... & set CHANNEL_ID=@yourchannel & set CHANNEL_USERNAME=yourchannel & set GEMINI_API_KEY=...
+set TELEGRAM_KPSC_BOT_TOKEN=... & set GEMINI_API_KEY=...
+rem (or put both in a .env file — it's loaded automatically and gitignored)
 python -m src.main quiz        # posts for real
 set DRY_RUN=1 && python -m src.main deepdive   # prints instead of posting
 ```
