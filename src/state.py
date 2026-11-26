@@ -1,0 +1,61 @@
+"""Persistent state committed back to the repo by the workflow."""
+import datetime
+import json
+import os
+
+from . import config
+
+
+def _load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return default
+
+
+def _save(path, data):
+    os.makedirs(config.STATE_DIR, exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def load_seen():
+    return set(_load(config.SEEN_PATH, {"urls": []}).get("urls", []))
+
+
+def mark_seen(url):
+    seen = _load(config.SEEN_PATH, {"urls": []})
+    urls = seen.get("urls", [])
+    urls.append(url)
+    _save(config.SEEN_PATH, {"urls": urls[-3000:]})
+
+
+def load_index():
+    return _load(config.INDEX_PATH, {"posts": []})
+
+
+def add_post(msg_id, kind, title_en, title_kn, tags):
+    idx = load_index()
+    link = f"https://t.me/{config.CHANNEL_USERNAME}/{msg_id}" if config.CHANNEL_USERNAME else ""
+    idx["posts"].append({
+        "id": msg_id, "ts": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "type": kind, "title_en": title_en, "title_kn": title_kn,
+        "tags": tags, "link": link,
+    })
+    _save(config.INDEX_PATH, {"posts": idx["posts"][-1500:]})
+
+
+def related_posts(tags, n=6, exclude_id=None):
+    idx = load_index()
+    posts = [p for p in idx["posts"] if p.get("link") and p.get("id") != exclude_id]
+    def score(p):
+        return len(set(tags) & set(p.get("tags", [])))
+    scored = sorted(posts, key=lambda p: (score(p), p["ts"]), reverse=True)
+    related = [p for p in scored if score(p) > 0][:n]
+    if len(related) < n:  # pad with most recent
+        recent = [p for p in posts if p not in related][-n:]
+        related += [p for p in recent if p not in related][: n - len(related)]
+    return related[:n]

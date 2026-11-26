@@ -1,0 +1,138 @@
+"""Gemini-powered Kannada content generation in the STUDY MONK post style."""
+import json
+
+from google import genai
+from google.genai import types
+
+from . import config
+
+_client = None
+
+
+def client():
+    global _client
+    if _client is None:
+        _client = genai.Client(api_key=config.GEMINI_API_KEY)
+    return _client
+
+
+def _json(prompt):
+    resp = client().models.generate_content(
+        model=config.GEMINI_MODEL,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.6,
+        ),
+    )
+    return json.loads(resp.text)
+
+
+STYLE = """You are the editor of a Kannada Telegram channel for KPSC/KAS/PSI/FDA exam aspirants.
+
+POST STYLE RULES (follow exactly):
+- Write in Kannada only. Keep proper nouns, schemes, missions, institutions and technical
+  terms in English inside brackets, e.g. ಸಂವಿಧಾನದ ವಿಧಿ 217 (Article 217).
+- Bullets must be short, fact-dense and exam-relevant: names, dates, numbers, places,
+  ranks, articles of the Constitution, organisations.
+- Tone: crisp, factual, serious. No opinions, no speculation, no filler.
+- Return ONLY the JSON object requested. No markdown.
+"""
+
+
+def pick_best_story(candidates):
+    """Choose the single most exam-relevant story from candidates."""
+    listing = "\n".join(f"{i}. {c['title']} ({c['source']})" for i, c in enumerate(candidates))
+    res = _json(
+        STYLE + f"""
+Pick the ONE story most useful for a Karnataka competitive-exam aspirant
+(prefer polity, judiciary, science-tech, Karnataka news, appointments, awards,
+sports records, economy, environment — in that order).
+
+Stories:
+{listing}
+
+Return JSON: {{"index": <int>, "tags": [<3-6 English topic tags like "polity","science-tech","karnataka","sports","awards","appointment","judiciary","defence","economy","environment","international","books">]}}"""
+    )
+    i = res.get("index", 0)
+    if not (0 <= i < len(candidates)):
+        i = 0
+    candidates[i]["tags"] = res.get("tags", [])
+    return candidates[i]
+
+
+def generate_deepdive(article):
+    """Full STUDY MONK deep-dive post for an article."""
+    return _json(
+        STYLE + f"""
+Create a Kannada deep-dive post for this news article, in this exact JSON shape:
+{{
+  "headline_en": "<short English headline of the story, ending with '.....!!!!!'>",
+  "section": "<emoji + Kannada section header matching the beat, e.g. '🏏 ಕ್ರೀಡಾ ಸುದ್ದಿಗಳು', '🔬 ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ', '⚖️ ನೇಮಕಾತಿಗಳು', '🏆 ಪ್ರಶಸ್ತಿ ಮತ್ತು ಗೌರವಗಳು', '📜 ಸಂವಿಧಾನ ಮತ್ತು ರಾಜಕೀಯ', '🛡️ ರಕ್ಷಣೆ', '💰 ಆರ್ಥಿಕತೆ', '🌿 ಪರಿಸರ', '🌍 ಅಂತರರಾಷ್ಟ್ರೀಯ', '🟨🟥 ಕರ್ನಾಟಕ'>",
+  "bullets": ["4-7 Kannada bullet facts from THIS article"],
+  "monk_view": ["2-4 Kannada bullets of CONNECTED static GK an aspirant must know: related Constitutional articles, similar past events, related missions/schemes/awards, previous holders of the post — NOT repeating the bullets"],
+  "title_kn": "<4-8 word Kannada title used in cross-link lists>"
+}}
+
+Article title: {article['title']}
+Source: {article['source']}
+
+Article text:
+{article.get('text') or article.get('summary') or article['title']}"""
+    )
+
+
+def generate_quiz(tags_hint=None):
+    topic = f" related to {', '.join(tags_hint)}" if tags_hint else ""
+    return _json(
+        STYLE + f"""
+Create ONE KPSC/KAS prelims-style multiple choice question in Kannada{topic},
+current-affairs or static-GK flavour, exactly this JSON:
+{{
+  "question": "<Kannada question, 1-2 lines>",
+  "options": ["<option A>", "<option B>", "<option C>", "<option D>"],
+  "correct": <0-3>,
+  "explanation": "<2-3 line Kannada explanation with the key fact>",
+  "title_kn": "<short Kannada topic label>",
+  "tags": [<English topic tags>]
+}}"""
+    )
+
+
+def generate_editorial(article):
+    return _json(
+        STYLE + f"""
+Summarise this newspaper editorial for essay-writing prep, exactly this JSON:
+{{
+  "headline_en": "<English editorial headline, ending with '.....!!!!!'>",
+  "section": "✍️ ಸಂಪಾದಕೀಯ ಸಾರಾಂಶ",
+  "bullets": ["4-6 Kannada bullets capturing the editorial's argument, data points and examples"],
+  "essay_points": ["2-4 Kannada bullets: angles/quotes/concepts usable in KAS mains essays — themes like federalism, governance, environment, social justice"],
+  "title_kn": "<short Kannada title>",
+  "tags": [<English topic tags>]
+}}
+
+Editorial: {article['title']}
+Source: {article['source']}
+
+Text:
+{article.get('text') or article.get('summary') or article['title']}"""
+    )
+
+
+def generate_day_post(observance_en, observance_kn, facts):
+    return _json(
+        STYLE + f"""
+Create a Kannada post about today's observance: {observance_en} ({observance_kn}).
+Known facts: {facts}. Add the CURRENT year's official theme if you know it;
+if unsure, omit the theme rather than guessing.
+
+Exactly this JSON:
+{{
+  "headline_en": "<English observance name, ending with '.....!!!!!'>",
+  "section": "📅 ದಿನಾಚರಣೆ ಮತ್ತು ವಿಷಯ",
+  "bullets": ["4-6 Kannada bullets: date, history, UN resolution/organisation, related persons/events, theme if known"],
+  "title_kn": "<short Kannada title>",
+  "tags": ["days"]
+}}"""
+    )
