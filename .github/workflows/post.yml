@@ -77,7 +77,7 @@ jobs:
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
           CHANNEL_USERNAME: ${{ secrets.CHANNEL_USERNAME }}
           CHANNEL_NAME: ${{ secrets.CHANNEL_NAME }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_KPSC: ${{ secrets.GEMINI_API_KEY_KPSC }}
         run: python -m src.main "${{ steps.mode.outputs.mode }}"
 
       - name: Commit state
