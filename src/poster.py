@@ -60,7 +60,7 @@ def assemble_deepdive(post, source_url):
         lines.append("")
     mv = post.get("monk_view") or []
     if mv:
-        lines.append("Monk View 👁️🕵️")
+        lines.append("Sandesha View 👁️�")
         lines.append("")
         for b in mv:
             lines.append(f"✅ {b}")
@@ -82,7 +82,7 @@ def assemble_editorial(post, source_url):
 
 
 def assemble_crosslink(channel_name, related):
-    lines = [f"{channel_name} 🎯🧘", "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!", ""]
+    lines = [channel_name, "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!", ""]
     for p in related:
         title = p.get("title_kn") or p.get("title_en") or "ಈ ಸುದ್ದಿ"
         lines.append(f"📍 {title}:- {p['link']}")

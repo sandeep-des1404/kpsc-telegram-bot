@@ -1,1 +1,13 @@
-{"posts": []}
+{
+ "posts": [
+  {
+   "id": 2,
+   "ts": "2026-11-26T11:52:00+00:00",
+   "type": "welcome",
+   "title_en": "Welcome to Spardha Sandesha",
+   "title_kn": "ಸ್ಪರ್ಧಾ ಸಂದೇಶಕ್ಕೆ ಸ್ವಾಗತ",
+   "tags": ["intro"],
+   "link": "https://t.me/spardha_sandesha/2"
+  }
+ ]
+}

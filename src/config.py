@@ -3,7 +3,7 @@ import os
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 CHANNEL_ID = os.environ.get("CHANNEL_ID") or "@spardha_sandesha"
 CHANNEL_USERNAME = (os.environ.get("CHANNEL_USERNAME") or "spardha_sandesha").lstrip("@")
-CHANNEL_NAME = os.environ.get("CHANNEL_NAME") or "Spardha Sandesha 🎯🧘"
+CHANNEL_NAME = os.environ.get("CHANNEL_NAME") or "Spardha Sandesha 🎯📩"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
