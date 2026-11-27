@@ -1,7 +1,8 @@
 """Orchestrator. Modes: deepdive | quiz | editorial | day | crosslink | auto."""
+import datetime
 import sys
 
-from . import config, generator, poster, screenshot, sources, state
+from . import config, generator, mailer, poster, screenshot, sources, state
 
 
 def _story_pipeline(article, gen_fn, assemble_fn, kind):
@@ -85,9 +86,66 @@ def do_crosslink():
         poster.send_message(poster.assemble_crosslink(config.CHANNEL_NAME, related))
 
 
+def do_ypost():
+    """Email today's YouTube community post draft to the admin."""
+    quiz = generator.generate_quiz()
+
+    seen = state.load_seen()
+    cands = sources.fetch_candidates(seen)
+    article = generator.pick_best_story(cands) if cands else None
+    shot = None
+    story_block = ""
+    if article:
+        article["text"] = sources.extract_article_text(article["url"])
+        post = generator.generate_deepdive(article)
+        shot = screenshot.snap_article(article["url"])
+        bullets = "\n".join(f"✅ {b}" for b in post["bullets"][:4])
+        story_block = f"""==========================================
+OPTION B: IMAGE POST  (attach post-image.png)
+==========================================
+
+{post['headline_en']}
+
+{post['section']}
+
+{bullets}
+
+👉 ಪೂರ್ಣ ವಿವರ: {article['url']}
+
+📌 ದೈನಂದಿನ ರಸಪ್ರಶ್ನೆ ಮತ್ತು ಸುದ್ದಿಗಳಿಗಾಗಿ Telegram:
+https://t.me/spardha_sandesha
+"""
+        state.mark_seen(article["url"])
+
+    letters = "ABCD"
+    opts = "\n".join(f"{letters[i]}) {o}" for i, o in enumerate(quiz["options"][:4]))
+    correct = letters[quiz["correct"]]
+    body = f"""YouTube Community post draft - {datetime.date.today():%d %b %Y}
+
+==========================================
+OPTION A: COMMUNITY POLL  (highest engagement)
+==========================================
+In YouTube Studio -> Community -> create Poll, paste:
+
+QUESTION:
+{quiz['question']}
+
+OPTIONS:
+{opts}
+
+(mark option {correct} if your poll type supports a correct answer)
+
+EXPLANATION (for comments / follow-up post):
+{quiz.get('explanation','')}
+
+{story_block}"""
+
+    mailer.send_draft("YT community post draft", body, shot)
+
+
 MODES = {
     "deepdive": do_deepdive, "editorial": do_editorial, "quiz": do_quiz,
-    "day": do_day, "crosslink": do_crosslink,
+    "day": do_day, "crosslink": do_crosslink, "ypost": do_ypost,
 }
 
 

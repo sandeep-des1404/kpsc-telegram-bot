@@ -6,6 +6,7 @@ on:
     - cron: '15 1 * * *'   # 06:45 IST - notable-day post (only if a day matches)
     - cron: '45 1 * * *'   # 07:15 IST - morning quiz
     - cron: '15 3 * * *'   # 08:45 IST - deep dive
+    - cron: '30 3 * * *'   # 09:00 IST - email YouTube community draft
     - cron: '45 4 * * *'   # 10:15 IST - deep dive
     - cron: '15 6 * * *'   # 11:45 IST - editorial digest
     - cron: '0 7 * * *'    # 12:30 IST - cross-link recap
@@ -23,7 +24,7 @@ on:
         description: 'Post mode'
         required: true
         type: choice
-        options: [deepdive, quiz, editorial, day, crosslink]
+        options: [deepdive, quiz, editorial, day, crosslink, ypost]
         default: deepdive
 
 permissions:
@@ -62,6 +63,7 @@ jobs:
             case "${{ github.event.schedule }}" in
               '15 1 * * *')  MODE=day ;;
               '45 1 * * *')  MODE=quiz ;;
+              '30 3 * * *')  MODE=ypost ;;
               '15 6 * * *')  MODE=editorial ;;
               '0 7 * * *')   MODE=crosslink ;;
               '45 10 * * *') MODE=quiz ;;
@@ -80,6 +82,9 @@ jobs:
           CHANNEL_USERNAME: ${{ secrets.CHANNEL_USERNAME }}
           CHANNEL_NAME: ${{ secrets.CHANNEL_NAME }}
           GEMINI_API_KEY_KPSC: ${{ secrets.GEMINI_API_KEY_KPSC }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         run: python -m src.main "${{ steps.mode.outputs.mode }}"
 
       - name: Commit state
