@@ -347,6 +347,38 @@
     "title_kn": "ಭಾರತೀಯ ನೌಕಾಪಡೆಗೆ ಹಸ್ತಾಂತರಗೊಂಡ ಐಎನ್‌ಎಸ್ ವಿಂಧ್ಯಗಿರಿ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2342771"
+  },
+  {
+   "id": 30,
+   "ts": "2026-11-27T16:01:49.105676+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯ ಅಡಿಯಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ (Supreme Court) ತನ್ನದೇ ಆದ ತೀರ್ಪ",
+   "title_kn": "ಭಾರತೀಯ ನ್ಯಾಯಾಂಗ ವ್ಯವಸ್ಥೆ",
+   "tags": [
+    "Polity",
+    "Supreme Court",
+    "KAS",
+    "Indian Constitution"
+   ],
+   "link": "https://t.me/spardha_sandesha/30",
+   "data": {
+    "question": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯ ಅಡಿಯಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ (Supreme Court) ತನ್ನದೇ ಆದ ತೀರ್ಪುಗಳನ್ನು ಮರುಪರಿಶೀಲಿಸುವ ಅಧಿಕಾರವನ್ನು ಹೊಂದಿದೆ?",
+    "options": [
+     "ವಿಧಿ 129 (Article 129)",
+     "ವಿಧಿ 137 (Article 137)",
+     "ವಿಧಿ 141 (Article 141)",
+     "ವಿಧಿ 143 (Article 143)"
+    ],
+    "correct": 1,
+    "explanation": "ಸಂವಿಧಾನದ ವಿಧಿ 137 (Article 137) ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ಗೆ ತಾನು ನೀಡಿದ ತೀರ್ಪು ಅಥವಾ ಆದೇಶಗಳನ್ನು ಮರುಪರಿಶೀಲಿಸುವ (Review) ಅಧಿಕಾರವನ್ನು ನೀಡುತ್ತದೆ. ಇದು ನ್ಯಾಯಾಂಗದ ತಪ್ಪುಗಳನ್ನು ಸರಿಪಡಿಸಲು ಇರುವ ಪ್ರಮುಖ ಅವಕಾಶವಾಗಿದೆ.",
+    "title_kn": "ಭಾರತೀಯ ನ್ಯಾಯಾಂಗ ವ್ಯವಸ್ಥೆ",
+    "tags": [
+     "Polity",
+     "Supreme Court",
+     "KAS",
+     "Indian Constitution"
+    ]
+   }
   }
  ]
 }
