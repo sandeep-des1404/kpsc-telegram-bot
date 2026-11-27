@@ -149,9 +149,37 @@ through the day - polls get the best engagement.
     mailer.send_draft(f"YT community kit - {yesterday:%d %b}", body, images)
 
 
+# IST posting slots -> mode. Used by `auto` mode (external scheduler pings
+# workflow_dispatch every ~30 min; the bot resolves what is due right now).
+SLOTS = [
+    (6, 45, "day"), (7, 15, "quiz"), (8, 45, "deepdive"), (9, 0, "ypost"),
+    (10, 15, "deepdive"), (11, 45, "editorial"), (12, 30, "crosslink"),
+    (13, 15, "deepdive"), (14, 45, "deepdive"), (16, 15, "quiz"),
+    (17, 45, "deepdive"), (19, 15, "crosslink"), (20, 15, "deepdive"),
+    (21, 30, "quiz"), (22, 15, "deepdive"),
+]
+AUTO_WINDOW_MIN = 40  # slot is due if it started within this many minutes
+
+
+def do_auto():
+    ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    now = datetime.datetime.now(ist)
+    due = None
+    for h, m, mode in SLOTS:
+        slot = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if 0 <= (now - slot).total_seconds() / 60 <= AUTO_WINDOW_MIN:
+            due = mode  # latest due slot wins
+    if not due:
+        print(f"[auto] {now:%H:%M} IST - no due slot")
+        return
+    print(f"[auto] {now:%H:%M} IST - running {due}")
+    MODES[due]()
+
+
 MODES = {
     "deepdive": do_deepdive, "editorial": do_editorial, "quiz": do_quiz,
     "day": do_day, "crosslink": do_crosslink, "ypost": do_ypost,
+    "auto": do_auto,
 }
 
 

@@ -1,31 +1,17 @@
 name: KPSC channel bot
 
+# Triggered by workflow_dispatch only. Scheduling is external:
+# cron-job.org calls the dispatches API every 30 min with {"mode":"auto"}
+# and the bot resolves the IST slot itself (see SLOTS in src/main.py).
 on:
-  schedule:
-    # All times UTC. IST = UTC + 5:30
-    - cron: '15 1 * * *'   # 06:45 IST - notable-day post (only if a day matches)
-    - cron: '45 1 * * *'   # 07:15 IST - morning quiz
-    - cron: '15 3 * * *'   # 08:45 IST - deep dive
-    - cron: '30 3 * * *'   # 09:00 IST - email YouTube community draft
-    - cron: '45 4 * * *'   # 10:15 IST - deep dive
-    - cron: '15 6 * * *'   # 11:45 IST - editorial digest
-    - cron: '0 7 * * *'    # 12:30 IST - cross-link recap
-    - cron: '45 7 * * *'   # 13:15 IST - deep dive
-    - cron: '15 9 * * *'   # 14:45 IST - deep dive
-    - cron: '45 10 * * *'  # 16:15 IST - afternoon quiz
-    - cron: '15 12 * * *'  # 17:45 IST - deep dive
-    - cron: '45 13 * * *'  # 19:15 IST - standalone cross-link recap
-    - cron: '45 14 * * *'  # 20:15 IST - deep dive
-    - cron: '0 16 * * *'   # 21:30 IST - evening quiz
-    - cron: '45 16 * * *'  # 22:15 IST - deep dive
   workflow_dispatch:
     inputs:
       mode:
         description: 'Post mode'
-        required: true
+        required: false
         type: choice
-        options: [deepdive, quiz, editorial, day, crosslink, ypost]
-        default: deepdive
+        options: [auto, deepdive, quiz, editorial, day, crosslink, ypost]
+        default: auto
 
 permissions:
   contents: write
@@ -55,26 +41,6 @@ jobs:
       - name: Install Chromium for screenshots
         run: playwright install --with-deps chromium
 
-      - name: Pick mode
-        id: mode
-        run: |
-          MODE="${{ inputs.mode || '' }}"
-          if [ -z "$MODE" ]; then
-            case "${{ github.event.schedule }}" in
-              '15 1 * * *')  MODE=day ;;
-              '45 1 * * *')  MODE=quiz ;;
-              '30 3 * * *')  MODE=ypost ;;
-              '15 6 * * *')  MODE=editorial ;;
-              '0 7 * * *')   MODE=crosslink ;;
-              '45 10 * * *') MODE=quiz ;;
-              '45 13 * * *') MODE=crosslink ;;
-              '0 16 * * *')  MODE=quiz ;;
-              *)             MODE=deepdive ;;
-            esac
-          fi
-          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
-          echo "Running mode: $MODE"
-
       - name: Run bot
         env:
           TELEGRAM_KPSC_BOT_TOKEN: ${{ secrets.TELEGRAM_KPSC_BOT_TOKEN }}
@@ -82,10 +48,11 @@ jobs:
           CHANNEL_USERNAME: ${{ secrets.CHANNEL_USERNAME }}
           CHANNEL_NAME: ${{ secrets.CHANNEL_NAME }}
           GEMINI_API_KEY_KPSC: ${{ secrets.GEMINI_API_KEY_KPSC }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python -m src.main "${{ steps.mode.outputs.mode }}"
+        run: python -m src.main "${{ inputs.mode || 'auto' }}"
 
       - name: Commit state
         if: always()
