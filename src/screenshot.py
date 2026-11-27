@@ -10,7 +10,7 @@ HIDE_CSS = """
 [class*='advert'], [id*='advert'], .ad-container, .ad-slot, .adunit,
 .adsbygoogle, [class*='ad-wrapper'], [id*='google_ads'], iframe[src*='ads'],
 [id*='onetrust'], [class*='consent'], [class*='cookie'], [role='dialog'],
-.modal, [class*='paywall'], [class*='subscribe-banner'], [class*='epaper-banner'],
+.modal, [class*='paywall']:not(body), [class*='subscribe-banner'], [class*='epaper-banner'],
 [class*='ad-label'], [class*='sponsor']
 { display: none !important; }
 """
@@ -121,9 +121,12 @@ def snap_article(url, headline=None):
                 if hb:
                     top = max(0, hb["y"] - 10)
                     bottom = top + 850  # fallback: headline + dek + hero
+                    right = hb["x"] + hb["width"] + 12
                     if hero and hero["y"] > top:
                         bottom = hero["y"] + hero["height"] + 10
-                    clip = {"x": 0, "y": top, "width": 1000,
+                        right = max(right, hero["x"] + hero["width"] + 12)
+                    clip = {"x": 0, "y": top,
+                            "width": min(1000, max(640, right)),
                             "height": min(1100, max(320, bottom - top))}
             page.screenshot(path=path, clip=clip)
             browser.close()
