@@ -29,10 +29,8 @@ def do_deepdive():
         return
     article = generator.pick_best_story(cands)
     article["text"] = sources.extract_article_text(article["url"])
-    post = _story_pipeline(article, generator.generate_deepdive,
-                           poster.assemble_deepdive, "deepdive")
-    if post:
-        _maybe_crosslink(post)
+    _story_pipeline(article, generator.generate_deepdive,
+                    poster.assemble_deepdive, "deepdive")
 
 
 def do_editorial():
@@ -74,7 +72,6 @@ def do_day():
     if res:
         state.add_post(res["message_id"], "day", post["headline_en"],
                        post.get("title_kn", obs[0]), post.get("tags", ["days"]))
-        _maybe_crosslink(post)
 
 
 def do_crosslink():
@@ -85,13 +82,6 @@ def do_crosslink():
         return
     related = state.related_posts(latest.get("tags", []), exclude_id=latest["id"])
     if related:
-        poster.send_message(poster.assemble_crosslink(config.CHANNEL_NAME, related))
-
-
-def _maybe_crosslink(post):
-    """After a deep-dive/day post, send the 'ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ' link list."""
-    related = state.related_posts(post.get("tags", []), n=6)
-    if len(related) >= 3:
         poster.send_message(poster.assemble_crosslink(config.CHANNEL_NAME, related))
 
 

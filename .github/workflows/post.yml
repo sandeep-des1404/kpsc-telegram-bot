@@ -8,6 +8,7 @@ on:
     - cron: '15 3 * * *'   # 08:45 IST - deep dive
     - cron: '45 4 * * *'   # 10:15 IST - deep dive
     - cron: '15 6 * * *'   # 11:45 IST - editorial digest
+    - cron: '0 7 * * *'    # 12:30 IST - cross-link recap
     - cron: '45 7 * * *'   # 13:15 IST - deep dive
     - cron: '15 9 * * *'   # 14:45 IST - deep dive
     - cron: '45 10 * * *'  # 16:15 IST - afternoon quiz
@@ -62,6 +63,7 @@ jobs:
               '15 1 * * *')  MODE=day ;;
               '45 1 * * *')  MODE=quiz ;;
               '15 6 * * *')  MODE=editorial ;;
+              '0 7 * * *')   MODE=crosslink ;;
               '45 10 * * *') MODE=quiz ;;
               '45 13 * * *') MODE=crosslink ;;
               '0 16 * * *')  MODE=quiz ;;

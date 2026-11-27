@@ -12,8 +12,7 @@ on a schedule via GitHub Actions — no laptop or server needed.
 | 08:45 – 22:15 | 7 news "deep dives" — article screenshot + English headline + Kannada bullets + "ಇದನ್ನೂ ತಿಳಿಯಿರಿ 🤓" static GK + source link |
 | 11:45 | Editorial digest (essay-writing points) |
 | 16:15, 21:30 | Quiz polls |
-| 19:15 | Standalone cross-link recap |
-| after each deep dive | "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!" auto cross-link list to related old posts |
+| 12:30, 19:15 | "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!" cross-link recaps to related old posts |
 
 Sources: The Hindu (Karnataka, National, Sci-Tech, Sport, Opinion),
 Indian Express, PIB. Content written by Gemini in Kannada.
