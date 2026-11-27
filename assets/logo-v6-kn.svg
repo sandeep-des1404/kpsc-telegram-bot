@@ -1,0 +1,12 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="256" fill="#FFDE00"/>
+  <rect y="256" width="512" height="256" fill="#E32219"/>
+  <g transform="translate(256,168) scale(0.52) translate(-256,-256)">
+    <circle cx="256" cy="256" r="178" fill="none" stroke="#1a1a2e" stroke-width="18" opacity="0.4"/>
+    <circle cx="256" cy="256" r="126" fill="none" stroke="#1a1a2e" stroke-width="18" opacity="0.65"/>
+    <path d="M 392 118 L 118 262 L 236 276 L 268 394 Z" fill="#1a1a2e"/>
+    <path d="M 392 118 L 236 276" stroke="#FFDE00" stroke-width="9"/>
+  </g>
+  <text x="256" y="352" text-anchor="middle" font-family="'Nirmala UI','Noto Sans Kannada',sans-serif"
+        font-weight="bold" font-size="54" fill="#ffffff">ಸ್ಪರ್ಧಾ ಸಂದೇಶ</text>
+</svg>
