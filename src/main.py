@@ -165,16 +165,21 @@ AUTO_WINDOW_MIN = 40  # slot is due if it started within this many minutes
 def do_auto():
     ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
     now = datetime.datetime.now(ist)
-    due = None
+    due = due_key = None
     for h, m, mode in SLOTS:
         slot = now.replace(hour=h, minute=m, second=0, microsecond=0)
         if 0 <= (now - slot).total_seconds() / 60 <= AUTO_WINDOW_MIN:
             due = mode  # latest due slot wins
+            due_key = f"{now.date()} {h:02d}:{m:02d} {mode}"
     if not due:
         print(f"[auto] {now:%H:%M} IST - no due slot")
         return
+    if state.slot_done(due_key):
+        print(f"[auto] {now:%H:%M} IST - slot {due_key} already ran")
+        return
     print(f"[auto] {now:%H:%M} IST - running {due}")
     MODES[due]()
+    state.mark_slot(due_key)
 
 
 MODES = {

@@ -53,6 +53,20 @@ def add_post(msg_id, kind, title_en, title_kn, tags, data=None, source_url=None)
     _save(config.INDEX_PATH, {"posts": idx["posts"][-1500:]})
 
 
+def _slots_path():
+    return os.path.join(config.STATE_DIR, "slots.json")
+
+
+def slot_done(key):
+    return key in _load(_slots_path(), {"done": []}).get("done", [])
+
+
+def mark_slot(key):
+    done = _load(_slots_path(), {"done": []}).get("done", [])
+    done.append(key)
+    _save(_slots_path(), {"done": done[-100:]})
+
+
 def posts_on(date):
     """Posts published on a given local (IST) date, sorted by time."""
     idx = load_index()
