@@ -9,7 +9,8 @@ def _story_pipeline(article, gen_fn, assemble_fn, kind):
     print(f"[post] {kind}: {article.get('title', '')[:80]}")
     post = gen_fn(article)
     body = assemble_fn(post, article["url"])
-    shot = screenshot.snap_article(article["url"])
+    shot = screenshot.snap_article(article["url"],
+                                   post.get("headline_en") or article["title"])
     if shot:
         poster.send_photo(shot)
     res = poster.send_message(body)
@@ -127,7 +128,7 @@ def do_ypost():
         img_names = []
         if p["type"] in ("deepdive", "editorial") and p.get("source_url") \
                 and len(images) < 6:
-            shot = screenshot.snap_article(p["source_url"])
+            shot = screenshot.snap_article(p["source_url"], p.get("title_en"))
             if shot:
                 images.append((shot, f"post-image-{len(images)+1}.png"))
                 img_names = [images[-1][1]]

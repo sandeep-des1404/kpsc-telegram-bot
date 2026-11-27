@@ -1,5 +1,7 @@
 """Article header screenshot via headless Chromium (Playwright)."""
+import html
 import os
+from urllib.parse import urlparse
 
 from . import config
 
@@ -13,8 +15,58 @@ HIDE_CSS = """
 { display: none !important; }
 """
 
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 
-def snap_article(url):
+# govt/news CDNs serve these when they dislike datacenter traffic
+BLOCK_MARKERS = ("access denied", "don't have permission",
+                 "you don't have permission", "request blocked",
+                 "403 forbidden", "error 403", "attention required",
+                 "are you a robot", "cf-error", "reference #")
+
+CARD_HTML = """<!doctype html><html><body style="margin:0">
+<div style="width:980px;height:560px;background:#0d1b3e;box-sizing:border-box;
+font-family:'Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;
+justify-content:center;padding:64px;border-bottom:14px solid #ff0000;
+border-top:14px solid #ffd400">
+<div style="font-size:16px;letter-spacing:3px;color:#ffd400;opacity:.85">{source}</div>
+<div style="font-size:42px;font-weight:800;line-height:1.25;color:#ffffff;margin-top:20px">{headline}</div>
+<div style="margin-top:48px;font-size:22px;color:#ffd400;font-weight:700">ಸ್ಪರ್ಧಾ ಸಂದೇಶ 🎯📩</div>
+</div></body></html>"""
+
+
+def _new_page(p):
+    browser = p.chromium.launch(
+        args=["--disable-blink-features=AutomationControlled"])
+    ctx = browser.new_context(user_agent=UA, locale="en-IN",
+                              viewport={"width": 1000, "height": 1200},
+                              device_scale_factor=1.4)
+    return browser, ctx.new_page()
+
+
+def _blocked(page):
+    try:
+        hay = (page.title() or "").lower()
+        hay += page.evaluate(
+            "document.body ? document.body.innerText.slice(0, 1500) : ''").lower()
+    except Exception:
+        return True
+    return any(m in hay for m in BLOCK_MARKERS)
+
+
+def _snap_card(page, headline, url, path):
+    """Fallback branded card when the site blocks the headless browser."""
+    host = urlparse(url).hostname or "News"
+    host = host.replace("www.", "")
+    page.set_viewport_size({"width": 980, "height": 560})
+    page.set_content(CARD_HTML.format(source=html.escape(host.upper()),
+                                      headline=html.escape(headline)))
+    page.wait_for_timeout(300)
+    page.screenshot(path=path)
+    return path
+
+
+def snap_article(url, headline=None):
     """Screenshot headline + hero image of an article. Returns path or None."""
     try:
         from playwright.sync_api import sync_playwright
@@ -24,11 +76,22 @@ def snap_article(url):
     path = os.path.join(config.TMP_DIR, "shot.png")
     try:
         with sync_playwright() as p:
-            browser = p.chromium.launch()
-            page = browser.new_page(viewport={"width": 1000, "height": 1200},
-                                    device_scale_factor=1.4)
-            page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            browser, page = _new_page(p)
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            except Exception as e:
+                print(f"[screenshot] goto failed {url}: {e}")
+                _snap_card(page, headline or url, url, path)
+                browser.close()
+                return path
             page.wait_for_timeout(2500)
+
+            if _blocked(page):
+                print(f"[screenshot] blocked by {url} - branded card instead")
+                _snap_card(page, headline or url, url, path)
+                browser.close()
+                return path
+
             try:
                 page.add_style_tag(content=HIDE_CSS)
             except Exception:
