@@ -37,15 +37,32 @@ def load_index():
     return _load(config.INDEX_PATH, {"posts": []})
 
 
-def add_post(msg_id, kind, title_en, title_kn, tags):
+def add_post(msg_id, kind, title_en, title_kn, tags, data=None, source_url=None):
     idx = load_index()
     link = f"https://t.me/{config.CHANNEL_USERNAME}/{msg_id}" if config.CHANNEL_USERNAME else ""
-    idx["posts"].append({
+    entry = {
         "id": msg_id, "ts": datetime.datetime.now(datetime.timezone.utc).isoformat(),
         "type": kind, "title_en": title_en, "title_kn": title_kn,
         "tags": tags, "link": link,
-    })
+    }
+    if data:
+        entry["data"] = data
+    if source_url:
+        entry["source_url"] = source_url
+    idx["posts"].append(entry)
     _save(config.INDEX_PATH, {"posts": idx["posts"][-1500:]})
+
+
+def posts_on(date):
+    """Posts published on a given local (IST) date, sorted by time."""
+    idx = load_index()
+    out = []
+    for p in idx["posts"]:
+        ts = datetime.datetime.fromisoformat(p["ts"])
+        ist = ts.astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30)))
+        if ist.date() == date:
+            out.append(p)
+    return sorted(out, key=lambda p: p["ts"])
 
 
 def related_posts(tags, n=6, exclude_id=None):

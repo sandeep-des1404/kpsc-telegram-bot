@@ -17,7 +17,8 @@ def _story_pipeline(article, gen_fn, assemble_fn, kind):
         state.add_post(res["message_id"], kind,
                        post.get("headline_en", article["title"]),
                        post.get("title_kn", article["title"]),
-                       post.get("tags") or article.get("tags", []))
+                       post.get("tags") or article.get("tags", []),
+                       data=post, source_url=article["url"])
         state.mark_seen(article["url"])
     return post
 
@@ -56,7 +57,8 @@ def do_quiz():
     res = poster.send_quiz(quiz)
     if res:
         state.add_post(res["message_id"], "quiz", quiz["question"][:80],
-                       quiz.get("title_kn", "ರಸಪ್ರಶ್ನೆ"), quiz.get("tags", []))
+                       quiz.get("title_kn", "ರಸಪ್ರಶ್ನೆ"), quiz.get("tags", []),
+                       data=quiz)
 
 
 def do_day():
@@ -72,7 +74,8 @@ def do_day():
     res = poster.send_message(body)
     if res:
         state.add_post(res["message_id"], "day", post["headline_en"],
-                       post.get("title_kn", obs[0]), post.get("tags", ["days"]))
+                       post.get("title_kn", obs[0]), post.get("tags", ["days"]),
+                       data=post)
 
 
 def do_crosslink():
@@ -86,61 +89,64 @@ def do_crosslink():
         poster.send_message(poster.assemble_crosslink(config.CHANNEL_NAME, related))
 
 
-def do_ypost():
-    """Email today's YouTube community post draft to the admin."""
-    quiz = generator.generate_quiz()
-
-    seen = state.load_seen()
-    cands = sources.fetch_candidates(seen)
-    article = generator.pick_best_story(cands) if cands else None
-    shot = None
-    story_block = ""
-    if article:
-        article["text"] = sources.extract_article_text(article["url"])
-        post = generator.generate_deepdive(article)
-        shot = screenshot.snap_article(article["url"])
-        bullets = "\n".join(f"✅ {b}" for b in post["bullets"][:4])
-        story_block = f"""==========================================
-OPTION B: IMAGE POST  (attach post-image.png)
-==========================================
-
-{post['headline_en']}
-
-{post['section']}
-
-{bullets}
-
-👉 ಪೂರ್ಣ ವಿವರ: {article['url']}
-
-📌 ದೈನಂದಿನ ರಸಪ್ರಶ್ನೆ ಮತ್ತು ಸುದ್ದಿಗಳಿಗಾಗಿ Telegram:
-https://t.me/spardha_sandesha
-"""
-        state.mark_seen(article["url"])
-
+def _ypost_block(p, img_names):
+    """Format one indexed post as a YouTube community draft block."""
+    d = p.get("data") or {}
     letters = "ABCD"
-    opts = "\n".join(f"{letters[i]}) {o}" for i, o in enumerate(quiz["options"][:4]))
-    correct = letters[quiz["correct"]]
-    body = f"""YouTube Community post draft - {datetime.date.today():%d %b %Y}
+    cta = ("\n📌 ದೈನಂದಿನ ರಸಪ್ರಶ್ನೆ ಮತ್ತು ಸುದ್ದಿಗಳಿಗಾಗಿ Telegram:\n"
+           "https://t.me/spardha_sandesha\n")
+    if p["type"] == "quiz" and d:
+        opts = "\n".join(f"{letters[i]}) {o}" for i, o in enumerate(d["options"][:4]))
+        return ("POLL\n----\nQUESTION:\n" + d["question"] +
+                "\n\nOPTIONS:\n" + opts +
+                f"\n\n(correct: option {letters[d['correct']]})" +
+                "\n\nEXPLANATION (for comments):\n" + d.get("explanation", "") + "\n")
+    if p["type"] in ("deepdive", "day", "editorial") and d:
+        bullets = "\n".join(f"✅ {b}" for b in d.get("bullets", []))
+        extra = d.get("monk_view") or d.get("essay_points") or []
+        extra = ("\n\nಇನ್ನಷ್ಟು ಅಂಶಗಳು:\n" +
+                 "\n".join(f"✅ {b}" for b in extra)) if extra else ""
+        img = f"\n[attach {img_names[-1]}]\n" if img_names else ""
+        return (f"IMAGE POST{img}\n----------\n" + d.get("headline_en", p["title_en"]) +
+                "\n\n" + d.get("section", "") + "\n\n" + bullets + extra +
+                "\n\n👉 Source: " + (p.get("source_url") or "") + cta)
+    return f"POST (see {p.get('link','')}): {p['title_en']}\n"
 
-==========================================
-OPTION A: COMMUNITY POLL  (highest engagement)
-==========================================
-In YouTube Studio -> Community -> create Poll, paste:
 
-QUESTION:
-{quiz['question']}
+def do_ypost():
+    """Email YESTERDAY's posts as a YouTube community posting kit."""
+    ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    yesterday = (datetime.datetime.now(ist) - datetime.timedelta(days=1)).date()
+    posts = [p for p in state.posts_on(yesterday) if p["type"] != "crosslink"]
+    if not posts:
+        print(f"[ypost] no posts on {yesterday}")
+        return
 
-OPTIONS:
-{opts}
+    blocks, images = [], []
+    for p in posts:
+        img_names = []
+        if p["type"] in ("deepdive", "editorial") and p.get("source_url") \
+                and len(images) < 6:
+            shot = screenshot.snap_article(p["source_url"])
+            if shot:
+                images.append((shot, f"post-image-{len(images)+1}.png"))
+                img_names = [images[-1][1]]
+        blocks.append(_ypost_block(p, img_names))
 
-(mark option {correct} if your poll type supports a correct answer)
+    quizzes = [b for b, p in zip(blocks, posts) if p["type"] == "quiz"]
+    stories = [b for b, p in zip(blocks, posts) if p["type"] != "quiz"]
 
-EXPLANATION (for comments / follow-up post):
-{quiz.get('explanation','')}
+    body = f"""YouTube community kit - {yesterday:%d %b %Y} ({len(quizzes)} polls + {len(stories)} posts)
 
-{story_block}"""
+HOW TO USE: each block below is one YouTube community post. Spread them
+through the day - polls get the best engagement.
 
-    mailer.send_draft("YT community post draft", body, shot)
+"""
+    body += "\n\n".join(quizzes)
+    body += "\n\n" + "=" * 42 + "\n\n"
+    body += "\n\n".join(stories)
+
+    mailer.send_draft(f"YT community kit - {yesterday:%d %b}", body, images)
 
 
 MODES = {
