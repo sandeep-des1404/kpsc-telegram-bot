@@ -249,6 +249,38 @@
     "title_kn": "ಚಂದ್ರಯಾನ-5/LUPEX ರೋವರ್ ಪ್ರೊಟೊಟೈಪ್ ಅನಾವರಣ"
    },
    "source_url": "https://www.thehindu.com/sci-tech/science/prototype-of-chandrayaan-5lupex-rover-unveiled/article71746762.ece"
+  },
+  {
+   "id": 23,
+   "ts": "2026-11-27T11:01:49.982140+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ (Supreme Court) ನ್ಯಾಯಾಧೀಶರ ನೇಮಕಾತಿಯ ಕುರಿತು ಸಂವಿಧಾನದ ಯಾವ",
+   "title_kn": "ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ",
+   "tags": [
+    "Polity",
+    "Supreme Court",
+    "KPSC",
+    "Constitution"
+   ],
+   "link": "https://t.me/spardha_sandesha/23",
+   "data": {
+    "question": "ಭಾರತದ ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ (Supreme Court) ನ್ಯಾಯಾಧೀಶರ ನೇಮಕಾತಿಯ ಕುರಿತು ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ತಿಳಿಸುತ್ತದೆ?",
+    "options": [
+     "ವಿಧಿ 124 (Article 124)",
+     "ವಿಧಿ 217 (Article 217)",
+     "ವಿಧಿ 143 (Article 143)",
+     "ವಿಧಿ 129 (Article 129)"
+    ],
+    "correct": 0,
+    "explanation": "ಸಂವಿಧಾನದ ವಿಧಿ 124(2)ರ ಅಡಿಯಲ್ಲಿ ರಾಷ್ಟ್ರಪತಿಗಳು ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯದ ನ್ಯಾಯಾಧೀಶರನ್ನು ನೇಮಿಸುತ್ತಾರೆ. ಕೊಲಿಜಿಯಂ ವ್ಯವಸ್ಥೆಯ (Collegium System) ಶಿಫಾರಸಿನ ಮೇರೆಗೆ ಈ ನೇಮಕಾತಿ ನಡೆಯುತ್ತದೆ.",
+    "title_kn": "ಸರ್ವೋಚ್ಚ ನ್ಯಾಯಾಲಯ",
+    "tags": [
+     "Polity",
+     "Supreme Court",
+     "KPSC",
+     "Constitution"
+    ]
+   }
   }
  ]
 }
