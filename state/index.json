@@ -379,6 +379,36 @@
      "Indian Constitution"
     ]
    }
+  },
+  {
+   "id": 33,
+   "ts": "2026-11-28T02:01:41.471219+00:00",
+   "type": "quiz",
+   "title_en": "ಕರ್ನಾಟಕ ರಾಜ್ಯದ 'ಗೃಹ ಲಕ್ಷ್ಮಿ' (Gruha Lakshmi) ಯೋಜನೆಯಡಿ ಅರ್ಹ ಮಹಿಳಾ ಯಜಮಾನಿಯರಿಗೆ ಪ್ರ",
+   "title_kn": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+   "tags": [
+    "Karnataka Government Schemes",
+    "Economy",
+    "Governance"
+   ],
+   "link": "https://t.me/spardha_sandesha/33",
+   "data": {
+    "question": "ಕರ್ನಾಟಕ ರಾಜ್ಯದ 'ಗೃಹ ಲಕ್ಷ್ಮಿ' (Gruha Lakshmi) ಯೋಜನೆಯಡಿ ಅರ್ಹ ಮಹಿಳಾ ಯಜಮಾನಿಯರಿಗೆ ಪ್ರತಿ ತಿಂಗಳು ನೀಡಲಾಗುವ ಆರ್ಥಿಕ ನೆರವು ಎಷ್ಟು?",
+    "options": [
+     "1,000 ರೂಪಾಯಿ",
+     "1,500 ರೂಪಾಯಿ",
+     "2,000 ರೂಪಾಯಿ",
+     "3,000 ರೂಪಾಯಿ"
+    ],
+    "correct": 2,
+    "explanation": "ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ಜಾರಿಗೊಳಿಸಿದ 'ಗೃಹ ಲಕ್ಷ್ಮಿ' (Gruha Lakshmi) ಯೋಜನೆಯು ರಾಜ್ಯದ ಅರ್ಹ ಕುಟುಂಬಗಳ ಮಹಿಳಾ ಯಜಮಾನಿಯರಿಗೆ ಪ್ರತಿ ತಿಂಗಳು 2,000 ರೂಪಾಯಿಗಳ ನೇರ ನಗದು ವರ್ಗಾವಣೆ (DBT) ಒದಗಿಸುತ್ತದೆ.",
+    "title_kn": "ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು",
+    "tags": [
+     "Karnataka Government Schemes",
+     "Economy",
+     "Governance"
+    ]
+   }
   }
  ]
 }
