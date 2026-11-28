@@ -58,23 +58,65 @@ POST STYLE RULES (follow exactly):
 """
 
 
+SYLLABUS = """
+KPSC KAS MAINS SYLLABUS DOMAINS — a story qualifies ONLY if its substance maps
+to one of these:
+
+1. POLITY & CONSTITUTION: Constitutional articles, Fundamental Rights, DPSP,
+   amendments, constitutional bodies (Election Commission, PSCs, Finance
+   Commission, CAG, Attorney General), centre-state relations, judiciary
+   verdicts of constitutional significance, panchayati raj, reservation policy,
+   legislature procedure, welfare commissions.
+2. GEOGRAPHY & ENVIRONMENT: India/Karnataka physiography, rivers, minerals,
+   climate, forests, wildlife, national parks, biodiversity, pollution control,
+   climate change, disasters and disaster management.
+3. ECONOMY & RURAL DEVELOPMENT: trade, industry, five-year-plan legacy,
+   agriculture schemes and price policy, irrigation, rural credit, food
+   security, poverty alleviation programmes, Karnataka economy and exports,
+   SEZ and regional development.
+4. SCIENCE & TECHNOLOGY: ISRO and space programmes, energy resources
+   (solar, nuclear, hydrogen), biotechnology, health programmes, diseases and
+   vaccines, ICT, e-governance.
+5. INTERNATIONAL RELATIONS: UN and specialised agencies (WHO, FAO, ILO),
+   IMF, World Bank, WTO, ASEAN, SAARC, G20, treaties and India's relations
+   with neighbours (substance of the agreement, not the diplomacy drama).
+6. SOCIETY & HISTORY: social reform movements, caste and gender issues,
+   Karnataka history, culture, heritage, archaeology, language and literature.
+7. MISCELLANY: national awards and honours, appointments to constitutional or
+   statutory posts, major sports records, notable books/authors, notable days.
+
+HARD REJECT — never pick a story whose substance is:
+- party politics: protests, rallies, bandhs, dharnas, defections, alliance
+  talks, election campaigning, minister/CM statements, visits and meetings
+- exam administration: KPSC/KEA/UPSC/SSC result lists, cutoffs, rank lists,
+  hall tickets, exam schedules, vacancy counts
+- crime, accidents, FIRs, arrests, routine court procedure with no
+  constitutional or policy angle
+- entertainment, celebrity, lifestyle, routine weather
+
+TEST: the post must teach exam-usable knowledge. If the story's only claim to
+relevance is "a politician said/did something", REJECT it — even when the
+underlying issue is important (e.g. a CM's protest threat over drought is a
+reject; a Finance Commission report ON drought funding qualifies).
+"""
+
+
 def pick_best_story(candidates):
     """Choose the single most exam-relevant story from candidates."""
     listing = "\n".join(f"{i}. {c['title']} ({c['source']})" for i, c in enumerate(candidates))
     res = _json(
-        STYLE + f"""
-Pick the ONE story most useful for a Karnataka competitive-exam aspirant
-(prefer polity, judiciary, science-tech, Karnataka news, appointments, awards,
-sports records, economy, environment — in that order).
+        STYLE + SYLLABUS + f"""
+From the stories below pick the ONE most useful for a KAS aspirant per the
+syllabus rules. If NONE qualifies, return {{"index": -1}}.
 
 Stories:
 {listing}
 
-Return JSON: {{"index": <int>, "tags": [<3-6 English topic tags like "polity","science-tech","karnataka","sports","awards","appointment","judiciary","defence","economy","environment","international","books">]}}"""
+Return JSON: {{"index": <int or -1>, "tags": [<3-6 English topic tags like "polity","science-tech","karnataka","sports","awards","appointment","judiciary","defence","economy","environment","international","books">]}}"""
     )
-    i = res.get("index", 0)
+    i = res.get("index", -1)
     if not (0 <= i < len(candidates)):
-        i = 0
+        return None
     candidates[i]["tags"] = res.get("tags", [])
     return candidates[i]
 
@@ -88,7 +130,7 @@ Create a Kannada deep-dive post for this news article, in this exact JSON shape:
   "headline_en": "<short English headline of the story, ending with '.....!!!!!'>",
   "section": "<emoji + Kannada section header matching the beat, e.g. '🏏 ಕ್ರೀಡಾ ಸುದ್ದಿಗಳು', '🔬 ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ', '⚖️ ನೇಮಕಾತಿಗಳು', '🏆 ಪ್ರಶಸ್ತಿ ಮತ್ತು ಗೌರವಗಳು', '📜 ಸಂವಿಧಾನ ಮತ್ತು ರಾಜಕೀಯ', '🛡️ ರಕ್ಷಣೆ', '💰 ಆರ್ಥಿಕತೆ', '🌿 ಪರಿಸರ', '🌍 ಅಂತರರಾಷ್ಟ್ರೀಯ', '🟨🟥 ಕರ್ನಾಟಕ'>",
   "bullets": ["4-7 Kannada bullet facts from THIS article"],
-  "monk_view": ["2-4 Kannada bullets of CONNECTED static GK an aspirant must know: related Constitutional articles, similar past events, related missions/schemes/awards, previous holders of the post — NOT repeating the bullets"],
+  "monk_view": ["2-4 Kannada bullets of CONNECTED static GK an aspirant must know, drawn from the KAS mains syllabus domains (related Constitutional articles, geography facts, missions/schemes/institutions, previous holders of the post) — NOT repeating the bullets"],
   "title_kn": "<4-8 word Kannada title used in cross-link lists>"
 }}
 
@@ -103,9 +145,10 @@ Article text:
 def generate_quiz(tags_hint=None):
     topic = f" related to {', '.join(tags_hint)}" if tags_hint else ""
     return _json(
-        STYLE + f"""
+        STYLE + SYLLABUS + f"""
 Create ONE KPSC/KAS prelims-style multiple choice question in Kannada{topic},
-current-affairs or static-GK flavour, exactly this JSON:
+drawn from the syllabus domains above (static GK or syllabus-linked current
+affairs — never party politics or exam-administration news), exactly this JSON:
 {{
   "question": "<Kannada question, 1-2 lines>",
   "options": ["<option A>", "<option B>", "<option C>", "<option D>"],
@@ -119,8 +162,8 @@ current-affairs or static-GK flavour, exactly this JSON:
 
 def generate_editorial(article):
     return _json(
-        STYLE + f"""
-Summarise this newspaper editorial for essay-writing prep, exactly this JSON:
+        STYLE + SYLLABUS + f"""
+Summarise this newspaper editorial for KAS essay-writing prep, exactly this JSON:
 {{
   "headline_en": "<English editorial headline, ending with '.....!!!!!'>",
   "section": "✍️ ಸಂಪಾದಕೀಯ ಸಾರಾಂಶ",

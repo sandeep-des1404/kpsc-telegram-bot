@@ -31,6 +31,9 @@ def do_deepdive():
     if not cands:
         return
     article = generator.pick_best_story(cands)
+    if not article:
+        print("[deepdive] no syllabus-relevant story - skipping")
+        return
     article["text"] = sources.extract_article_text(article["url"])
     _story_pipeline(article, generator.generate_deepdive,
                     poster.assemble_deepdive, "deepdive")
@@ -46,6 +49,9 @@ def do_editorial():
         print("[editorial] no fresh editorials")
         return
     article = generator.pick_best_story(cands)
+    if not article:
+        print("[editorial] no syllabus-relevant editorial - skipping")
+        return
     article["text"] = sources.extract_article_text(article["url"])
     _story_pipeline(article, generator.generate_editorial,
                     poster.assemble_editorial, "editorial")
