@@ -1162,6 +1162,36 @@
     "title_kn": "ಲೋಕಸಭಾ ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ: ಕೇಂದ್ರ ಸರ್ಕಾರದ ಸ್ಪಷ್ಟನೆ"
    },
    "source_url": "https://www.thehindu.com/news/national/karnataka/shobha-karandlaje-seeks-to-allay-fears-on-delimitation-womens-reservation/article71758295.ece"
+  },
+  {
+   "id": 79,
+   "ts": "2026-11-30T11:01:46.848354+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಯಾವ ನದಿ ವ್ಯವಸ್ಥೆಯು 'ರಿಫ್ಟ್ ವ್ಯಾಲಿ' (Rift Valley) ಮೂಲಕ ಹರಿಯುತ್ತದೆ?",
+   "title_kn": "ಭಾರತದ ಭೌಗೋಳಿಕ ಲಕ್ಷಣಗಳು",
+   "tags": [
+    "Geography",
+    "India Physiography",
+    "Rivers"
+   ],
+   "link": "https://t.me/spardha_sandesha/79",
+   "data": {
+    "question": "ಭಾರತದ ಯಾವ ನದಿ ವ್ಯವಸ್ಥೆಯು 'ರಿಫ್ಟ್ ವ್ಯಾಲಿ' (Rift Valley) ಮೂಲಕ ಹರಿಯುತ್ತದೆ?",
+    "options": [
+     "ಗಂಗಾ ನದಿ (Ganga River)",
+     "ಕೃಷ್ಣಾ ನದಿ (Krishna River)",
+     "ನರ್ಮದಾ ನದಿ (Narmada River)",
+     "ಮಹಾನದಿ (Mahanadi)"
+    ],
+    "correct": 2,
+    "explanation": "ನರ್ಮದಾ ನದಿಯು ವಿಂಧ್ಯ ಮತ್ತು ಸಾತ್ಪುರ ಪರ್ವತ ಶ್ರೇಣಿಗಳ ನಡುವೆ ಇರುವ ರಿಫ್ಟ್ ಕಣಿವೆಯ ಮೂಲಕ ಹರಿಯುತ್ತದೆ. ಇದು ಪಶ್ಚಿಮಕ್ಕೆ ಹರಿದು ಅರೇಬಿಯನ್ ಸಮುದ್ರವನ್ನು ಸೇರುವ ಭಾರತದ ಅತಿದೊಡ್ಡ ನದಿಯಾಗಿದೆ.",
+    "title_kn": "ಭಾರತದ ಭೌಗೋಳಿಕ ಲಕ್ಷಣಗಳು",
+    "tags": [
+     "Geography",
+     "India Physiography",
+     "Rivers"
+    ]
+   }
   }
  ]
 }
