@@ -1457,6 +1457,38 @@
     "title_kn": "ಹೋಮಿಯೋಪತಿ ಔಷಧಿ ನಿಯಮಗಳಲ್ಲಿ ಮಹತ್ವದ ತಿದ್ದುಪಡಿ ಪ್ರಸ್ತಾಪ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344162"
+  },
+  {
+   "id": 96,
+   "ts": "2026-12-01T11:01:46.845447+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯಪಾಲರಿಗೆ ಸುಗ್ರೀವಾಜ್ಞೆಗಳನ್ನು (Ordinances)",
+   "title_kn": "ರಾಜ್ಯಪಾಲರ ಸುಗ್ರೀವಾಜ್ಞೆ ಅಧಿಕಾರ",
+   "tags": [
+    "Polity",
+    "Constitution",
+    "Governor",
+    "Ordinance"
+   ],
+   "link": "https://t.me/spardha_sandesha/96",
+   "data": {
+    "question": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯಪಾಲರಿಗೆ ಸುಗ್ರೀವಾಜ್ಞೆಗಳನ್ನು (Ordinances) ಹೊರಡಿಸುವ ಅಧಿಕಾರವನ್ನು ನೀಡುತ್ತದೆ?",
+    "options": [
+     "ವಿಧಿ 123 (Article 123)",
+     "ವಿಧಿ 213 (Article 213)",
+     "ವಿಧಿ 200 (Article 200)",
+     "ವಿಧಿ 217 (Article 217)"
+    ],
+    "correct": 1,
+    "explanation": "ಭಾರತದ ಸಂವಿಧಾನದ ವಿಧಿ 213 (Article 213) ರಾಜ್ಯ ಶಾಸಕಾಂಗವು ಅಧಿವೇಶನದಲ್ಲಿ ಇಲ್ಲದಿದ್ದಾಗ ರಾಜ್ಯಪಾಲರಿಗೆ ಸುಗ್ರೀವಾಜ್ಞೆಗಳನ್ನು ಹೊರಡಿಸುವ ಅಧಿಕಾರವನ್ನು ನೀಡುತ್ತದೆ. ವಿಧಿ 123 (Article 123) ರಾಷ್ಟ್ರಪತಿಗಳ ಸುಗ್ರೀವಾಜ್ಞೆ ಹೊರಡಿಸುವ ಅಧಿಕಾರಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ.",
+    "title_kn": "ರಾಜ್ಯಪಾಲರ ಸುಗ್ರೀವಾಜ್ಞೆ ಅಧಿಕಾರ",
+    "tags": [
+     "Polity",
+     "Constitution",
+     "Governor",
+     "Ordinance"
+    ]
+   }
   }
  ]
 }
