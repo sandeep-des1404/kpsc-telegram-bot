@@ -34,11 +34,13 @@ jobs:
         run: pip install -r requirements.txt
 
       - uses: actions/cache@v4
+        if: ${{ !contains(fromJSON('["quiz","crosslink"]'), inputs.mode) }}
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ hashFiles('requirements.txt') }}
 
       - name: Install Chromium for screenshots
+        if: ${{ !contains(fromJSON('["quiz","crosslink"]'), inputs.mode) }}
         run: playwright install --with-deps chromium
 
       - name: Run bot
