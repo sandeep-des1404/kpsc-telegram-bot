@@ -1744,6 +1744,38 @@
      "Panchayati Raj"
     ]
    }
+  },
+  {
+   "id": 113,
+   "ts": "2026-12-02T16:31:58.946681+00:00",
+   "type": "quiz",
+   "title_en": "ವಿಶ್ವದ ಪ್ರಮುಖ ಸೌರ ಉದ್ಯಾನಗಳಲ್ಲಿ ಒಂದಾದ 'ಶಕ್ತಿ ಸ್ಥಳ' (Shakti Sthala) ಯೋಜನೆ ಅಥವಾ ಪಾವ",
+   "title_kn": "ಕರ್ನಾಟಕದ ಇಂಧನ ವಲಯ: ಪಾವಗಡ ಸೌರ ಉದ್ಯಾನ",
+   "tags": [
+    "Karnataka Economy",
+    "Renewable Energy",
+    "Environment and Ecology",
+    "Geography of Karnataka"
+   ],
+   "link": "https://t.me/spardha_sandesha/113",
+   "data": {
+    "question": "ವಿಶ್ವದ ಪ್ರಮುಖ ಸೌರ ಉದ್ಯಾನಗಳಲ್ಲಿ ಒಂದಾದ 'ಶಕ್ತಿ ಸ್ಥಳ' (Shakti Sthala) ಯೋಜನೆ ಅಥವಾ ಪಾವಗಡ ಸೌರ ಉದ್ಯಾನವು (Pavagada Solar Park) ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿದೆ?",
+    "options": [
+     "ಬಳ್ಳಾರಿ (Ballari)",
+     "ತುಮಕೂರು (Tumakuru)",
+     "ಚಿತ್ರದುರ್ಗ (Chitradurga)",
+     "ಕೊಪ್ಪಳ (Koppal)"
+    ],
+    "correct": 1,
+    "explanation": "'ಶಕ್ತಿ ಸ್ಥಳ' (Shakti Sthala) ಹೆಸರಿನ ಪಾವಗಡ ಸೌರ ಉದ್ಯಾನವು ಕರ್ನಾಟಕದ ತುಮಕೂರು (Tumakuru) ಜಿಲ್ಲೆಯಲ್ಲಿದೆ. 2,050 MW (Megawatt) ವಿದ್ಯುತ್ ಉತ್ಪಾದನಾ ಸಾಮರ್ಥ್ಯ ಹೊಂದಿರುವ ಈ ಯೋಜನೆಯನ್ನು ಕರ್ನಾಟಕ ಸೌರಶಕ್ತಿ ಅಭಿವೃದ್ಧಿ ನಿಗಮ ನಿಯಮಿತ (KSPDCL) ಜಂಟಿ ಸಾಹಸದ ಮೂಲಕ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ.",
+    "title_kn": "ಕರ್ನಾಟಕದ ಇಂಧನ ವಲಯ: ಪಾವಗಡ ಸೌರ ಉದ್ಯಾನ",
+    "tags": [
+     "Karnataka Economy",
+     "Renewable Energy",
+     "Environment and Ecology",
+     "Geography of Karnataka"
+    ]
+   }
   }
  ]
 }
