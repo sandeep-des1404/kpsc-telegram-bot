@@ -1908,6 +1908,36 @@
     "title_kn": "ದಾಖಲೆಯ ಮಟ್ಟದ ಎಲ್ ನಿನೋ ಎಚ್ಚರಿಕೆ"
    },
    "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece"
+  },
+  {
+   "id": 122,
+   "ts": "2026-12-03T11:01:49.191191+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯಗಳಿಗೆ 'ಗ್ರಾಮ ಪಂಚಾಯತ್‌'ಗಳನ್ನು (Gram Panc",
+   "title_kn": "ಗ್ರಾಮ ಪಂಚಾಯತ್ ಮತ್ತು ವಿಧಿ 40",
+   "tags": [
+    "Polity",
+    "DPSP",
+    "Panchayati Raj"
+   ],
+   "link": "https://t.me/spardha_sandesha/122",
+   "data": {
+    "question": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯಗಳಿಗೆ 'ಗ್ರಾಮ ಪಂಚಾಯತ್‌'ಗಳನ್ನು (Gram Panchayats) ಸಂಘಟಿಸಲು ನಿರ್ದೇಶಿಸುತ್ತದೆ?",
+    "options": [
+     "ವಿಧಿ 38 (Article 38)",
+     "ವಿಧಿ 40 (Article 40)",
+     "ವಿಧಿ 44 (Article 44)",
+     "ವಿಧಿ 45 (Article 45)"
+    ],
+    "correct": 1,
+    "explanation": "ಸಂವಿಧಾನದ ಭಾಗ IV ರಲ್ಲಿ ಬರುವ ರಾಜ್ಯ ನೀತಿ ನಿರ್ದೇಶಕ ತತ್ವಗಳ (DPSP) ಅಡಿಯಲ್ಲಿ, ವಿಧಿ 40 (Article 40) ರಾಜ್ಯ ಸರ್ಕಾರಗಳು ಗ್ರಾಮ ಪಂಚಾಯತ್‌ಗಳನ್ನು ಸಂಘಟಿಸಲು ಮತ್ತು ಸ್ವಯಂ ಆಡಳಿತದ ಘಟಕಗಳಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಅಧಿಕಾರ ನೀಡಲು ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕು ಎಂದು ತಿಳಿಸುತ್ತದೆ.",
+    "title_kn": "ಗ್ರಾಮ ಪಂಚಾಯತ್ ಮತ್ತು ವಿಧಿ 40",
+    "tags": [
+     "Polity",
+     "DPSP",
+     "Panchayati Raj"
+    ]
+   }
   }
  ]
 }
