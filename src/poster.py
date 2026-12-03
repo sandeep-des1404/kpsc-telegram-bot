@@ -60,7 +60,7 @@ def assemble_deepdive(post, source_url):
         lines.append("")
     mv = post.get("monk_view") or []
     if mv:
-        lines.append("ಇದನ್ನೂ ತಿಳಿಯಿರಿ 🤓")
+        lines.append("Static GK 🤓")
         lines.append("")
         for b in mv:
             lines.append(f"✅ {b}")
