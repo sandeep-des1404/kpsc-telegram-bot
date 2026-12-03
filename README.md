@@ -9,10 +9,10 @@ on a schedule via GitHub Actions — no laptop or server needed.
 |---|---|
 | 06:45 | Notable-day post (only when a day like Constitution Day matches) |
 | 07:15 | Morning Kannada quiz poll |
-| 08:45 – 22:15 | 7 news "deep dives" — article screenshot + English headline + Kannada bullets + "ಇದನ್ನೂ ತಿಳಿಯಿರಿ 🤓" static GK + source link |
+| 08:45 – 22:15 | 7 news "deep dives" — article screenshot + English headline + Kannada bullets + "Static GK 🤓" + source link |
 | 11:45 | Editorial digest (essay-writing points) |
 | 16:15, 21:30 | Quiz polls |
-| 12:30, 19:15 | "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!" cross-link recaps to related old posts |
+| 21:30 | "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!" cross-link recap to related old posts |
 
 Sources: The Hindu (Karnataka, National, Sci-Tech, Sport, Opinion),
 Indian Express, PIB. Content written by Gemini in Kannada.

@@ -160,10 +160,10 @@ through the day - polls get the best engagement.
 # workflow_dispatch every ~30 min; the bot resolves what is due right now).
 SLOTS = [
     (6, 45, "day"), (7, 15, "quiz"), (8, 45, "deepdive"), (9, 0, "ypost"),
-    (10, 15, "deepdive"), (11, 45, "editorial"), (12, 30, "crosslink"),
+    (10, 15, "deepdive"), (11, 45, "editorial"),
     (13, 15, "deepdive"), (14, 45, "deepdive"), (16, 15, "quiz"),
-    (17, 45, "deepdive"), (19, 15, "crosslink"), (20, 15, "deepdive"),
-    (21, 30, "quiz"), (22, 15, "deepdive"),
+    (17, 45, "deepdive"), (20, 15, "deepdive"),
+    (21, 30, "quiz"), (21, 30, "crosslink"), (22, 15, "deepdive"),
 ]
 AUTO_WINDOW_MIN = 40  # slot is due if it started within this many minutes
 
@@ -171,21 +171,27 @@ AUTO_WINDOW_MIN = 40  # slot is due if it started within this many minutes
 def do_auto():
     ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
     now = datetime.datetime.now(ist)
-    due = due_key = None
-    for h, m, mode in SLOTS:
+    due_time = None
+    for h, m, _ in SLOTS:
         slot = now.replace(hour=h, minute=m, second=0, microsecond=0)
         if 0 <= (now - slot).total_seconds() / 60 <= AUTO_WINDOW_MIN:
-            due = mode  # latest due slot wins
-            due_key = f"{now.date()} {h:02d}:{m:02d} {mode}"
-    if not due:
+            due_time = (h, m)  # latest due slot time wins
+    if not due_time:
         print(f"[auto] {now:%H:%M} IST - no due slot")
         return
-    if state.slot_done(due_key):
-        print(f"[auto] {now:%H:%M} IST - slot {due_key} already ran")
-        return
-    print(f"[auto] {now:%H:%M} IST - running {due}")
-    MODES[due]()
-    state.mark_slot(due_key)
+    h, m = due_time
+    for mode in [s[2] for s in SLOTS if s[:2] == due_time]:
+        due_key = f"{now.date()} {h:02d}:{m:02d} {mode}"
+        if state.slot_done(due_key):
+            print(f"[auto] {now:%H:%M} IST - slot {due_key} already ran")
+            continue
+        print(f"[auto] {now:%H:%M} IST - running {mode}")
+        try:
+            MODES[mode]()
+        except Exception as e:
+            print(f"[auto] {mode} failed: {e}")
+            continue
+        state.mark_slot(due_key)
 
 
 MODES = {
