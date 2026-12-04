@@ -1971,6 +1971,38 @@
     "title_kn": "ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮತ್ತು ಪರಿಮಿತಿ ನಿರ್ಣಯ ವಿಧೇಯಕ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345214"
+  },
+  {
+   "id": 127,
+   "ts": "2026-12-04T02:01:47.561062+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಯಾವ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನವು (National Park) ತನ್ನಲ್ಲಿರುವ 'ಒನ್-ಹಾರ್ನ್ಡ್ ರೈನೋಸರಸ",
+   "title_kn": "ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನಗಳು",
+   "tags": [
+    "Geography",
+    "Environment",
+    "Biodiversity",
+    "India"
+   ],
+   "link": "https://t.me/spardha_sandesha/127",
+   "data": {
+    "question": "ಭಾರತದ ಯಾವ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನವು (National Park) ತನ್ನಲ್ಲಿರುವ 'ಒನ್-ಹಾರ್ನ್ಡ್ ರೈನೋಸರಸ್' (One-horned Rhinoceros) ಸಂಖ್ಯೆಗೆ ವಿಶ್ವಪ್ರಸಿದ್ಧವಾಗಿದೆ?",
+    "options": [
+     "ಬಂಡೀಪುರ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ (Bandipur National Park)",
+     "ಕಾಜಿರಂಗ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ (Kaziranga National Park)",
+     "ಗಿರ್ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ (Gir National Park)",
+     "ಸುಂದರಬನ್ಸ್ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ (Sundarbans National Park)"
+    ],
+    "correct": 1,
+    "explanation": "ಅಸ್ಸಾಂನಲ್ಲಿರುವ ಕಾಜಿರಂಗ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನವು ವಿಶ್ವದ ಅತಿದೊಡ್ಡ 'ಒನ್-ಹಾರ್ನ್ಡ್ ರೈನೋಸರಸ್' (One-horned Rhinoceros) ಸಮುದಾಯವನ್ನು ಹೊಂದಿದೆ. ಇದು UNESCO ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣವಾಗಿದೆ.",
+    "title_kn": "ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನಗಳು",
+    "tags": [
+     "Geography",
+     "Environment",
+     "Biodiversity",
+     "India"
+    ]
+   }
   }
  ]
 }
