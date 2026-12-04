@@ -2142,6 +2142,38 @@
     "title_kn": "ಭಾರತದಲ್ಲಿ 66ಕ್ಕೆ ಏರಿದ ಚಿರತೆಗಳ ಸಂಖ್ಯೆ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345563"
+  },
+  {
+   "id": 136,
+   "ts": "2026-12-04T11:02:05.892745+00:00",
+   "type": "quiz",
+   "title_en": "ಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕ (Human Development Index - HDI) ಅನ್ನು ಯಾವ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸ",
+   "title_kn": "ಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕ",
+   "tags": [
+    "Economy",
+    "UNDP",
+    "HDI",
+    "Development"
+   ],
+   "link": "https://t.me/spardha_sandesha/136",
+   "data": {
+    "question": "ಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕ (Human Development Index - HDI) ಅನ್ನು ಯಾವ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆಯು ಪ್ರಕಟಿಸುತ್ತದೆ?",
+    "options": [
+     "ವಿಶ್ವ ಬ್ಯಾಂಕ್ (World Bank)",
+     "ಅಂತರರಾಷ್ಟ್ರೀಯ ಹಣಕಾಸು ನಿಧಿ (IMF)",
+     "ವಿಶ್ವಸಂಸ್ಥೆಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮ (UNDP)",
+     "ವಿಶ್ವ ಆರ್ಥಿಕ ವೇದಿಕೆ (World Economic Forum)"
+    ],
+    "correct": 2,
+    "explanation": "ಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕವನ್ನು (HDI) ವಿಶ್ವಸಂಸ್ಥೆಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮವು (UNDP) 1990 ರಿಂದ ಪ್ರತಿವರ್ಷ ಪ್ರಕಟಿಸುತ್ತದೆ. ಇದು ಆರೋಗ್ಯ (ಆಯುಷ್ಯ), ಶಿಕ್ಷಣ (ಶಾಲಾ ಶಿಕ್ಷಣದ ವರ್ಷಗಳು) ಮತ್ತು ಜೀವನಮಟ್ಟ (ತಲಾ ಆದಾಯ) ಎಂಬ ಮೂರು ಆಯಾಮಗಳನ್ನು ಆಧರಿಸಿದೆ.",
+    "title_kn": "ಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚ್ಯಂಕ",
+    "tags": [
+     "Economy",
+     "UNDP",
+     "HDI",
+     "Development"
+    ]
+   }
   }
  ]
 }
