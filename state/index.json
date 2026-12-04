@@ -2174,6 +2174,39 @@
      "Development"
     ]
    }
+  },
+  {
+   "id": 138,
+   "ts": "2026-12-04T12:31:44.564067+00:00",
+   "type": "deepdive",
+   "title_en": "India's NVS-03 satellite operationalised for NavIC services.....!!!!!",
+   "title_kn": "NVS-03 ಉಪಗ್ರಹದ ಯಶಸ್ವಿ ಕಾರ್ಯಾಚರಣೆ",
+   "tags": [
+    "science-tech",
+    "ISRO",
+    "space-technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/138",
+   "data": {
+    "headline_en": "India's NVS-03 satellite operationalised for NavIC services.....!!!!!",
+    "section": "🔬 ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ",
+    "bullets": [
+     "NVS-03 ಉಪಗ್ರಹವನ್ನು ಅಕ್ಟೋಬರ್ 30, 2026 ರಂದು GSLV-F18 ರಾಕೆಟ್ ಮೂಲಕ ಉಡಾವಣೆ ಮಾಡಲಾಯಿತು.",
+     "ಉಪಗ್ರಹವನ್ನು 111.75° ಪೂರ್ವದ ಜಿಯೋಸಿಂಕ್ರೋನಸ್ ಕಕ್ಷೆಯಲ್ಲಿ (Geosynchronous Orbit) ಯಶಸ್ವಿಯಾಗಿ ಸ್ಥಾಪಿಸಲಾಗಿದೆ.",
+     "ಈ ಉಪಗ್ರಹವು ಡಿಸೆಂಬರ್ 3, 2026 ರಂದು ಅಧಿಕೃತವಾಗಿ ಕಾರ್ಯಾರಂಭ ಮಾಡಿದ್ದು, NavIC ನ Position, Navigation and Timing (PNT) ಸೇವೆಗಳನ್ನು ಪುನಃಸ್ಥಾಪಿಸಿದೆ.",
+     "NVS-03 ಒಟ್ಟು 2,250 ಕೆಜಿ ತೂಕವಿದ್ದು, ಇದು ದೇಶೀಯವಾಗಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಅಟಾಮಿಕ್ ಕ್ಲಾಕ್ (Atomic Clock) ಅನ್ನು ಹೊಂದಿದೆ.",
+     "NavIC ವ್ಯವಸ್ಥೆಯು ಭಾರತ ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ 1,500 ಕಿ.ಮೀ ಪ್ರದೇಶದಲ್ಲಿ ನಿಖರವಾದ ಸಂಚರಣೆ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+     "ಕನಿಷ್ಠ 4 ಉಪಗ್ರಹಗಳ ಕಾರ್ಯಾಚರಣೆಯೊಂದಿಗೆ NavIC ನಕ್ಷತ್ರಪುಂಜವು (Constellation) ಈಗ ಸಂಪೂರ್ಣವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ."
+    ],
+    "monk_view": [
+     "IRNSS (Indian Regional Navigation Satellite System) ಸಂಪೂರ್ಣವಾಗಿ ಭಾರತದ ನಿಯಂತ್ರಣದಲ್ಲಿರುವ ಸ್ವತಂತ್ರ ಪ್ರಾದೇಶಿಕ ಸಂಚರಣೆ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ.",
+     "NavIC ವ್ಯವಸ್ಥೆಯು ಎರಡು ರೀತಿಯ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ: Standard Position Service (SPS) ಮತ್ತು Restricted Service (RS).",
+     "ಭಾರತೀಯ ಬಾಹ್ಯಾಕಾಶ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ (ISRO) ಸ್ಥಾಪನೆಯಾದ ವರ್ಷ 1969; ಇದರ ಪ್ರಧಾನ ಕಚೇರಿ ಬೆಂಗಳೂರಿನಲ್ಲಿದೆ.",
+     "GSLV (Geosynchronous Satellite Launch Vehicle) ರಾಕೆಟ್ ಸರಣಿಯು ಕ್ರಯೋಜೆನಿಕ್ ಇಂಜಿನ್ (Cryogenic Engine) ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸುತ್ತದೆ."
+    ],
+    "title_kn": "NVS-03 ಉಪಗ್ರಹದ ಯಶಸ್ವಿ ಕಾರ್ಯಾಚರಣೆ"
+   },
+   "source_url": "https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece"
   }
  ]
 }
