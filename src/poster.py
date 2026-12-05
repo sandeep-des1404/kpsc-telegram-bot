@@ -7,6 +7,7 @@ from . import config
 
 API = f"https://api.telegram.org/bot{config.BOT_TOKEN}"
 MSG_LIMIT = 4000  # telegram hard limit is 4096
+JOIN_FOOTER = f"📌Join - https://t.me/{config.CHANNEL_USERNAME}"
 
 
 def _tg(method, **kwargs):
@@ -20,6 +21,9 @@ def _tg(method, **kwargs):
 
 
 def send_message(text):
+    text = text.rstrip()
+    if text and not text.endswith(JOIN_FOOTER):
+        text = f"{text}\n\n{JOIN_FOOTER}"
     if config.DRY_RUN:
         print("=" * 60 + "\n" + text + "\n" + "=" * 60)
         return {"message_id": 0}
