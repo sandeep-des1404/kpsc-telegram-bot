@@ -15,6 +15,7 @@ on a schedule via GitHub Actions — no laptop or server needed.
 | 21:30 | "ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ!!!" cross-link recap to related old posts |
 
 Sources: The Hindu (Karnataka, National, Sci-Tech, Sport, Opinion),
+Prajavani (Karnataka, National, Economy, Science, Opinion),
 Indian Express, PIB. Content written by Gemini in Kannada.
 
 ## One-time setup (~15 min)

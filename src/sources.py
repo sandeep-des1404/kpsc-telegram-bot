@@ -16,6 +16,11 @@ FEEDS = [
     ("The Hindu - Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),
     ("The Hindu - Sport", "https://www.thehindu.com/sport/feeder/default.rss"),
     ("The Hindu - Opinion", "https://www.thehindu.com/opinion/feeder/default.rss"),
+    ("Prajavani - Karnataka", "https://www.prajavani.net/stories.rss?section=karnataka-news&time-period=last-7-days"),
+    ("Prajavani - National", "https://www.prajavani.net/stories.rss?section=india-news&time-period=last-7-days"),
+    ("Prajavani - Economy", "https://www.prajavani.net/stories.rss?section=business&time-period=last-7-days"),
+    ("Prajavani - Science", "https://www.prajavani.net/stories.rss?section=science&time-period=last-7-days"),
+    ("Prajavani - Opinion", "https://www.prajavani.net/stories.rss?section=op-ed&time-period=last-7-days"),
     ("Indian Express - India", "https://indianexpress.com/section/india/feed/"),
     ("PIB - All Releases", "https://pib.gov.in/RssMain.aspx?ModId=6"),
 ]
