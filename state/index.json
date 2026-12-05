@@ -2478,6 +2478,36 @@
     "title_kn": "ಪುಣೆಯಲ್ಲಿ ಶ್ರಮ ಸಂವಾದ ಮತ್ತು ಕಾರ್ಮಿಕ ಸುಧಾರಣೆಗಳು"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345973"
+  },
+  {
+   "id": 154,
+   "ts": "2026-12-05T11:01:51.864239+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಯಾವ ರಾಜ್ಯವು ಅತಿ ಹೆಚ್ಚು 'ಅರಣ್ಯ ಪ್ರದೇಶ' (Forest Cover) ವಿಸ್ತೀರ್ಣವನ್ನು ಹೊಂದಿದ",
+   "title_kn": "ಭಾರತದ ಅರಣ್ಯ ಸಂಪತ್ತು",
+   "tags": [
+    "Geography",
+    "Environment",
+    "Forestry"
+   ],
+   "link": "https://t.me/spardha_sandesha/154",
+   "data": {
+    "question": "ಭಾರತದ ಯಾವ ರಾಜ್ಯವು ಅತಿ ಹೆಚ್ಚು 'ಅರಣ್ಯ ಪ್ರದೇಶ' (Forest Cover) ವಿಸ್ತೀರ್ಣವನ್ನು ಹೊಂದಿದೆ?",
+    "options": [
+     "ಮಧ್ಯಪ್ರದೇಶ (Madhya Pradesh)",
+     "ಅರುಣಾಚಲ ಪ್ರದೇಶ (Arunachal Pradesh)",
+     "ಛತ್ತೀಸ್‌ಗಢ (Chhattisgarh)",
+     "ಒಡಿಶಾ (Odisha)"
+    ],
+    "correct": 0,
+    "explanation": "ಇಂಡಿಯಾ ಸ್ಟೇಟ್ ಆಫ್ ಫಾರೆಸ್ಟ್ ರಿಪೋರ್ಟ್ (ISFR 2021) ಪ್ರಕಾರ, ಮಧ್ಯಪ್ರದೇಶವು ದೇಶದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅರಣ್ಯ ವಿಸ್ತೀರ್ಣವನ್ನು ಹೊಂದಿರುವ ರಾಜ್ಯವಾಗಿದೆ. ನಂತರದ ಸ್ಥಾನಗಳಲ್ಲಿ ಅರುಣಾಚಲ ಪ್ರದೇಶ ಮತ್ತು ಛತ್ತೀಸ್‌ಗಢ ಇವೆ.",
+    "title_kn": "ಭಾರತದ ಅರಣ್ಯ ಸಂಪತ್ತು",
+    "tags": [
+     "Geography",
+     "Environment",
+     "Forestry"
+    ]
+   }
   }
  ]
 }
