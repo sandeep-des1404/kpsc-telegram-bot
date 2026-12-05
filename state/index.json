@@ -2305,6 +2305,36 @@
     "title_kn": "ಭಾರತದಲ್ಲಿ ಪ್ರೊಜೆಕ್ಟ್ ಚೀತಾ 4 ವರ್ಷ ಪೂರೈಕೆ: ಒಟ್ಟು 66 ಚೀತಾಗಳು"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867"
+  },
+  {
+   "id": 145,
+   "ts": "2026-12-05T02:01:41.629631+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯಗಳಿಗೆ 'ಗ್ರಾಮ ಪಂಚಾಯತ್‌'ಗಳ (Gram Panchaya",
+   "title_kn": "ಗ್ರಾಮ ಪಂಚಾಯತ್‌ಗಳು",
+   "tags": [
+    "Polity",
+    "Constitution",
+    "Panchayati Raj"
+   ],
+   "link": "https://t.me/spardha_sandesha/145",
+   "data": {
+    "question": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯಗಳಿಗೆ 'ಗ್ರಾಮ ಪಂಚಾಯತ್‌'ಗಳ (Gram Panchayats) ಸಂಘಟನೆಗೆ ನಿರ್ದೇಶನ ನೀಡುತ್ತದೆ?",
+    "options": [
+     "ವಿಧಿ 38 (Article 38)",
+     "ವಿಧಿ 40 (Article 40)",
+     "ವಿಧಿ 44 (Article 44)",
+     "ವಿಧಿ 45 (Article 45)"
+    ],
+    "correct": 1,
+    "explanation": "ಭಾರತೀಯ ಸಂವಿಧಾನದ ಭಾಗ IV ರಲ್ಲಿನ ರಾಜ್ಯ ನೀತಿ ನಿರ್ದೇಶಕ ತತ್ವಗಳ (DPSP) ಅಡಿಯಲ್ಲಿ ಬರುವ ವಿಧಿ 40, ರಾಜ್ಯಗಳು ಗ್ರಾಮ ಪಂಚಾಯತ್‌ಗಳನ್ನು ಸಂಘಟಿಸಲು ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕು ಎಂದು ತಿಳಿಸುತ್ತದೆ.",
+    "title_kn": "ಗ್ರಾಮ ಪಂಚಾಯತ್‌ಗಳು",
+    "tags": [
+     "Polity",
+     "Constitution",
+     "Panchayati Raj"
+    ]
+   }
   }
  ]
 }
