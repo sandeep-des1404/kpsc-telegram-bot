@@ -2574,6 +2574,36 @@
     "title_kn": "1 ಲಕ್ಷ ಮೃದಾ ಆರೋಗ್ಯ ಉದ್ಯಮಿಗಳ ಮಹಾಅಭಿಯಾನ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346044"
+  },
+  {
+   "id": 159,
+   "ts": "2026-12-05T16:01:32.402274+00:00",
+   "type": "quiz",
+   "title_en": "ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯು ಅತಿ ಹೆಚ್ಚು ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು (Forest Cover) ಹೊಂದಿದೆ?",
+   "title_kn": "ಕರ್ನಾಟಕದ ಅರಣ್ಯ ಸಂಪತ್ತು",
+   "tags": [
+    "Geography",
+    "Environment",
+    "Karnataka"
+   ],
+   "link": "https://t.me/spardha_sandesha/159",
+   "data": {
+    "question": "ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯು ಅತಿ ಹೆಚ್ಚು ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು (Forest Cover) ಹೊಂದಿದೆ?",
+    "options": [
+     "ಉತ್ತರ ಕನ್ನಡ (Uttara Kannada)",
+     "ಶಿವಮೊಗ್ಗ (Shivamogga)",
+     "ಚಿಕ್ಕಮಗಳೂರು (Chikkamagaluru)",
+     "ಕೊಡಗು (Kodagu)"
+    ],
+    "correct": 0,
+    "explanation": "ಭಾರತೀಯ ಅರಣ್ಯ ಸಮೀಕ್ಷೆ (ISRO/FSI) ವರದಿಯ ಪ್ರಕಾರ, ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆಯು ರಾಜ್ಯದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಭೌಗೋಳಿಕ ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು ಹೊಂದಿದೆ. ಇದು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ (Western Ghats) ಪರಿಸರ ಸೂಕ್ಷ್ಮ ವಲಯದ ಭಾಗವಾಗಿದೆ.",
+    "title_kn": "ಕರ್ನಾಟಕದ ಅರಣ್ಯ ಸಂಪತ್ತು",
+    "tags": [
+     "Geography",
+     "Environment",
+     "Karnataka"
+    ]
+   }
   }
  ]
 }
