@@ -7,6 +7,7 @@ on a schedule via GitHub Actions — no laptop or server needed.
 
 | Time (IST) | Post type |
 |---|---|
+| 05:30 | Morning Kannada motivational quote card (verified quotes + daily scenic background) |
 | 06:45 | Notable-day post (only when a day like Constitution Day matches) |
 | 07:15 | Morning Kannada quiz poll |
 | 08:45 – 22:15 | 7 news "deep dives" — article screenshot + English headline + Kannada bullets + "Static GK 🤓" + source link |

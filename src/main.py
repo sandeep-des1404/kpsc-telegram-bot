@@ -1,8 +1,8 @@
-"""Orchestrator. Modes: deepdive | quiz | editorial | day | crosslink | auto."""
+"""Orchestrator. Modes: deepdive | quiz | editorial | day | crosslink | quote | auto."""
 import datetime
 import sys
 
-from . import config, generator, mailer, poster, screenshot, sources, state
+from . import config, generator, mailer, poster, quotes, screenshot, sources, state
 
 
 def _story_pipeline(article, gen_fn, assemble_fn, kind):
@@ -96,6 +96,14 @@ def do_crosslink():
         poster.send_message(poster.assemble_crosslink(config.CHANNEL_NAME, related))
 
 
+def do_quote():
+    path, quote, author, idx, photo_url = quotes.build_daily_card()
+    caption = f"🌅 ಶುಭೋದಯ! ✨\n\n{poster.JOIN_FOOTER}"
+    res = poster.send_photo(path, caption=caption)
+    if res:
+        quotes.mark_quote_used(idx, photo_url)
+
+
 def _ypost_block(p, img_names):
     """Format one indexed post as a YouTube community draft block."""
     d = p.get("data") or {}
@@ -159,7 +167,7 @@ through the day - polls get the best engagement.
 # IST posting slots -> mode. Used by `auto` mode (external scheduler pings
 # workflow_dispatch every ~30 min; the bot resolves what is due right now).
 SLOTS = [
-    (6, 45, "day"), (7, 15, "quiz"), (8, 45, "deepdive"), (9, 0, "ypost"),
+    (5, 30, "quote"), (6, 45, "day"), (7, 15, "quiz"), (8, 45, "deepdive"), (9, 0, "ypost"),
     (10, 15, "deepdive"), (11, 45, "editorial"),
     (13, 15, "deepdive"), (14, 45, "deepdive"), (16, 15, "quiz"),
     (17, 45, "deepdive"), (20, 15, "deepdive"),
@@ -196,8 +204,8 @@ def do_auto():
 
 MODES = {
     "deepdive": do_deepdive, "editorial": do_editorial, "quiz": do_quiz,
-    "day": do_day, "crosslink": do_crosslink, "ypost": do_ypost,
-    "auto": do_auto,
+    "day": do_day, "crosslink": do_crosslink, "quote": do_quote,
+    "ypost": do_ypost, "auto": do_auto,
 }
 
 

@@ -10,7 +10,7 @@ on:
         description: 'Post mode'
         required: false
         type: choice
-        options: [auto, deepdive, quiz, editorial, day, crosslink, ypost]
+        options: [auto, deepdive, quiz, editorial, day, crosslink, quote, ypost]
         default: auto
 
 permissions:
