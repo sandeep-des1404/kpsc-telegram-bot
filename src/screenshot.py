@@ -5,15 +5,35 @@ from urllib.parse import urlparse
 
 from . import config
 
-# hide ads, consent popups, cookie bars before capturing
+# hide ads, consent popups, cookie bars, and Taboola/GPT interstitial overlays before capturing
 HIDE_CSS = """
-[class*='advert'], [id*='advert'], .ad-container, .ad-slot, .adunit,
-.adsbygoogle, [class*='ad-wrapper'], [id*='google_ads'], iframe[src*='ads'],
-[id*='onetrust'], [class*='consent'], [class*='cookie'], [role='dialog'],
-.modal, [class*='paywall']:not(body), [class*='subscribe-banner'], [class*='epaper-banner'],
-[class*='ad-label'], [class*='sponsor']
+[class*='advert']:not(html):not(body), [id*='advert']:not(html):not(body),
+.ad-container, .ad-slot, .adunit, .adsbygoogle, [class*='ad-wrapper'],
+[id*='google_ads'], [id^='div-gpt-ad'], iframe[src*='ads'],
+[class*='tbl-']:not(html):not(body), [class*='taboola']:not(html):not(body),
+.trc_related_container, [class*='vignette']:not(html):not(body),
+[class*='interstitial']:not(html):not(body), [class*='backdrop']:not(html):not(body),
+[id*='onetrust'], [class*='consent']:not(html):not(body),
+[class*='cookie']:not(html):not(body), [role='dialog'], .modal,
+[class*='paywall']:not(html):not(body), [class*='subscribe-banner'],
+[class*='epaper-banner'], [class*='ad-label'], [class*='sponsor']:not(html):not(body)
 { display: none !important; }
 """
+
+REMOVE_OVERLAYS_JS = """() => {
+  const vw = window.innerWidth, vh = window.innerHeight;
+  for (const el of document.querySelectorAll('*')) {
+    if (el === document.body || el === document.documentElement) continue;
+    const cs = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    const covers = r.width > vw * 0.5 && r.height > vh * 0.4;
+    if (cs.position === 'fixed' && covers && !el.querySelector('h1, article')) {
+      el.remove();
+    } else if (cs.backdropFilter && cs.backdropFilter !== 'none' && covers && !el.querySelector('h1, article')) {
+      el.remove();
+    }
+  }
+}"""
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
@@ -101,6 +121,10 @@ def snap_article(url, headline=None):
             page.wait_for_timeout(1500)
             page.evaluate("window.scrollTo(0, 0)")
             page.wait_for_timeout(500)
+            try:
+                page.evaluate(REMOVE_OVERLAYS_JS)
+            except Exception:
+                pass
 
             clip = None
             h1 = page.query_selector("h1")
