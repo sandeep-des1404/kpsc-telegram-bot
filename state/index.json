@@ -2971,6 +2971,36 @@
     "title_kn": "61ನೇ ಅಖಿಲ ಭಾರತ ಡಿಜಿಪಿ/ಐಜಿಪಿ ಸಮ್ಮೇಳನ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346345"
+  },
+  {
+   "id": 186,
+   "ts": "2026-12-07T02:01:45.751289+00:00",
+   "type": "quiz",
+   "title_en": "ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು (Forest Cover) ಹೊಂದಿದೆ?",
+   "title_kn": "ಕರ್ನಾಟಕದ ಭೌಗೋಳಿಕತೆ",
+   "tags": [
+    "Geography",
+    "Karnataka",
+    "Environment"
+   ],
+   "link": "https://t.me/spardha_sandesha/186",
+   "data": {
+    "question": "ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು (Forest Cover) ಹೊಂದಿದೆ?",
+    "options": [
+     "ಉತ್ತರ ಕನ್ನಡ",
+     "ಶಿವಮೊಗ್ಗ",
+     "ಚಿಕ್ಕಮಗಳೂರು",
+     "ಕೊಡಗು"
+    ],
+    "correct": 0,
+    "explanation": "ಭಾರತೀಯ ಅರಣ್ಯ ಸಮೀಕ್ಷೆ (India State of Forest Report - ISFR) 2021ರ ಪ್ರಕಾರ, ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆಯು ರಾಜ್ಯದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು ಹೊಂದಿದೆ. ನಂತರದ ಸ್ಥಾನಗಳಲ್ಲಿ ಶಿವಮೊಗ್ಗ ಮತ್ತು ಚಿಕ್ಕಮಗಳೂರು ಜಿಲ್ಲೆಗಳಿವೆ.",
+    "title_kn": "ಕರ್ನಾಟಕದ ಭೌಗೋಳಿಕತೆ",
+    "tags": [
+     "Geography",
+     "Karnataka",
+     "Environment"
+    ]
+   }
   }
  ]
 }
