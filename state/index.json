@@ -3469,6 +3469,38 @@
     "title_kn": "ಭಾರತದಲ್ಲಿ ಶೇ 20ರಷ್ಟು ಹೆಚ್ಚಾದ ವಿದೇಶಿ ಹೂಡಿಕೆ"
    },
    "source_url": "https://www.prajavani.net/business/commerce-news/fdi-inflow-india-growth-september-quarter-dpiit-data-4447685"
+  },
+  {
+   "id": 213,
+   "ts": "2026-12-08T16:22:28.048976+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತೀಯ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯವೊಂದರಲ್ಲಿ ವಿಧಾನ ಪರಿಷತ್ತನ್ನು (Legislati",
+   "title_kn": "ರಾಜ್ಯ ಶಾಸಕಾಂಗ - ವಿಧಾನ ಪರಿಷತ್ತು",
+   "tags": [
+    "Polity",
+    "Indian Constitution",
+    "State Legislature",
+    "Article 169"
+   ],
+   "link": "https://t.me/spardha_sandesha/213",
+   "data": {
+    "question": "ಭಾರತೀಯ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ರಾಜ್ಯವೊಂದರಲ್ಲಿ ವಿಧಾನ ಪರಿಷತ್ತನ್ನು (Legislative Council) ಸೃಷ್ಟಿಸುವ ಅಥವಾ ರದ್ದುಗೊಳಿಸುವ ಅಧಿಕಾರವನ್ನು ಸಂಸತ್ತಿಗೆ ನೀಡುತ್ತದೆ?",
+    "options": [
+     "ವಿಧಿ 168 (Article 168)",
+     "ವಿಧಿ 169 (Article 169)",
+     "ವಿಧಿ 170 (Article 170)",
+     "ವಿಧಿ 171 (Article 171)"
+    ],
+    "correct": 1,
+    "explanation": "ಸಂವಿಧಾನದ ವಿಧಿ 169 (Article 169) ರ ಅಡಿಯಲ್ಲಿ, ಸಂಬಂಧಿಸಿದ ರಾಜ್ಯದ ವಿಧಾನಸಭೆಯು (Legislative Assembly) ವಿಶೇಷ ಬಹುಮತದೊಂದಿಗೆ (Special Majority) ನಿರ್ಣಯ ಅಂಗೀಕರಿಸಿದರೆ, ಸಂಸತ್ತು ಸಾಧಾರಣ ಕಾನೂನಿನ ಮೂಲಕ ಆ ರಾಜ್ಯದಲ್ಲಿ ವಿಧಾನ ಪರಿಷತ್ತನ್ನು ರಚಿಸಬಹುದು ಅಥವಾ ರದ್ದುಗೊಳಿಸಬಹುದು.",
+    "title_kn": "ರಾಜ್ಯ ಶಾಸಕಾಂಗ - ವಿಧಾನ ಪರಿಷತ್ತು",
+    "tags": [
+     "Polity",
+     "Indian Constitution",
+     "State Legislature",
+     "Article 169"
+    ]
+   }
   }
  ]
 }
