@@ -1,5 +1,6 @@
 """Gemini-powered Kannada content generation in the STUDY MONK post style."""
 import json
+import time
 
 from google import genai
 from google.genai import types
@@ -25,24 +26,27 @@ def _json(prompt):
     models = [config.GEMINI_MODEL] + [m for m in FALLBACK_MODELS
                                       if m != config.GEMINI_MODEL]
     last_err = None
-    for model in models:
-        try:
-            resp = client().models.generate_content(
-                model=model,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.6,
-                    http_options=types.HttpOptions(
-                        timeout=45000,
-                        retry_options=types.HttpRetryOptions(attempts=1),
+    for attempt in range(2):
+        if attempt:
+            time.sleep(10)
+        for model in models:
+            try:
+                resp = client().models.generate_content(
+                    model=model,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.6,
+                        http_options=types.HttpOptions(
+                            timeout=45000,
+                            retry_options=types.HttpRetryOptions(attempts=1),
+                        ),
                     ),
-                ),
-            )
-            return json.loads(resp.text)
-        except Exception as e:
-            print(f"[gemini] {model} failed: {str(e)[:120]}")
-            last_err = e
+                )
+                return json.loads(resp.text)
+            except Exception as e:
+                print(f"[gemini] {model} failed: {str(e)[:120]}")
+                last_err = e
     raise last_err
 
 

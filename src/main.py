@@ -173,22 +173,21 @@ SLOTS = [
     (17, 45, "deepdive"), (20, 15, "deepdive"),
     (21, 30, "quiz"), (21, 30, "crosslink"), (22, 15, "deepdive"),
 ]
-AUTO_WINDOW_MIN = 40  # slot is due if it started within this many minutes
+AUTO_WINDOW_MIN = 55  # allow a retry on the next 30-min ping if a run fails
 
 
 def do_auto():
     ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
     now = datetime.datetime.now(ist)
-    due_time = None
-    for h, m, _ in SLOTS:
+    due = []
+    for h, m, mode in SLOTS:
         slot = now.replace(hour=h, minute=m, second=0, microsecond=0)
         if 0 <= (now - slot).total_seconds() / 60 <= AUTO_WINDOW_MIN:
-            due_time = (h, m)  # latest due slot time wins
-    if not due_time:
+            due.append((h, m, mode))
+    if not due:
         print(f"[auto] {now:%H:%M} IST - no due slot")
         return
-    h, m = due_time
-    for mode in [s[2] for s in SLOTS if s[:2] == due_time]:
+    for h, m, mode in due:
         due_key = f"{now.date()} {h:02d}:{m:02d} {mode}"
         if state.slot_done(due_key):
             print(f"[auto] {now:%H:%M} IST - slot {due_key} already ran")
