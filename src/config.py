@@ -20,7 +20,14 @@ SMTP_PASS = os.environ.get("SMTP_PASS", "")      # gmail app password
 MAIL_TO = os.environ.get("MAIL_TO", "")          # where drafts are delivered
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
 
+# Question-bank API — bot pulls admin-signed-off PYQs from here.
+# e.g. https://neet-kcet-api.vercel.app (no /api suffix needed here)
+QB_API_URL = os.environ.get("QB_API_URL", "").rstrip("/")
+# comma-separated exam names to draw from; empty = all banks
+QB_EXAMS = [e.strip() for e in os.environ.get("QB_EXAMS", "").split(",") if e.strip()]
+
 STATE_DIR = os.path.join(os.path.dirname(__file__), "..", "state")
 INDEX_PATH = os.path.join(STATE_DIR, "index.json")
 SEEN_PATH = os.path.join(STATE_DIR, "seen.json")
+QIDS_PATH = os.path.join(STATE_DIR, "qids.json")
 TMP_DIR = os.path.join(STATE_DIR, "tmp")

@@ -2,7 +2,7 @@
 import datetime
 import sys
 
-from . import config, generator, mailer, poster, quotes, screenshot, sources, state
+from . import config, generator, mailer, poster, qb, quotes, screenshot, sources, state
 
 
 def _story_pipeline(article, gen_fn, assemble_fn, kind):
@@ -58,6 +58,23 @@ def do_editorial():
 
 
 def do_quiz():
+    # prefer a real signed-off PYQ from the question bank; fall back to
+    # Gemini-invented questions when the bank is unreachable/exhausted
+    quiz = qb.fetch_pyq()
+    if quiz:
+        image, qid, exam = (quiz.pop(k, None) for k in ("_image", "_qid", "_exam"))
+        if image:
+            shot = qb.download_image(image)
+            if shot:
+                poster.send_photo(shot, caption=f"📝 {exam} — PYQ")
+        res = poster.send_quiz(quiz)
+        if res:
+            if qid:
+                state.mark_qid(qid)
+            state.add_post(res["message_id"], "quiz", quiz["question"][:80],
+                           quiz.get("title_kn", "ರಸಪ್ರಶ್ನೆ"), quiz.get("tags", []),
+                           data=quiz)
+        return
     recent = state.load_index()["posts"][-3:]
     hint = [t for p in recent for t in p.get("tags", [])][:3] or None
     quiz = generator.generate_quiz(hint)

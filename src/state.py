@@ -90,3 +90,14 @@ def related_posts(tags, n=6, exclude_id=None):
         recent = [p for p in posts if p not in related][-n:]
         related += [p for p in recent if p not in related][: n - len(related)]
     return related[:n]
+
+
+def load_qids():
+    return set(_load(config.QIDS_PATH, {"qids": []}).get("qids", []))
+
+
+def mark_qid(qid):
+    q = _load(config.QIDS_PATH, {"qids": []})
+    qids = q.get("qids", [])
+    qids.append(qid)
+    _save(config.QIDS_PATH, {"qids": qids[-3000:]})
