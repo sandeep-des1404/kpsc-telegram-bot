@@ -216,10 +216,10 @@ def do_auto():
             continue
         state.mark_slot(due_key)
 
-    # quiz drip — one question per 30-min bucket on every ping, independent
-    # of story slots (cron pings ~every 30 min -> ~1 question/30 min)
-    quiz_key = f"quiz-drip {now.date()} {now.hour:02d}:{(now.minute // 30) * 30:02d}"
-    if not state.slot_done(quiz_key):
+    # quiz drip — one question per hour, 07:00-20:59 IST only (cron pings
+    # ~every 30 min; the hourly bucket key collapses each hour's pings to 1)
+    quiz_key = f"quiz-drip {now.date()} {now.hour:02d}"
+    if 7 <= now.hour < 21 and not state.slot_done(quiz_key):
         print(f"[auto] {now:%H:%M} IST - quiz drip")
         try:
             do_quiz()

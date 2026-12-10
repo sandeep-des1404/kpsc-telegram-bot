@@ -59,7 +59,8 @@ def _to_quiz(q):
     exam = q.get("examName") or "KPSC"
     year = q.get("year") or ""
     subject = q.get("subject") or ""
-    question = q["question"].strip()
+    header = f"[{exam} {year}]".replace("  ", " ").strip()
+    question = f"{header}\n{q['question'].strip()}"
     if len(question) > QUESTION_LIMIT:
         question = question[:QUESTION_LIMIT].rstrip() + "…"
     return {
