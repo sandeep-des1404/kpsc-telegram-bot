@@ -184,11 +184,11 @@ through the day - polls get the best engagement.
 # IST posting slots -> mode. Used by `auto` mode (external scheduler pings
 # workflow_dispatch every ~30 min; the bot resolves what is due right now).
 SLOTS = [
-    (5, 30, "quote"), (6, 45, "day"), (7, 15, "quiz"), (8, 45, "deepdive"), (9, 0, "ypost"),
+    (5, 30, "quote"), (6, 45, "day"), (7, 15, "deepdive"), (8, 45, "deepdive"), (9, 0, "ypost"),
     (10, 15, "deepdive"), (11, 45, "editorial"),
-    (13, 15, "deepdive"), (14, 45, "deepdive"), (16, 15, "quiz"),
+    (13, 15, "deepdive"), (14, 45, "deepdive"), (16, 15, "deepdive"),
     (17, 45, "deepdive"), (20, 15, "deepdive"),
-    (21, 30, "quiz"), (21, 30, "crosslink"), (22, 15, "deepdive"),
+    (21, 30, "deepdive"), (21, 30, "crosslink"), (22, 15, "deepdive"),
 ]
 AUTO_WINDOW_MIN = 55  # allow a retry on the next 30-min ping if a run fails
 
@@ -203,7 +203,6 @@ def do_auto():
             due.append((h, m, mode))
     if not due:
         print(f"[auto] {now:%H:%M} IST - no due slot")
-        return
     for h, m, mode in due:
         due_key = f"{now.date()} {h:02d}:{m:02d} {mode}"
         if state.slot_done(due_key):
@@ -216,6 +215,18 @@ def do_auto():
             print(f"[auto] {mode} failed: {e}")
             continue
         state.mark_slot(due_key)
+
+    # quiz drip — one question per 30-min bucket on every ping, independent
+    # of story slots (cron pings ~every 30 min -> ~1 question/30 min)
+    quiz_key = f"quiz-drip {now.date()} {now.hour:02d}:{(now.minute // 30) * 30:02d}"
+    if not state.slot_done(quiz_key):
+        print(f"[auto] {now:%H:%M} IST - quiz drip")
+        try:
+            do_quiz()
+        except Exception as e:
+            print(f"[auto] quiz drip failed: {e}")
+        else:
+            state.mark_slot(quiz_key)
 
 
 MODES = {
