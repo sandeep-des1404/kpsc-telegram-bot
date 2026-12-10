@@ -4153,6 +4153,38 @@
     "title_kn": "ಜೋಜಾರಿ ನದಿ ಮಾಲಿನ್ಯ: ರಾಜಸ್ಥಾನ ಸರ್ಕಾರಕ್ಕೆ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ತರಾಟೆ"
    },
    "source_url": "https://www.thehindu.com/news/national/complete-paralysis-supreme-court-pulls-up-rajasthan-over-jojari-river-pollution-warns-of-environmental-compensation/article71800044.ece"
+  },
+  {
+   "id": 255,
+   "ts": "2026-12-10T16:03:08.768651+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತೀಯ ಸಂವಿಧಾನದ ಪ್ರಕಾರ, ಯಾವುದೇ ವಿಧೇಯಕವು 'ಧನ ವಿಧೇಯಕ' (Money Bill) ಹೌದೋ ಅಲ್ಲವೋ ಎಂದ",
+   "title_kn": "ಲೋಕಸಭೆ ಮತ್ತು ಧನ ವಿಧೇಯಕ",
+   "tags": [
+    "Polity",
+    "Indian Constitution",
+    "Lok Sabha",
+    "Money Bill"
+   ],
+   "link": "https://t.me/spardha_sandesha/255",
+   "data": {
+    "question": "ಭಾರತೀಯ ಸಂವಿಧಾನದ ಪ್ರಕಾರ, ಯಾವುದೇ ವಿಧೇಯಕವು 'ಧನ ವಿಧೇಯಕ' (Money Bill) ಹೌದೋ ಅಲ್ಲವೋ ಎಂದು ನಿರ್ಣಯಿಸುವ ಅಂತಿಮ ಅಧಿಕಾರವನ್ನು ಲೋಕಸಭೆಯ ಸಭಾಪತಿಗೆ (Speaker) ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯ (Article) ಅಡಿಯಲ್ಲಿ ನೀಡಲಾಗಿದೆ?",
+    "options": [
+     "ವಿಧಿ 108 (Article 108)",
+     "ವಿಧಿ 110(3) (Article 110(3))",
+     "ವಿಧಿ 112 (Article 112)",
+     "ವಿಧಿ 117 (Article 117)"
+    ],
+    "correct": 1,
+    "explanation": "ಸಂವಿಧಾನದ ವಿಧಿ 110(3) (Article 110(3)) ರ ಪ್ರಕಾರ, ಯಾವುದೇ ವಿಧೇಯಕವು ಧನ ವಿಧೇಯಕವೇ (Money Bill) ಅಥವಾ ಅಲ್ಲವೇ ಎಂಬ ಪ್ರಶ್ನೆ ಉದ್ಭವಿಸಿದಾಗ ಲೋಕಸಭೆಯ ಸಭಾಪತಿಯ (Speaker) ನಿರ್ಧಾರವೇ ಅಂತಿಮವಾಗಿರುತ್ತದೆ. ವಿಧಿ 110 ಧನ ವಿಧೇಯಕದ ವ್ಯಾಖ್ಯಾನವನ್ನು ಒಳಗೊಂಡಿದೆ.",
+    "title_kn": "ಲೋಕಸಭೆ ಮತ್ತು ಧನ ವಿಧೇಯಕ",
+    "tags": [
+     "Polity",
+     "Indian Constitution",
+     "Lok Sabha",
+     "Money Bill"
+    ]
+   }
   }
  ]
 }
