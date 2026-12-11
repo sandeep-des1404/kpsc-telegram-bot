@@ -54,6 +54,8 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
+          QB_API_URL: ${{ secrets.QB_API_URL }}
+          QB_EXAMS: ${{ secrets.QB_EXAMS }}
         run: python -m src.main "${{ inputs.mode || 'auto' }}"
 
       - name: Commit state
