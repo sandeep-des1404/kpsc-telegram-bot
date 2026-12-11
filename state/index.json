@@ -4724,6 +4724,40 @@
     "title_kn": "ಧೋಲಾವೀರ ಗ್ರಾಮಕ್ಕೆ ಯುಎನ್ ಪ್ರವಾಸೋದ್ಯಮ ಅತ್ಯುತ್ತಮ ಗ್ರಾಮ ಗೌರವ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348366"
+  },
+  {
+   "id": 282,
+   "ts": "2026-12-11T11:31:58.147045+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದಲ್ಲಿ ಕೃಷಿ ಬೆಳೆಗಳಿಗೆ ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆಯನ್ನು (Minimum Support Price - MSP) ಶಿ",
+   "title_kn": "ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ (MSP) ನಿಯಮಗಳು",
+   "tags": [
+    "Economy",
+    "Agriculture",
+    "MSP",
+    "CACP",
+    "Government Schemes"
+   ],
+   "link": "https://t.me/spardha_sandesha/282",
+   "data": {
+    "question": "ಭಾರತದಲ್ಲಿ ಕೃಷಿ ಬೆಳೆಗಳಿಗೆ ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆಯನ್ನು (Minimum Support Price - MSP) ಶಿಫಾರಸು ಮಾಡುವ ಸಂಸ್ಥೆ ಯಾವುದು?",
+    "options": [
+     "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (Reserve Bank of India)",
+     "ಕೃಷಿ ವೆಚ್ಚಗಳು ಮತ್ತು ಬೆಲೆಗಳ ಆಯೋಗ (Commission for Agricultural Costs and Prices - CACP)",
+     "ರಾಷ್ಟ್ರೀಯ ಕೃಷಿ ಮತ್ತು ಗ್ರಾಮೀಣ ಅಭಿವೃದ್ಧಿ ಬ್ಯಾಂಕ್ (NABARD)",
+     "ನೀತಿ ಆಯೋಗ (NITI Aayog)"
+    ],
+    "correct": 1,
+    "explanation": "ಭಾರತದಲ್ಲಿ ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯದ ಅಡಿಯಲ್ಲಿರುವ ಕೃಷಿ ವೆಚ್ಚಗಳು ಮತ್ತು ಬೆಲೆಗಳ ಆಯೋಗವು (CACP) 22 ನಿಗದಿತ ಬೆಳೆಗಳಿಗೆ ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆಯನ್ನು (MSP) ಶಿಫಾರಸು ಮಾಡುತ್ತದೆ. ಇದನ್ನು ಆರ್ಥಿಕ ವ್ಯವಹಾರಗಳ ಸಂಪುಟ ಸಮಿತಿಯು (Cabinet Committee on Economic Affairs - CCEA) ಅಂತಿಮವಾಗಿ ಅನುಮೋದಿಸುತ್ತದೆ.",
+    "title_kn": "ಕನಿಷ್ಠ ಬೆಂಬಲ ಬೆಲೆ (MSP) ನಿಯಮಗಳು",
+    "tags": [
+     "Economy",
+     "Agriculture",
+     "MSP",
+     "CACP",
+     "Government Schemes"
+    ]
+   }
   }
  ]
 }
