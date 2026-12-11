@@ -4881,6 +4881,36 @@
      "Economics"
     ]
    }
+  },
+  {
+   "id": 288,
+   "ts": "2026-12-11T14:34:56.896561+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಅಂತರ-ರಾಜ್ಯ ಮಂಡಳಿಯನ್ನು ಯಾವ ಅನುಚ್ಛೇದದ ಅಡಿಯಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಗಿದೆ?",
+   "title_kn": "PYQ · KPSC FDA 2026 · Polity",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Polity"
+   ],
+   "link": "https://t.me/spardha_sandesha/288",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಅಂತರ-ರಾಜ್ಯ ಮಂಡಳಿಯನ್ನು ಯಾವ ಅನುಚ್ಛೇದದ ಅಡಿಯಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಗಿದೆ?",
+    "options": [
+     "ಅನುಚ್ಛೇದ 260",
+     "ಅನುಚ್ಛೇದ 263",
+     "ಅನುಚ್ಛೇದ 280",
+     "ಅನುಚ್ಛೇದ 356"
+    ],
+    "correct": 1,
+    "explanation": "ಭಾರತ ಸಂವಿಧಾನದ ವಿಧಿ 263 ರ ಅಡಿಯಲ್ಲಿ ಅಂತರ-ರಾಜ್ಯ ಮಂಡಳಿಯನ್ನು (Inter-State Council) ರಚಿಸಲು ಅವಕಾಶ ಕಲ್ಪಿಸಲಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Polity",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Polity"
+    ]
+   }
   }
  ]
 }
