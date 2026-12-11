@@ -1,5 +1,6 @@
 """Orchestrator. Modes: deepdive | quiz | editorial | day | crosslink | quote | auto."""
 import datetime
+import os
 import sys
 
 from . import config, generator, mailer, poster, qb, quotes, screenshot, sources, state
@@ -121,6 +122,37 @@ def do_quote():
         quotes.mark_quote_used(idx, photo_url)
 
 
+PROMO_IMAGE = os.path.join(os.path.dirname(__file__), "..", "assets",
+                           "promo-darpana-2026.jpg")
+PROMO_CAPTION = """🟨🟥 ಕರ್ನಾಟಕ ದರ್ಪಣ – 2026
+
+ಕರ್ನಾಟಕದ ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷಾರ್ಥಿಗಳಿಗಾಗಿ ವಾರ್ಷಿಕ ಪ್ರಚಲಿತ ವಿದ್ಯಮಾನಗಳ ಸಮಗ್ರ ಸಂಕಲನ.
+
+🎯KAS,FDA,SDA,PSI,PC,GROUP-C
+
+🌐Book ಲಿಂಕ್ - https://www.sandeshaacademy.com/course/2026
+
+📖 ಜನವರಿ – ನವೆಂಬರ್ 2026
+
+💰ಬೆಲೆ - Rs. 49/- ಮಾತ್ರ
+
+📲 ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ:
+ವಾಟ್ಸಾಪ್ -099026 32310
+
+📌Join - https://t.me/spardha_sandesha"""
+
+
+def do_promo():
+    """Daily product promo: poster image + caption."""
+    if not os.path.exists(PROMO_IMAGE):
+        print(f"[promo] missing {PROMO_IMAGE}")
+        return
+    res = poster.send_photo(PROMO_IMAGE, caption=PROMO_CAPTION)
+    if res:
+        state.add_post(res["message_id"], "promo", "Karnataka Darpana 2026",
+                       "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026", ["promo"])
+
+
 def _ypost_block(p, img_names):
     """Format one indexed post as a YouTube community draft block."""
     d = p.get("data") or {}
@@ -185,7 +217,7 @@ through the day - polls get the best engagement.
 # workflow_dispatch every ~30 min; the bot resolves what is due right now).
 SLOTS = [
     (5, 30, "quote"), (6, 45, "day"), (7, 15, "deepdive"), (8, 45, "deepdive"), (9, 0, "ypost"),
-    (10, 15, "deepdive"), (11, 45, "editorial"),
+    (10, 0, "promo"), (10, 15, "deepdive"), (11, 45, "editorial"),
     (13, 15, "deepdive"), (14, 45, "deepdive"), (16, 15, "deepdive"),
     (17, 45, "deepdive"), (20, 15, "deepdive"),
     (21, 30, "deepdive"), (21, 30, "crosslink"), (22, 15, "deepdive"),
@@ -232,7 +264,7 @@ def do_auto():
 MODES = {
     "deepdive": do_deepdive, "editorial": do_editorial, "quiz": do_quiz,
     "day": do_day, "crosslink": do_crosslink, "quote": do_quote,
-    "ypost": do_ypost, "auto": do_auto,
+    "ypost": do_ypost, "promo": do_promo, "auto": do_auto,
 }
 
 
