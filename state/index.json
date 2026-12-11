@@ -4568,6 +4568,36 @@
     "title_kn": "2030ರ ಆಹಾರ ಭದ್ರತಾ ಗುರಿಗಳು ಹಿನ್ನಡೆ"
    },
    "source_url": "https://www.thehindu.com/news/national/global-food-system-goals-for-2030-off-track-icrisat-calls-for-integration-of-policies/article71802954.ece"
+  },
+  {
+   "id": 275,
+   "ts": "2026-12-11T08:31:46.573186+00:00",
+   "type": "quiz",
+   "title_en": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯಗಳ ನಡುವೆ ತೆರಿಗೆ ಆದಾಯದ ಹಂಚಿ",
+   "title_kn": "ಹಣಕಾಸು ಆಯೋಗ",
+   "tags": [
+    "Polity",
+    "Constitution",
+    "Finance Commission"
+   ],
+   "link": "https://t.me/spardha_sandesha/275",
+   "data": {
+    "question": "ಭಾರತದ ಸಂವಿಧಾನದ ಯಾವ ವಿಧಿಯು (Article) ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯಗಳ ನಡುವೆ ತೆರಿಗೆ ಆದಾಯದ ಹಂಚಿಕೆಗಾಗಿ ಹಣಕಾಸು ಆಯೋಗವನ್ನು (Finance Commission) ರಚಿಸಲು ಅವಕಾಶ ಕಲ್ಪಿಸುತ್ತದೆ?",
+    "options": [
+     "ವಿಧಿ 268 (Article 268)",
+     "ವಿಧಿ 280 (Article 280)",
+     "ವಿಧಿ 275 (Article 275)",
+     "ವಿಧಿ 246 (Article 246)"
+    ],
+    "correct": 1,
+    "explanation": "ಸಂವಿಧಾನದ ವಿಧಿ 280 (Article 280) ಅನ್ವಯ, ರಾಷ್ಟ್ರಪತಿಗಳು ಪ್ರತಿ ಐದು ವರ್ಷಗಳಿಗೊಮ್ಮೆ ಅಥವಾ ಅದಕ್ಕಿಂತ ಮುಂಚಿತವಾಗಿ ಹಣಕಾಸು ಆಯೋಗವನ್ನು ರಚಿಸುತ್ತಾರೆ. ಇದು ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯಗಳ ನಡುವೆ ತೆರಿಗೆ ಆದಾಯದ ಹಂಚಿಕೆ ಮತ್ತು ಅನುದಾನದ ಬಗ್ಗೆ ಶಿಫಾರಸುಗಳನ್ನು ನೀಡುತ್ತದೆ.",
+    "title_kn": "ಹಣಕಾಸು ಆಯೋಗ",
+    "tags": [
+     "Polity",
+     "Constitution",
+     "Finance Commission"
+    ]
+   }
   }
  ]
 }
