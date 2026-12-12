@@ -5493,6 +5493,36 @@
      "Indian Physical Geography"
     ]
    }
+  },
+  {
+   "id": 319,
+   "ts": "2026-12-12T10:31:50.997607+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nವ್ಯೂಹಾತ್ಮಕ ವೇದಿಕೆಯಾಗಿರುವ ಕ್ವಾಡ್ (Quad) ಈ ಕೆಳಕಂಡ ಯಾವ ದೇಶಗಳನ್ನು ಒಳ",
+   "title_kn": "PYQ · BWSSB AE 2026 · Polity",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Polity"
+   ],
+   "link": "https://t.me/spardha_sandesha/319",
+   "data": {
+    "question": "[BWSSB AE 2026]\nವ್ಯೂಹಾತ್ಮಕ ವೇದಿಕೆಯಾಗಿರುವ ಕ್ವಾಡ್ (Quad) ಈ ಕೆಳಕಂಡ ಯಾವ ದೇಶಗಳನ್ನು ಒಳಗೊಂಡಿದೆ?",
+    "options": [
+     "ಭಾರತ, ಚೀನಾ, ಜಪಾನ್, ಆಸ್ಟ್ರೇಲಿಯಾ",
+     "ಭಾರತ, ಆಸ್ಟ್ರೇಲಿಯಾ, ಜಪಾನ್, ಯು.ಎಸ್.ಎ.",
+     "ಭಾರತ, ರಷ್ಯಾ, ಯು.ಎಸ್.ಎ, ಜಪಾನ್",
+     "ಯು.ಎಸ್.ಎ, ಯು.ಕೆ, ಫ್ರಾನ್ಸ್, ಜರ್ಮನಿ"
+    ],
+    "correct": 1,
+    "explanation": "ಕ್ವಾಡ್ (Quad - Quadrilateral Security Dialogue) ಸದಸ್ಯ ರಾಷ್ಟ್ರಗಳು: ಭಾರತ, ಆಸ್ಟ್ರೇಲಿಯಾ, ಜಪಾನ್ ಮತ್ತು ಯುನೈಟೆಡ್ ಸ್ಟೇಟ್ಸ್ ಆಫ್ ಅಮೇರಿಕಾ.",
+    "title_kn": "PYQ · BWSSB AE 2026 · Polity",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Polity"
+    ]
+   }
   }
  ]
 }
