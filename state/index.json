@@ -5073,6 +5073,36 @@
     "title_kn": "ಭಾರತದಲ್ಲಿ ಚುನಾವಣಾ ಫೆಡರಲಿಸಂ ಮತ್ತು ಆಯೋಗದ ವಿಕೇಂದ್ರೀಕರಣ"
    },
    "source_url": "https://www.thehindu.com/opinion/lead/decentralising-the-eci-a-case-for-electoral-federalism/article71805304.ece"
+  },
+  {
+   "id": 300,
+   "ts": "2026-12-12T02:31:44.364593+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nನಾಮಕರಣ ನಿಯಮಗಳ ಬಗೆಗಿನ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(a) ಜೈವಿಕ ಹೆಸ",
+   "title_kn": "PYQ · BWSSB AE 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/300",
+   "data": {
+    "question": "[BWSSB AE 2026]\nನಾಮಕರಣ ನಿಯಮಗಳ ಬಗೆಗಿನ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(a) ಜೈವಿಕ ಹೆಸರುಗಳು ಎರಡು ಪದಗಳನ್ನೊಳಗೊಂಡಿರುತ್ತವೆ.(b) ಪ್ರಥಮ ಪದವು ಕುಲದ ಹೆಸರನ್ನು ಮತ್ತು ಎರಡನೇ ಪದವು ಪ್ರಭೇದದ ಹೆಸರನ್ನು ಸೂಚಿಸುತ್ತದೆ. (c) ಕುಲದ ಹೆಸರು ಸಣ್ಣ ಅಕ್ಷರದಿಂದ ಮತ್ತು ಪ್ರಭೇದದ ಹೆಸರು ದೊಡ್ಡ ಅಕ್ಷರದಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ. (d) ಜೈವಿಕ ಹೆಸರಿನಲ…",
+    "options": [
+     "(a) ಮಾತ್ರ",
+     "(a) ಮತ್ತು (b) ಮಾತ್ರ",
+     "(a), (b) ಮತ್ತು (d)",
+     "(a), (b) ಮತ್ತು (c)"
+    ],
+    "correct": 2,
+    "explanation": "\"ದ್ವಿನಾಮಕರಣ ಪದ್ಧತಿ\" (Binomial Nomenclature) ಜೀವಿಗಳಿಗೆ ವೈಜ್ಞಾನಿಕ ಹೆಸರುಗಳನ್ನು ಇಡುವ ಈ ವಿಧಾನವನ್ನು ಜೀವಶಾಸ್ತ್ರದಲ್ಲಿ ದ್ವಿನಾಮಕರಣ ಪದ್ಧತಿ ಎನ್ನುತ್ತಾರೆ.",
+    "title_kn": "PYQ · BWSSB AE 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
