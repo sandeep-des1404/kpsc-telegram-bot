@@ -5399,6 +5399,36 @@
     "title_kn": "ಭಾರತೀಯ ಸೇನೆಯ ಹೊಸ ಎಐ ಆವಿಷ್ಕಾರ"
    },
    "source_url": "https://www.prajavani.net/news/india-news/indian-army-mandarin-translation-ai-tool-4458109"
+  },
+  {
+   "id": 315,
+   "ts": "2026-12-12T08:31:35.240981+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಹೊಂದಾಣಿಕೆಯಾಗಿವೆ?",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/315",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಹೊಂದಾಣಿಕೆಯಾಗಿವೆ?",
+    "options": [
+     "ಎರಡು ಜೋಡಿಗಳು ಮಾತ್ರ ಸರಿಯಾಗಿವೆ",
+     "ಮೂರು ಜೋಡಿಗಳು ಮಾತ್ರ ಸರಿಯಾಗಿವೆ",
+     "ನಾಲ್ಕು ಜೋಡಿಗಳು ಮಾತ್ರ ಸರಿಯಾಗಿವೆ",
+     "ಎಲ್ಲಾ ಜೋಡಿಗಳು ಸರಿಯಾಗಿವೆ."
+    ],
+    "correct": 2,
+    "explanation": "ಇಂಟರ್‌ನ್ಯಾಷನಲ್ ಲೈವ್‌ಸ್ಟಾಕ್ ರಿಸರ್ಚ್ ಇನ್‌ಟಿಟ್ಯೂಟ್ (ILRI): ಈ ಸಂಸ್ಥೆಯ ಮುಖ್ಯ ಕಚೇರಿಯು ಕೀನ್ಯಾದ ನೈರೋಬಿ ನಗರದಲ್ಲಿದೆ (ಡೆನ್ಮಾರ್ಕ್ ಅಲ್ಲ).",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
