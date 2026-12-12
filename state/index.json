@@ -5337,6 +5337,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 312,
+   "ts": "2026-12-12T07:31:28.424977+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nಸಂಕೇತಗಳು :",
+   "title_kn": "PYQ · BWSSB AE 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/312",
+   "data": {
+    "question": "[BWSSB AE 2026]\nಸಂಕೇತಗಳು :",
+    "options": [
+     "a - ii, b - i, c - v, d- iii",
+     "a - iii, b - i, c - ii, d – iv",
+     "a - v, b - iv, c - ii, d- i",
+     "a - v b - i, c - ii, d- iii"
+    ],
+    "correct": 3,
+    "explanation": "ಡೆಲ್ಲಿ ಕ್ಯಾಪಿಟಲ್ಸ್ (DC) → ಅಕ್ಷರ್ ಪಟೇಲ್ ಮುಂಬೈ ಇಂಡಿಯನ್ಸ್ (MI) → ಹಾರ್ದಿಕ್ ಪಾಂಡ್ಯ ಪಂಜಾಬ್ ಕಿಂಗ್ಸ್ (PBKS) → ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ರಾಜಸ್ಥಾನ್ ರಾಯಲ್ಸ್ (RR) → ರಿಯಾನ್ ಪರಾಗ್ ಐಪಿಎಲ್ 2026 ಪ್ರಶಸ್ತಿ ವಿಜೇತರ ಪಟ್ಟಿ…",
+    "title_kn": "PYQ · BWSSB AE 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
