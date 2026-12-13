@@ -6445,6 +6445,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 366,
+   "ts": "2026-12-13T13:32:02.905216+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಬ್ಯಾಕ್ಟಿರಿಯಾ ಮತ್ತು ಶಿಲೀಂಧ್ರಗಳಿಂದ ಉತ್ಪಾದಿಸಲ್ಪಡದ ಔಷಧಿಯು",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/366",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಬ್ಯಾಕ್ಟಿರಿಯಾ ಮತ್ತು ಶಿಲೀಂಧ್ರಗಳಿಂದ ಉತ್ಪಾದಿಸಲ್ಪಡದ ಔಷಧಿಯು",
+    "options": [
+     "ಸ್ಟ್ರೆಪ್ಟೋಮೈಸಿನ್",
+     "ಟೆಟ್ರಾಸೈಕ್ಲಿನ್",
+     "ಎರಿಥ್ರೋಮೈಸಿನ್",
+     "ಕ್ಲೋರಂಫೆನಿಕೊಲ್"
+    ],
+    "correct": 3,
+    "explanation": "ನೈಸರ್ಗಿಕ ಮೂಲದಿಂದ ದೊರೆಯುವ ಪ್ರತಿಜೀವಕಗಳು: ಸ್ಟ್ರೆಪ್ಟೋಮೈಸಿನ್, ಟೆಟ್ರಾಸೈಕ್ಲಿನ್ ಹಾಗೂ ಎರಿಥ್ರೋಮೈಸಿನ್ - ಇವುಗಳನ್ನು ಪ್ರಮುಖವಾಗಿ ಸ್ಟ್ರೆಪ್ಟೋಮೈಸಿಸ್ (Streptomyces) ಜಾತಿಗೆ ಸೇರಿದ ಬ್ಯಾಕ್ಟೀರಿಯಾಗಳಿಂದ…",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
