@@ -6289,6 +6289,36 @@
      "Environment"
     ]
    }
+  },
+  {
+   "id": 358,
+   "ts": "2026-12-13T10:31:39.399190+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಕರ್ನಾಟಕದಲ್ಲಿನ ಈ ಕೆಳಕಂಡ ಶಿಖರಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(a) ತಡಿಯಾಂಡಮ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Karnataka Physical Geography",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Karnataka Physical Geography"
+   ],
+   "link": "https://t.me/spardha_sandesha/358",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಕರ್ನಾಟಕದಲ್ಲಿನ ಈ ಕೆಳಕಂಡ ಶಿಖರಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(a) ತಡಿಯಾಂಡಮೊಳ್(b) ಬಾಬಾಬುಡನ್ ಗಿರಿ (c) ಕುದುರೆಮುಖ (d) ಕುಮಾರ ಪರ್ವತ ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಹೆಚ್ಚು ಎತ್ತರದಿಂದ ಕಡಿಮೆ ಎತ್ತರದ ಶಿಖರಗಳ ಸರಿಯಾದ ಕ್ರಮ ಯಾವುದು?",
+    "options": [
+     "(c), (b), (d) ಮತ್ತು (a)",
+     "(b), (c), (a) ಮತ್ತು (d)",
+     "(b), (c), (d) ಮತ್ತು (a)",
+     "(c), (b), (a) ಮತ್ತು (d)"
+    ],
+    "correct": 1,
+    "explanation": "ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಪರ್ವತ ಶಿಖರಗಳು ಶಿಖರದ ಹೆಸರು | ಜಿಲ್ಲೆ | ಎತ್ತರ(ಮೀ) ಮುಳ್ಳಯ್ಯನಗಿರಿ | ಚಿಕ್ಕಮಗಳೂರು | ~1,930 ಮೀ ಬಾಬಾಬುಡನ್‌ಗಿರಿ (ಚಂದ್ರದ್ರೋಣ ಪರ್ವತ) | ಚಿಕ್ಕಮಗಳೂರು | ~1,895 ಮೀ ಕುದುರೆಮುಖ | ಚಿಕ್ಕಮಗಳೂರು |…",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Karnataka Physical Geography",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Karnataka Physical Geography"
+    ]
+   }
   }
  ]
 }
