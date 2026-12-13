@@ -6475,6 +6475,36 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 367,
+   "ts": "2026-12-13T14:31:43.316522+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಕೆಳಗಿನ ಯಾರು ಐ.ಎನ್.ಎ.ಕೆಂಪುಕೋಟೆ ವಿಚಾರಣೆಯ ಭಾಗವಾಗಿರಲಿಲ್ಲ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Modern Indian History",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Modern Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/367",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಕೆಳಗಿನ ಯಾರು ಐ.ಎನ್.ಎ.ಕೆಂಪುಕೋಟೆ ವಿಚಾರಣೆಯ ಭಾಗವಾಗಿರಲಿಲ್ಲ",
+    "options": [
+     "ಷಾ ನವಾಜ್",
+     "ಲಕ್ಷ್ಮೀ ಸೆಹಗಲ್",
+     "ಗ್ಯಾನಿ ಪ್ರೀತಮ್ ಸಿಂಗ್",
+     "ಗುರ್‌ಬಕ್ಸ್ ಸಿಂಗ್ ಧಿಲ್ಲೋನ್"
+    ],
+    "correct": 2,
+    "explanation": "ಐ.ಎನ್.ಎ. (INA) ಕೆಂಪುಕೋಟೆ ವಿಚಾರಣೆ ಬ್ರಿಟಿಷ್ ಆಡಳಿತವು 1945-46 ರಲ್ಲಿ ‘ಆಜಾದ್ ಹಿಂದ್ ಫೌಜ್' ನಾಯಕರ ಮೇಲೆ ದೇಶದ್ರೋಹದ ಆರೋಪ ಹೊರಿಸಿ ನಡೆಸಿದ ಐತಿಹಾಸಿಕ ವಿಚಾರಣೆಯೇ ಕೆಂಪುಕೋಟೆ ವಿಚಾರಣೆ (Red Fort Trials) ಆಗಿದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Modern Indian History",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Modern Indian History"
+    ]
+   }
   }
  ]
 }
