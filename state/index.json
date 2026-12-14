@@ -7273,6 +7273,36 @@
      "Current Affairs"
     ]
    }
+  },
+  {
+   "id": 409,
+   "ts": "2026-12-14T14:31:53.029796+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಒಂದು ಕಂಪನಿಯ ಒಂದು ನಿರ್ದಿಷ್ಟ ತಿಂಗಳ ಒಟ್ಟು ಖರ್ಚು ರೂ. 6000. ವಿವ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/409",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಒಂದು ಕಂಪನಿಯ ಒಂದು ನಿರ್ದಿಷ್ಟ ತಿಂಗಳ ಒಟ್ಟು ಖರ್ಚು ರೂ. 6000. ವಿವಿಧ ವೆಚ್ಚದ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಕೆಳಗೆ ಕೊಟ್ಟಿರುವ ಪೈ ರೇಖಾಚಿತ್ರವು ಸೂಚಿಸುತ್ತದೆ.",
+    "options": [
+     "I 25% , II 25% , III 30%, IV 20%",
+     "I 25% , II 25%, III 20%, IV 30%",
+     "I 30% , II 25% III 25%, IV 20%",
+     "I 25% , II 25% , III 25% , IV 20%"
+    ],
+    "correct": 1,
+    "explanation": "ಪೈ ಚಾರ್ಟ್‌ನ ಸಂಪೂರ್ಣ ಕೋನವು 360o ಇರುತ್ತದೆ. ಡಿಗ್ರಿಗಳನ್ನು ಶೇಕಡಾವಾರಿಗೆ ಪರಿವರ್ತಿಸಿ. ಕಚ್ಚಾ ವಸ್ತುಗಳು = ಭಾಗ / 360 × 100 ಸಾಗಣೆಗಳು = ಭಾಗ / 360 × 100 ವಿದ್ಯುಚ್ಛಕ್ತಿ = ಭಾಗ / 360 × 100 ಹೆಚ್ಚುವರಿ ವೆಚ್ಚಗಳು…",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
