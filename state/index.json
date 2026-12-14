@@ -6787,6 +6787,47 @@
      "Current Affairs"
     ]
    }
+  },
+  {
+   "id": 386,
+   "ts": "2026-12-14T04:31:28.855218+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/386"
+  },
+  {
+   "id": 387,
+   "ts": "2026-12-14T04:31:35.713660+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಪರಿವರ್ತನ ಮಂಡಲದ (ಟ್ರೊಪೊಸ್ಪಿಯರ್) ಮಾಲಿನ್ಯಕ್ಕೆ ಕಾರಣವಾಗುವ ಅನಿ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Environment",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Environment"
+   ],
+   "link": "https://t.me/spardha_sandesha/387",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಪರಿವರ್ತನ ಮಂಡಲದ (ಟ್ರೊಪೊಸ್ಪಿಯರ್) ಮಾಲಿನ್ಯಕ್ಕೆ ಕಾರಣವಾಗುವ ಅನಿಲಗಳು",
+    "options": [
+     "SO2, CO ಮತ್ತು N2",
+     "NO2, SO2, ಮತ್ತು 02",
+     "SO2, NO ಮತ್ತು CO",
+     "CO, CO2, ಮತ್ತು H2"
+    ],
+    "correct": 2,
+    "explanation": "ಭೂಮಿಯ ವಾತಾವರಣದ ತಳಪದರವನ್ನು ಟ್ರೊಪೊಸ್ಪಿಯರ್ (Troposphere) ಅಥವಾ ಪರಿವರ್ತನ ಮಂಡಲ ಎನ್ನುತ್ತಾರೆ. ನಾವು ಸೇವಿಸುವ ಗಾಳಿ ಮತ್ತು ಹವಾಮಾನದ ಸಕಲ ಬದಲಾವಣೆಗಳು ಇಲ್ಲಿಯೇ ಜರುಗುತ್ತವೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Environment",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Environment"
+    ]
+   }
   }
  ]
 }
