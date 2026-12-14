@@ -7243,6 +7243,36 @@
      "Environment"
     ]
    }
+  },
+  {
+   "id": 407,
+   "ts": "2026-12-14T13:31:56.453136+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nಭಾರತದ LVM3 ಉಡಾವಣಾ ವಾಹನವು ನವೆಂಬರ್ 02, 2025 ರಂದು CMS-03 ಉಪಗ್ರಹವನ್ನ",
+   "title_kn": "PYQ · KPSC SDA 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/407",
+   "data": {
+    "question": "[KPSC SDA 2026]\nಭಾರತದ LVM3 ಉಡಾವಣಾ ವಾಹನವು ನವೆಂಬರ್ 02, 2025 ರಂದು CMS-03 ಉಪಗ್ರಹವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಡಾವಣೆ ಮಾಡಿತು. CMS-03 ಇದು ಉಪಗ್ರಹ.",
+    "options": [
+     "ನೇವಿಗೇಷನ್",
+     "ಕಮ್ಯುನಿಕೇಷನ್",
+     "ರಿಮೋಟ್ ಸೆನ್ಸಿಂಗ್",
+     "ಅಸ್ಟ್ರೊನೋಮಿಕಲ್"
+    ],
+    "correct": 1,
+    "explanation": "ವ್ಯಾಖ್ಯಾನ: CMS-03 ಅಂದರೆ Communication Satellite - 03 (ಸಂವಹನ ಉಪಗ್ರಹ-03). ಇದು ಭಾರತೀಯ ಬಾಹ್ಯಾಕಾಶ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆ (ISRO) ರೂಪಿಸಿರುವ ಉಪಗ್ರಹಗಳ ಸರಣಿಯಾಗಿದ್ದು, ದೂರಸಂಪರ್ಕ ವ್ಯವಸ್ಥೆ, ಟೆಲಿವಿಷನ್ ಪ್ರಸಾರ,",
+    "title_kn": "PYQ · KPSC SDA 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
