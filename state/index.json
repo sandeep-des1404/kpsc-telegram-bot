@@ -7727,6 +7727,36 @@
      "Modern Indian History"
     ]
    }
+  },
+  {
+   "id": 433,
+   "ts": "2026-12-15T07:31:37.753614+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಹಣಕಾಸು ನೀತಿ ಸಮಿತಿ (MPC)ಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Economics",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Economics"
+   ],
+   "link": "https://t.me/spardha_sandesha/433",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಹಣಕಾಸು ನೀತಿ ಸಮಿತಿ (MPC)ಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ/ಹೇಳಿಕೆಗಳು ಸರಿಯಾಗಿದೆ/ವೆ?\n(a) MPC ಯು ಆರು ಜನ ಸದಸ್ಯರನ್ನು ಹೊಂದಿರುತ್ತದೆ. (b) MPC ಯು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾದ ಬೆಂಚ್‌ಮಾರ್ಕ್ ಬಡ್ಡಿದರಗಳನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ. (c) ಕೇಂದ್ರ ಹಣಕಾಸು ಮಂತ್ರಿಗಳು MPC ಯ ಮುಖ್ಯಸ್ಥರಾಗಿರುತ್ತಾರೆ. ಈ ಕೆ…",
+    "options": [
+     "(a) ಮಾತ್ರ",
+     "(a) ಮತ್ತು (b)",
+     "(b) ಮತ್ತು (c)",
+     "(a) ಮತ್ತು (c)"
+    ],
+    "correct": 1,
+    "explanation": "ಹಣಕಾಸು ನೀತಿ ಸಮಿತಿ (Monetary Policy Committee - MPC) ಹಣಕಾಸು ನೀತಿ ಸಮಿತಿ ಎಂಬುದು ಭಾರತದಲ್ಲಿ ಹಣದುಬ್ಬರವನ್ನು ನಿಯಂತ್ರಿಸಲು ಮತ್ತು ಬಡ್ಡಿದರಗಳನ್ನು ನಿರ್ಧರಿಸಲು ಸ್ಥಾಪಿಸಲಾದ ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ (RBI)…",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Economics",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Economics"
+    ]
+   }
   }
  ]
 }
