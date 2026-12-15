@@ -7556,6 +7556,47 @@
      "Karnataka Human Geography"
     ]
    }
+  },
+  {
+   "id": 425,
+   "ts": "2026-12-15T04:31:46.159906+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/425"
+  },
+  {
+   "id": 426,
+   "ts": "2026-12-15T04:31:47.991430+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nX ಮತ್ತು Y ಇಬ್ಬರು ಬೆರಳಚ್ಚುಗಾರರು, ಒಂದು ಮಧ್ಯಾಹ್ನ ಅವರಿಗೆ ತಲಾ 6",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/426",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nX ಮತ್ತು Y ಇಬ್ಬರು ಬೆರಳಚ್ಚುಗಾರರು, ಒಂದು ಮಧ್ಯಾಹ್ನ ಅವರಿಗೆ ತಲಾ 60 ಪುಟಗಳನ್ನು ಬೆರಳಚ್ಚು ಮಾಡಲು ಕೊಡಲಾಯಿತು. ಅವರು ಕೆಲಸವನ್ನು ಸಮನಾಗಿ ಹಂಚಿಕೊಂಡರು. ಆದರೆ Y, X ಗಿಂತ 30 ನಿಮಿಷ ಮೊದಲೇ ಮುಗಿಸಿದನು. X ಇದೇ ಕೆಲಸವನ್ನು ಮಾಡಲು ಎರಡು ಗಂಟೆ ತೆಗೆದುಕೊಂಡನು. ಮರುದಿನ ಮಧ್ಯಾಹ್ನ ಅವರಿಗೆ 84 ಪುಟಗಳನ್ನು ಬೆರಳಚ್ಚು ಮಾಡಲು…",
+    "options": [
+     "48",
+     "42",
+     "36",
+     "38"
+    ],
+    "correct": 2,
+    "explanation": "ಒಟ್ಟು ಪುಟಗಳು = 60. ಸಮನಾಗಿ ಹಂಚಿಕೊಂಡಿದ್ದರಿಂದ ತಲಾ 60 ಪುಟಗಳು. X ತೆಗೆದುಕೊಂಡ ಸಮಯ = 2 ಗಂಟೆಗಳು (120 ನಿಮಿಷಗಳು). X ನ ಕೆಲಸದ ವೇಗ = 60/120 = 1/2 ಪುಟ/ನಿಮಿಷ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
