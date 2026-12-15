@@ -7883,6 +7883,36 @@
      "Karnataka Physical Geography"
     ]
    }
+  },
+  {
+   "id": 440,
+   "ts": "2026-12-15T10:31:20.022430+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(a) ಕಣ್ಣನ್ನು ಪ್ರವೇಶಿಸುವ ಬೆಳಕಿನ ಕಿರ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/440",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಪರಿಗಣಿಸಿ.\n(a) ಕಣ್ಣನ್ನು ಪ್ರವೇಶಿಸುವ ಬೆಳಕಿನ ಕಿರಣಗಳ ವಕ್ರೀಭವನವು ಕಾರ್ನಿಯಾದ ಹೊರ ಮೇಲ್ಮೈಯಲ್ಲಿ ಉಂಟಾಗುತ್ತದೆ. (b) ಕಣ್ಣಿನೊಳಗೆ ಪ್ರವೇಶಿಸುವ ಬೆಳಕಿನ ಪ್ರಮಾಣವನ್ನು ಕಣ್ಣಿನ ಪಾಪೆ (Pupil) ನಿಯಂತ್ರಿಸುತ್ತದೆ. (c) ಕಣ್ಣಿನ ಮಸೂರವು ವಸ್ತುವಿನ ಮಿಥ್ಯ ಪ್ರತಿಬಿಂಬವನ್ನು ಅಕ್ಷಿಪಟಲದ ಮೇಲೆ ಉಂಟು ಮಾಡುತ್…",
+    "options": [
+     "a ಮತ್ತು b ಮಾತ್ರ",
+     "b ಮತ್ತು c ಮಾತ್ರ",
+     "a ಮತ್ತು c ಮಾತ್ರ",
+     "a, b ಮತ್ತು c"
+    ],
+    "correct": 0,
+    "explanation": "ಕಣ್ಣಿನ ಮಸೂರವು (Lens) ಅಕ್ಷಿಪಟಲದ (Retina) ಮೇಲೆ ವಸ್ತುವಿನ ನೈಜ ಮತ್ತು ತಲೆಕೆಳಗಾದ (Real and Inverted) ಬಿಂಬವನ್ನು ಮೂಡಿಸುತ್ತದೆ, ‘ಮಿಥ್ಯ' (Virtual) ಬಿಂಬವನ್ನಲ್ಲ.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
