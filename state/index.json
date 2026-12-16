@@ -8831,6 +8831,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 486,
+   "ts": "2026-12-16T13:31:39.319921+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nವಾರ್ಷಿಕ ಶೇಕಡಾ 5ರ ಚಕ್ರಬಡ್ಡಿ ದರದಲ್ಲಿ ರೂ. 800 ಎಷ್ಟು ಸಮಯದಲ್ಲಿ ರೂ. 88",
+   "title_kn": "PYQ · KPSC SDA 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/486",
+   "data": {
+    "question": "[KPSC SDA 2026]\nವಾರ್ಷಿಕ ಶೇಕಡಾ 5ರ ಚಕ್ರಬಡ್ಡಿ ದರದಲ್ಲಿ ರೂ. 800 ಎಷ್ಟು ಸಮಯದಲ್ಲಿ ರೂ. 882 ಆಗುತ್ತದೆ?",
+    "options": [
+     "1 ವರ್ಷ",
+     "5 ವರ್ಷಗಳು",
+     "4 ವರ್ಷಗಳು",
+     "2 ವರ್ಷಗಳು"
+    ],
+    "correct": 3,
+    "explanation": "ಅಸಲು (P) = ರೂ. 800 ಮೊತ್ತ (A) = ರೂ. 882 ಬಡ್ಡಿ ದರ (Rate - R) = 5% ಸಮಯ = ? ಗಣಿತದ ನಿಯಮದ ಪ್ರಕಾರ, 21ರ ವರ್ಗ 441 ಹಾಗೂ 20ರ ವರ್ಗ 400 ಆಗಿರುವುದರಿಂದ n = 2 ವರ್ಷಗಳು. ಮತ್ತೊಂದು ವಿಧಾನ ಅಸಲು (P) = ರೂ.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
