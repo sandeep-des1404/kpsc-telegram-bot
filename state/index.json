@@ -8583,6 +8583,36 @@
     "title_kn": "ಲೋಕಸಭಾ ಸಂಖ್ಯಾಬಲ ಹೆಚ್ಚಳ ಪ್ರಶ್ನಿಸಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ವಿಚಾರಣೆ"
    },
    "source_url": "https://www.prajavani.net/news/india-news/supreme-court-agrees-to-hear-plea-challenging-lok-sabha-strength-increase-4466274"
+  },
+  {
+   "id": 475,
+   "ts": "2026-12-16T08:31:28.953988+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nಒಂದು ವಿಮಾನವು ತನ್ನ ಪ್ರಾರಂಭಿಕ ವೇಗವನ್ನು 60 km/hr ಹೆಚ್ಚಿಸಿದಾಗ 1200 k",
+   "title_kn": "PYQ · BWSSB AE 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/475",
+   "data": {
+    "question": "[BWSSB AE 2026]\nಒಂದು ವಿಮಾನವು ತನ್ನ ಪ್ರಾರಂಭಿಕ ವೇಗವನ್ನು 60 km/hr ಹೆಚ್ಚಿಸಿದಾಗ 1200 km ಅಂತರವನ್ನು ಕ್ರಮಿಸಲು 1 ಗಂಟಿ ಕಡಿಮೆ ಅವಧಿಯನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಹಾಗಾದರೆ ವಿಮಾನದ ಪ್ರಾರಂಭಿಕ ವೇಗ ಎಷ್ಟು?",
+    "options": [
+     "150 km/hr",
+     "200 km/hr",
+     "240 km/hr",
+     "300 km/hr"
+    ],
+    "correct": 2,
+    "explanation": "ನೀಡಲಾದ ದತ್ತಾಂಶ: ಒಟ್ಟು ದೂರ (D) = 1200 km ವಿಮಾನದ ಮೂಲ ವೇಗವನ್ನು x km/hr ಎಂದು ಪರಿಗಣಿಸೋಣ. ಪರಿಷ್ಕೃತ ಹೊಸ ವೇಗ = (x + 60) km/hr ಸಮಯಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ = 1 ಗಂಟೆ ಮೂಲ ವೇಗದ ಸಮಯ - ಹೊಸ ವೇಗದ ಸಮಯ = 1 ಗಂಟೆ ಈ…",
+    "title_kn": "PYQ · BWSSB AE 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
