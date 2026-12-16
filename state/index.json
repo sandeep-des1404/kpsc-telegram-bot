@@ -8351,6 +8351,47 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 464,
+   "ts": "2026-12-16T04:31:10.599030+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/464"
+  },
+  {
+   "id": 465,
+   "ts": "2026-12-16T04:31:17.991186+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\n‘ಕಡು ಬಡತನ ಮುಕ್ತ ಭಾರತದ ಪ್ರಥಮ ರಾಜ್ಯ’ ಎಂದು ಇತ್ತೀಚೆಗೆ ಘೋಷಣೆ ಮಾಡುವ ಮೂ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/465",
+   "data": {
+    "question": "[KPSC FDA 2026]\n‘ಕಡು ಬಡತನ ಮುಕ್ತ ಭಾರತದ ಪ್ರಥಮ ರಾಜ್ಯ’ ಎಂದು ಇತ್ತೀಚೆಗೆ ಘೋಷಣೆ ಮಾಡುವ ಮೂಲಕ ಸುದ್ದಿಯಲ್ಲಿರುವ ಭಾರತದ ರಾಜ್ಯ ಯಾವುದು?",
+    "options": [
+     "ತಮಿಳುನಾಡು",
+     "ಕೇರಳ",
+     "ಕರ್ನಾಟಕ",
+     "ತ್ರಿಪುರಾ"
+    ],
+    "correct": 1,
+    "explanation": "Multidimensional Poverty Index - MPI ನೀತಿ ಆಯೋಗದ ವರದಿ: ನೀತಿ ಆಯೋಗದ ಬಹು ಆಯಾಮದ ಬಡತನ ಸೂಚ್ಯಂಕದ (Multidimensional Poverty Index - MPI) ಪ್ರಕಾರ ಕೇರಳ ರಾಜ್ಯವು ಭಾರತದಲ್ಲೇ ಅತ್ಯಂತ ಕಡಿಮೆ ಬಡತನ ಹೊಂದಿರುವ…",
+    "title_kn": "PYQ · KPSC FDA 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
