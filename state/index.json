@@ -8861,6 +8861,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 487,
+   "ts": "2026-12-16T14:35:12.848020+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಇದರ ಮೌಲ್ಯವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/487",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಇದರ ಮೌಲ್ಯವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "options": [
+     "12",
+     "11",
+     "10",
+     "9"
+    ],
+    "correct": 1,
+    "explanation": "ಪರಿಹರಿಸುವ ಕ್ರಮ: ನೀಡಿರುವ ಸಂಖ್ಯೆಯನ್ನು (110) ಎರಡು ಪಕ್ಕಪಕ್ಕದ ಸಂಖ್ಯೆಗಳ ಗುಣಾಮುಖವಾಗಿ ವಿಂಗಡಿಸಿ. 110 = 10 × 11 ಸಂಖ್ಯೆಗಳ ಮಧ್ಯೆ ಧನಾತ್ಮಕ (+) ಚಿಹ್ನೆ ಇದ್ದರೆ, ಅಪವರ್ತನಗಳಲ್ಲಿ ದೊಡ್ಡ ಮೌಲ್ಯವೇ ಉತ್ತರವಾಗುತ್ತದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
