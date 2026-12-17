@@ -9629,6 +9629,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 528,
+   "ts": "2026-12-17T13:31:12.953918+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಏಪ್ರಿಲ್ 2026 ರಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಭಾರತದ ಹೈ ಕಮೀಷನರ್ ಆಗಿ ನ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/528",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಏಪ್ರಿಲ್ 2026 ರಲ್ಲಿ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಭಾರತದ ಹೈ ಕಮೀಷನರ್ ಆಗಿ ನೇಮಕ ಗೊಂಡವರು ಯಾರು?",
+    "options": [
+     "ಪ್ರಣಯ್ ವರ್ಮ",
+     "ಸುರೀಂದರ್ ಭಗತ್",
+     "ವಿಕ್ರಮ್ ದೊರೈಸ್ವಾಮಿ",
+     "ದಿನೇಶ್ ತ್ರಿವೇದಿ"
+    ],
+    "correct": 3,
+    "explanation": "ಏಪ್ರಿಲ್ 27, 2026ರಂದು ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯವು ದಿನೇಶ್ ತ್ರಿವೇದಿ ಅವರನ್ನು ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಭಾರತದ ಮುಂದಿನ ಹೈ ಕಮೀಷನರ್ ಆಗಿ ನೇಮಕ ಮಾಡಿದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
