@@ -52,17 +52,19 @@ def _to_quiz(q):
     opts = _option_texts(q)
     if not opts or len(opts) < 4:
         return None
+    opts = opts[:4]
+    if any(len(o) > OPTION_LIMIT for o in opts):
+        return None  # option over Telegram's 100-char limit — skip, don't truncate
     correct = _correct_idx(q, opts)
     if not (0 <= correct < len(opts)):
         return None
-    opts = [o[:OPTION_LIMIT] for o in opts[:4]]
     exam = q.get("examName") or "KPSC"
     year = q.get("year") or ""
     subject = q.get("subject") or ""
     header = f"[{exam} {year}]".replace("  ", " ").strip()
     question = f"{header}\n{q['question'].strip()}"
     if len(question) > QUESTION_LIMIT:
-        question = question[:QUESTION_LIMIT].rstrip() + "…"
+        return None  # too long for a poll — skip entirely, never truncate mid-question
     return {
         "question": question,
         "options": opts,
@@ -92,8 +94,19 @@ def fetch_pyq(exams=None, subject=None):
         try:
             r = requests.get(f"{config.QB_API_URL}/api/question-bank/random",
                              params=params, timeout=30)
-            cands = [c for c in (_to_quiz(q) for q in r.json().get("data", []))
-                     if c and c["_qid"] not in used]
+            cands = []
+            for q in r.json().get("data", []):
+                qid = str(q.get("_id"))
+                if qid in used:
+                    continue
+                qz = _to_quiz(q)
+                if qz:
+                    cands.append(qz)
+                else:
+                    # unpostable (too long, option images, bad answer) —
+                    # mark used so we never re-sample it
+                    state.mark_qid(qid)
+                    used.add(qid)
             if cands:
                 return random.choice(cands)
         except Exception as e:
