@@ -92,6 +92,14 @@ def related_posts(tags, n=6, exclude_id=None):
     return related[:n]
 
 
+def load_broadcast():
+    return _load(config.BROADCAST_PATH, {"jobs": []})
+
+
+def save_broadcast(data):
+    _save(config.BROADCAST_PATH, data)
+
+
 def load_qids():
     return set(_load(config.QIDS_PATH, {"qids": []}).get("qids", []))
 

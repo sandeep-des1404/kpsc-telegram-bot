@@ -3,7 +3,8 @@ import datetime
 import os
 import sys
 
-from . import config, generator, mailer, poster, qb, quotes, screenshot, sources, state
+from . import broadcast, config, generator, mailer, poster, qb, quotes, \
+    screenshot, sources, state
 
 
 def _story_pipeline(article, gen_fn, assemble_fn, kind):
@@ -260,11 +261,18 @@ def do_auto():
         else:
             state.mark_slot(quiz_key)
 
+    # broadcast queue — scheduled IG/YouTube posts + Telegram link shares
+    try:
+        broadcast.process_queue()
+    except Exception as e:
+        print(f"[auto] broadcast queue failed: {e}")
+
 
 MODES = {
     "deepdive": do_deepdive, "editorial": do_editorial, "quiz": do_quiz,
     "day": do_day, "crosslink": do_crosslink, "quote": do_quote,
     "ypost": do_ypost, "promo": do_promo, "auto": do_auto,
+    "broadcast": broadcast.process_queue,
 }
 
 
