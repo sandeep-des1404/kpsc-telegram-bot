@@ -9319,6 +9319,36 @@
      "Ancient Indian History"
     ]
    }
+  },
+  {
+   "id": 511,
+   "ts": "2026-12-17T07:31:10.835330+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಎಲೆಕ್ಟಿಕ್ ಪ್ಯೂಜ್‌ನ ಕಾರ್ಯಾಚರಣೆಯ ತತ್ವವು ಇದನ್ನು ಅವಲಂಬಿಸಿರುತ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/511",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಎಲೆಕ್ಟಿಕ್ ಪ್ಯೂಜ್‌ನ ಕಾರ್ಯಾಚರಣೆಯ ತತ್ವವು ಇದನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ.",
+    "options": [
+     "ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ಕಾಂತೀಯ ಪರಿಣಾಮ",
+     "ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ಚೌಲ್‌ನ ತಾಪೀಯ ಪರಿಣಾಮ",
+     "ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ರಾಸಾಯನಿಕ ಪರಿಣಾಮ",
+     "ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ಯಾಂತ್ರಿಕ ಪರಿಣಾಮ"
+    ],
+    "correct": 1,
+    "explanation": "ಎಲೆಕ್ಟ್ರಿಕ್ ಫ್ಯೂಸ್ ಎಲೆಕ್ಟ್ರಿಕ್ ಫ್ಯೂಸ್ ಎನ್ನುವುದು ಗೃಹಬಳಕೆಯ ವಿದ್ಯುತ್ ಉಪಕರಣಗಳು ಹಾಗೂ ಮಂಡಲಗಳನ್ನು ಅಧಿಕ ವಿದ್ಯುತ್ ಪ್ರವಾಹದಿಂದ ರಕ್ಷಿಸುವ ಮುನ್ನೆಚ್ಚರಿಕೆ ಸಾಧನವಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
