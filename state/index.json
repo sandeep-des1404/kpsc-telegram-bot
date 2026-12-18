@@ -10329,6 +10329,36 @@
     "title_kn": "ಇಂಡಿಯಾ ಆಪ್ಟೆಲ್ ಲಿಮಿಟೆಡ್‌ಗೆ 'Schedule A' ಸ್ಥಾನಮಾನ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351362"
+  },
+  {
+   "id": 563,
+   "ts": "2026-12-18T11:31:47.483834+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಈ ಕೆಳಗಿನವುಗಳನ್ನು ಕಾಲಾನುಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ.\n(a) ಪೈಕಾ ದಂಗೆ (",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Modern Indian History",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Modern Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/563",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಈ ಕೆಳಗಿನವುಗಳನ್ನು ಕಾಲಾನುಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ.\n(a) ಪೈಕಾ ದಂಗೆ (b) ಕೂಕಾ ಚಳುವಳಿ (c) ಧೋಂಡಿಯಾ ವಾಘನ ದಂಗೆ (d) ದಿವಾನ್ ವೇಲು ತಂಪಿಯ ದಂಗೆ",
+    "options": [
+     "(c), (d), (a), (b)",
+     "(a), (b), (c), (d)",
+     "(a), (c), (d), (b)",
+     "(c), (a), (b), (d)"
+    ],
+    "correct": 0,
+    "explanation": "ಧೋಂಡಿಯಾ ವಾಘನ ದಂಗೆ (1799–1800) ಹಿನ್ನೆಲೆ: ನಾಲ್ಕನೇ ಮೈಸೂರು ಯುದ್ಧದಲ್ಲಿ ಟಿಪ್ಪು ಸುಲ್ತಾನನ ಮರಣದ ನಂತರ, ಅವನ ಸೈನ್ಯದಲ್ಲಿದ್ದ ಧೋಂಡಿಯಾ ವಾಘನು ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ದಂಗೆಯೆದ್ದನು.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Modern Indian History",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Modern Indian History"
+    ]
+   }
   }
  ]
 }
