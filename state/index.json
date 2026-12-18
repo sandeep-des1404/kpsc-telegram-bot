@@ -10267,6 +10267,36 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 560,
+   "ts": "2026-12-18T10:31:23.110115+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಸಾಮಾನ್ಯ ದೃಷ್ಟಿ ಹೊಂದಿರುವ ಯುವ ವಯಸ್ಕರಿಗೆ ಕಣ್ಣಿನ ಕನಿಷ್ಠ ಸ್ಪಷ್ಟ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/560",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಸಾಮಾನ್ಯ ದೃಷ್ಟಿ ಹೊಂದಿರುವ ಯುವ ವಯಸ್ಕರಿಗೆ ಕಣ್ಣಿನ ಕನಿಷ್ಠ ಸ್ಪಷ್ಟ ದೃಷ್ಟಿದೂರ.",
+    "options": [
+     "25 m",
+     "2.5 cm",
+     "25 cm",
+     "2 cm"
+    ],
+    "correct": 2,
+    "explanation": "ಕನಿಷ್ಠ ಸ್ಪಷ್ಟ ದೃಷ್ಟಿದೂರ (Least Distance of Distinct Vision): ಕಣ್ಣಿನ ಮೇಲೆ ಯಾವುದೇ ಬಗೆಯ ಒತ್ತಡ ಬೀಳದಂತೆ ವಸ್ತುವನ್ನು ಅತ್ಯಂತ ಸ್ಪಷ್ಟವಾಗಿ ವೀಕ್ಷಿಸಬಹುದಾದ ಕನಿಷ್ಠ ದೂರವನ್ನು ಇದು ತಿಳಿಸುತ್ತದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
