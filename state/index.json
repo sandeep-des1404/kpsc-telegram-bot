@@ -10735,6 +10735,47 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 584,
+   "ts": "2026-12-19T04:31:24.484055+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/584"
+  },
+  {
+   "id": 585,
+   "ts": "2026-12-19T04:31:32.004356+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nಮಾನವನ ದೇಹದಲ್ಲಿ 360 ಮೂಳೆಗಳಿವೆ ಎಂದು ಹೇಳಿದ ಪ್ರಾಚೀನ ಭಾರತೀಯ ವೈದ್ಯ ಯಾರ",
+   "title_kn": "PYQ · BWSSB AE 2026 · Ancient Indian History",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Ancient Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/585",
+   "data": {
+    "question": "[BWSSB AE 2026]\nಮಾನವನ ದೇಹದಲ್ಲಿ 360 ಮೂಳೆಗಳಿವೆ ಎಂದು ಹೇಳಿದ ಪ್ರಾಚೀನ ಭಾರತೀಯ ವೈದ್ಯ ಯಾರು?",
+    "options": [
+     "ಪತಂಜಲಿ",
+     "ಸುಶ್ರುತ",
+     "ಧನ್ವಂತರಿ",
+     "ಚರಕ"
+    ],
+    "correct": 3,
+    "explanation": "ಪ್ರಾಚೀನ ಆಯುರ್ವೇದ ಗ್ರಂಥವಾದ ಚರಕ ಸಂಹಿತೆಯಲ್ಲಿ ಮಾನವ ಶರೀರದಲ್ಲಿ ಒಟ್ಟು 360 ಮೂಳೆಗಳಿವೆ ಎಂದು ನಮೂದಿಸಲಾಗಿದೆ. ಈ ಲೆಕ್ಕಾಚಾರದಲ್ಲಿ ಹಲ್ಲುಗಳು ಹಾಗೂ ಉಪಾಸ್ಥಿಗಳನ್ನು ಸೇರಿಸಲಾಗಿರುವುದರಿಂದ ಇದು ಇಂದಿನ ಆಧುನಿಕ…",
+    "title_kn": "PYQ · BWSSB AE 2026 · Ancient Indian History",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Ancient Indian History"
+    ]
+   }
   }
  ]
 }
