@@ -10908,6 +10908,36 @@
      "Modern Indian History"
     ]
    }
+  },
+  {
+   "id": 592,
+   "ts": "2026-12-19T07:31:15.115609+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nವಿಶ್ವಸಂಸ್ಥೆಯ ಪರಿಸರ ಕಾರ್ಯಕ್ರಮ (UNEP) ಯ ಸಹಯೋಗದೊಂದಿಗೆ ಜೂನ್ 5,",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Environment",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Environment"
+   ],
+   "link": "https://t.me/spardha_sandesha/592",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nವಿಶ್ವಸಂಸ್ಥೆಯ ಪರಿಸರ ಕಾರ್ಯಕ್ರಮ (UNEP) ಯ ಸಹಯೋಗದೊಂದಿಗೆ ಜೂನ್ 5, 2026ರಂದು ಯಾವ ದೇಶವು, ಹವಾಮಾನ ಬದಲಾವಣೆ ತುರ್ತು ಕ್ರಮಗಳನ್ನು ಕೇಂದ್ರೀಕರಿಸುವ ಕುರಿತಾದ ‘ವಿಶ್ವ ಪರಿಸರ ದಿನಾಚರಣೆ 2026’ರ ಆತಿಥ್ಯ ವಹಿಸಲಿದೆ?",
+    "options": [
+     "ಭಾರತ",
+     "ಅಜರ್‌ಬೈಜಾನ್",
+     "ಸ್ವೀಡನ್",
+     "ಸೌದಿ ಅರೇಬಿಯಾ"
+    ],
+    "correct": 1,
+    "explanation": "ವಿಶ್ವಸಂಸ್ಥೆಯ ಪರಿಸರ ಕಾರ್ಯಕ್ರಮ (United Nations Environment Programme - UNEP) ಸ್ಥಾಪನೆ: ಜೂನ್ 5, 1972.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Environment",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Environment"
+    ]
+   }
   }
  ]
 }
