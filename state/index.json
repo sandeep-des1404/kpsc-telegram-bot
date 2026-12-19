@@ -11063,6 +11063,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 599,
+   "ts": "2026-12-19T10:31:43.609079+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nದೇಹದ ವಿದ್ಯುದಾವೇಶವನ್ನು ಪರೀಕ್ಷಿಸಲು ಬಳಸುವ ಸಾಧನ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/599",
+   "data": {
+    "question": "[KPSC FDA 2026]\nದೇಹದ ವಿದ್ಯುದಾವೇಶವನ್ನು ಪರೀಕ್ಷಿಸಲು ಬಳಸುವ ಸಾಧನ",
+    "options": [
+     "ಎಲೆಕ್ಟ್ರಾನ್ ಮೈಕ್ರೋಸ್ಕೋಪ್",
+     "ಪೆರಿಸ್ಕೋಪ್",
+     "ಎಲೆಕ್ಟೋಸ್ಕೋಪ್",
+     "ಕ್ಯಾಲಿಡೋಸ್ಕೋಪ್"
+    ],
+    "correct": 2,
+    "explanation": "ಎಲೆಕ್ಟ್ರೋಸ್ಕೋಪ್ ಎಂದರೇನು? ಒಂದು ವಸ್ತುವಿನ ಮೇಲೆ ವಿದ್ಯುದಾವೇಶ (Electric Charge) ಇದ್ದೀಯೋ ಇಲ್ಲವೋ ಎಂಬುದನ್ನು ಗುರುತಿಸಲು ಬಳಸುವ ಸರಳ ವೈಜ್ಞಾನಿಕ ಉಪಕರಣವೇ ಎಲೆಕ್ಟ್ರೋಸ್ಕೋಪ್.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
