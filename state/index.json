@@ -11607,6 +11607,36 @@
     "title_kn": "ಗತಿ ಶಕ್ತಿ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಮಹತ್ವದ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆಗಳು"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938"
+  },
+  {
+   "id": 627,
+   "ts": "2026-12-20T05:31:44.916313+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಸಿಲಿಂಡರ್‌ನ ವಕ್ರ ಮೇಲೆ ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಪೂರ್ಣ ಮೇಲೆ ವಿಸ್ತೀರ್",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/627",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಸಿಲಿಂಡರ್‌ನ ವಕ್ರ ಮೇಲೆ ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಪೂರ್ಣ ಮೇಲೆ ವಿಸ್ತೀರ್ಣಗಳ ಅನುಪಾತವು 11:18 ಆಗಿದೆ. ಅದರ ವೃತ್ತಾಕಾರದ ವಿಸ್ತೀರ್ಣ 616 cm² ಆಗಿದ್ದರೆ ಸಿಲಿಂಡರ್‌ನ ಘನಫಲವೇನು?",
+    "options": [
+     "11576 cm³",
+     "13552 cm³",
+     "12785 cm³",
+     "16415 cm³"
+    ],
+    "correct": 1,
+    "explanation": "ಸಿಲಿಂಡರ್‌ನ ಘನಫಲ ನಿರ್ಣಯ: ಮೊದಲು ಸಿಲಿಂಡರ್‌ನ ತ್ರಿಜ್ಯ (r) ಕಂಡುಹಿಡಿಯಬೇಕು. ಪಾದದ ವಿಸ್ತೀರ್ಣ = 616 cm² πr² = 616 (ಇಲ್ಲಿ π = 22/7) r² = 616 × (7 / 22) r² = 28 × 7 = 196 ಹಾಗಾಗಿ ತ್ರಿಜ್ಯ r = 14 cm.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
