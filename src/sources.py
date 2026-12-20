@@ -80,12 +80,19 @@ def fetch_candidates(seen_urls, max_age_hours=36, limit_per_feed=8):
                     break
             if ts and ts < cutoff:
                 continue
+            img = ""
+            for key in ("media_content", "enclosures", "media_thumbnail"):
+                items = e.get(key) or []
+                if items and items[0].get("url"):
+                    img = items[0]["url"]
+                    break
             out.append({
                 "title": re.sub(r"\s+", " ", e.get("title", "")).strip(),
                 "url": link,
                 "source": name,
                 "summary": re.sub(r"<[^>]+>", "", e.get("summary", ""))[:800],
                 "published": ts.isoformat() if ts else "",
+                "image": img,
             })
     return out
 

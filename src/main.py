@@ -12,7 +12,8 @@ def _story_pipeline(article, gen_fn, assemble_fn, kind):
     post = gen_fn(article)
     body = assemble_fn(post, article["url"])
     shot = screenshot.snap_article(article["url"],
-                                   post.get("headline_en") or article["title"])
+                                   post.get("headline_en") or article["title"],
+                                   image_url=article.get("image"))
     if shot:
         poster.send_photo(shot)
     res = poster.send_message(body)

@@ -1,6 +1,8 @@
 """Article header screenshot via headless Chromium (Playwright)."""
+import base64
 import html
 import os
+import urllib.request
 from urllib.parse import urlparse
 
 from . import config
@@ -42,16 +44,34 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 BLOCK_MARKERS = ("access denied", "don't have permission",
                  "you don't have permission", "request blocked",
                  "403 forbidden", "error 403", "attention required",
-                 "are you a robot", "cf-error", "reference #")
+                 "are you a robot", "cf-error", "reference #",
+                 "performing security verification", "verify you are human",
+                 "just a moment", "checking your browser",
+                 "protect against malicious bots",
+                 "enable javascript and cookies")
 
-CARD_HTML = """<!doctype html><html><body style="margin:0">
+CARD_HTML = """<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@700;800&display=swap" rel="stylesheet">
+</head><body style="margin:0">
 <div style="width:980px;height:560px;background:#0d1b3e;box-sizing:border-box;
-font-family:'Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;
+font-family:'Noto Sans Kannada','Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;
 justify-content:center;padding:64px;border-bottom:14px solid #ff0000;
 border-top:14px solid #ffd400">
 <div style="font-size:16px;letter-spacing:3px;color:#ffd400;opacity:.85">{source}</div>
-<div style="font-size:42px;font-weight:800;line-height:1.25;color:#ffffff;margin-top:20px">{headline}</div>
-<div style="margin-top:48px;font-size:22px;color:#ffd400;font-weight:700">ಸ್ಪರ್ಧಾ ಸಂದೇಶ 🎯📩</div>
+<div style="font-size:42px;font-weight:800;line-height:1.3;color:#ffffff;margin-top:20px">{headline}</div>
+<div style="margin-top:48px;font-size:22px;color:#ffd400;font-weight:700">ಸ್ಪರ್ಧಾ ಸಂದೇಶ</div>
+</div></body></html>"""
+
+PHOTO_CARD_HTML = """<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@700;800&display=swap" rel="stylesheet">
+</head><body style="margin:0;background:#ffffff;font-family:'Noto Sans Kannada','Segoe UI',Arial,sans-serif">
+<div style="width:980px;box-sizing:border-box;border-top:10px solid #ffd400;border-bottom:10px solid #e31e24;padding:34px 40px 36px">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+    <span style="font-size:16px;font-weight:800;letter-spacing:2px;color:#0d1b3e;background:#ffd400;padding:6px 14px;border-radius:6px">{source}</span>
+    <span style="font-size:18px;font-weight:700;color:#64748b">ಸ್ಪರ್ಧಾ ಸಂದೇಶ</span>
+  </div>
+  <div style="font-size:34px;font-weight:800;line-height:1.32;color:#0f172a;margin-bottom:24px">{headline}</div>
+  <img src="data:{mime};base64,{img_b64}" style="width:100%;max-height:540px;object-fit:cover;border-radius:10px;display:block">
 </div></body></html>"""
 
 
@@ -66,6 +86,8 @@ def _new_page(p):
 
 def _blocked(page):
     try:
+        if page.query_selector("iframe[src*='challenges.cloudflare.com'], #challenge-running, .cf-turnstile"):
+            return True
         hay = (page.title() or "").lower()
         hay += page.evaluate(
             "document.body ? document.body.innerText.slice(0, 1500) : ''").lower()
@@ -74,19 +96,50 @@ def _blocked(page):
     return any(m in hay for m in BLOCK_MARKERS)
 
 
-def _snap_card(page, headline, url, path):
+def _fetch_image_b64(image_url):
+    if not image_url:
+        return None, None
+    try:
+        req = urllib.request.Request(image_url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            ctype = (r.headers.get("Content-Type") or "image/jpeg").split(";")[0].strip()
+            raw = r.read()
+        if len(raw) > 5000 and ctype.startswith("image/"):
+            return ctype, base64.b64encode(raw).decode()
+    except Exception as e:
+        print(f"[screenshot] fallback image fetch failed: {e}")
+    return None, None
+
+
+def _snap_card(page, headline, url, path, image_url=None):
     """Fallback branded card when the site blocks the headless browser."""
-    host = urlparse(url).hostname or "News"
-    host = host.replace("www.", "")
+    host = (urlparse(url).hostname or "News").replace("www.", "")
+    mime, img_b64 = _fetch_image_b64(image_url)
+    if img_b64:
+        page.set_viewport_size({"width": 980, "height": 900})
+        page.set_content(
+            PHOTO_CARD_HTML.format(source=html.escape(host.upper()),
+                                   headline=html.escape(headline),
+                                   mime=mime, img_b64=img_b64),
+            wait_until="networkidle",
+        )
+        page.evaluate("document.fonts.ready")
+        page.wait_for_timeout(300)
+        box = page.locator("body > div").bounding_box()
+        clip = {"x": 0, "y": 0, "width": 980, "height": min(1100, int(box["height"]))} if box else None
+        page.screenshot(path=path, clip=clip)
+        return path
     page.set_viewport_size({"width": 980, "height": 560})
     page.set_content(CARD_HTML.format(source=html.escape(host.upper()),
-                                      headline=html.escape(headline)))
+                                      headline=html.escape(headline)),
+                     wait_until="networkidle")
+    page.evaluate("document.fonts.ready")
     page.wait_for_timeout(300)
     page.screenshot(path=path)
     return path
 
 
-def snap_article(url, headline=None):
+def snap_article(url, headline=None, image_url=None):
     """Screenshot headline + hero image of an article. Returns path or None."""
     try:
         from playwright.sync_api import sync_playwright
@@ -101,14 +154,14 @@ def snap_article(url, headline=None):
                 page.goto(url, wait_until="domcontentloaded", timeout=30000)
             except Exception as e:
                 print(f"[screenshot] goto failed {url}: {e}")
-                _snap_card(page, headline or url, url, path)
+                _snap_card(page, headline or url, url, path, image_url=image_url)
                 browser.close()
                 return path
             page.wait_for_timeout(2500)
 
             if _blocked(page):
                 print(f"[screenshot] blocked by {url} - branded card instead")
-                _snap_card(page, headline or url, url, path)
+                _snap_card(page, headline or url, url, path, image_url=image_url)
                 browser.close()
                 return path
 
