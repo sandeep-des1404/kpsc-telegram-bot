@@ -12018,6 +12018,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 645,
+   "ts": "2026-12-20T13:31:58.841170+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಮೇಣದ ಬತ್ತಿಗಳನ್ನು ತಯಾರಿಸಲು ಯಾವ ಎರಡು ಘಟಕಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/645",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಮೇಣದ ಬತ್ತಿಗಳನ್ನು ತಯಾರಿಸಲು ಯಾವ ಎರಡು ಘಟಕಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ?\n(a) ಫ್ಯಾರಾಫೀನ್ ವ್ಯಾಕ್ಸ್‌(b) ಜೇನಿನ ಮೇಣ (c) ಸ್ಟಿಯರಿಕ್ ಆಮ್ಲ(d) ಹೆಚ್ಚಿನ ಕೊಬ್ಬಿನ ಆಮ್ಲಗಳು",
+    "options": [
+     "(a) ಮತ್ತು (b)",
+     "(a) ಮತ್ತು (c)",
+     "(b) ಮತ್ತು (d)",
+     "(c) ಮತ್ತು (d)"
+    ],
+    "correct": 1,
+    "explanation": "ಪ್ಯಾರಾಫಿನ್ ವ್ಯಾಕ್ಸ್: ಇದು ಪೆಟ್ರೋಲಿಯಂ ಉತ್ಪನ್ನವಾಗಿದ್ದು, ಮೇಣದ ಬತ್ತಿಗೆ ಬೇಕಾದ ಮುಖ್ಯ ಇಂಧನವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
