@@ -11768,6 +11768,36 @@
     "title_kn": "ವಾಯುಸೇನೆಗೆ ಸೇರ್ಪಡೆಯಾಗಲಿದೆ स्वदेशी HTT-40 ಅಂಕೂರ್ ವಿಮಾನ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038"
+  },
+  {
+   "id": 634,
+   "ts": "2026-12-20T08:31:28.854703+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nನದಿಯ ಸವೆತದ ಕಾರ್ಯದಿಂದ ಉಂಟಾಗುವ ಭೂಸ್ವರೂಪಗಳು.",
+   "title_kn": "PYQ · BWSSB AE 2026 · Indian Physical Geography",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Indian Physical Geography"
+   ],
+   "link": "https://t.me/spardha_sandesha/634",
+   "data": {
+    "question": "[BWSSB AE 2026]\nನದಿಯ ಸವೆತದ ಕಾರ್ಯದಿಂದ ಉಂಟಾಗುವ ಭೂಸ್ವರೂಪಗಳು.",
+    "options": [
+     "ನದಿ ಅಪಹರಣ, ಶೃಂಗ ಸರೋವರಗಳು (ಆಕ್ಸ್‌ಬೋ ಲೇಕ್ಸ್),ಸ್ವಾಭಾವಿಕ ದಡಕಟ್ಟೆ",
+     "ಮೆಕ್ಕಲು ಬೀಸಣಿಗೆ (ಅಲ್ಯೂವಿಯಲ್ ಫ್ಯಾನ್), ಪರ್ವತಪಾದಮೈದಾನ, ತ್ವರಿತ ಪ್ರವಾಹ (ಕ್ಯಾಪಿಡ್‌ಗಳು)",
+     "ಜಲಪಾತ, ಕುಂಭಕುಳಿ, ಕಂದರ",
+     "ನದಿ ಮುಖಜ ಭೂಮಿ, ಜಡೆ ಮಾದರಿಯ ನದಿ (ಬೈಡೆಡ್ಸ್ಟ್ರೀಮ್), ‘V' ಆಕಾರದ ಕಣಿವೆ"
+    ],
+    "correct": 2,
+    "explanation": "ಸವೆತದ ಪ್ರಕ್ರಿಯೆ ಭೂಮಿಯ ಮೇಲ್ಮೈಯ ಶಿಲೆಗಳನ್ನು ಸವೆಸಿ ಬೇರೆಡೆಗೆ ಸಾಗಿಸುವ ಕ್ರಿಯೆಯನ್ನು “ಸವೆತ” ಎನ್ನುತ್ತಾರೆ. ಇದು ನೀರಿನ ಹರಿವಿನ ಪ್ರಮಾಣ, ವೇಗ, ನೆಲದ ಇಳಿಜಾರು ಹಾಗೂ ಶಿಲೆಯ ಸ್ವರೂಪವನ್ನು ಅವಲಂಬಿಸಿದೆ.",
+    "title_kn": "PYQ · BWSSB AE 2026 · Indian Physical Geography",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Indian Physical Geography"
+    ]
+   }
   }
  ]
 }
