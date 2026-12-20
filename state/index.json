@@ -12048,6 +12048,36 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 646,
+   "ts": "2026-12-20T14:31:16.381198+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\n5, 7 ಮತ್ತು 9 ರಿಂದ ಭಾಗಿಸಿದಾಗ ಶೇಷ 3 ಮತ್ತು ಅದೇ ಸಂಖ್ಯೆಯನ್ನು ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/646",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\n5, 7 ಮತ್ತು 9 ರಿಂದ ಭಾಗಿಸಿದಾಗ ಶೇಷ 3 ಮತ್ತು ಅದೇ ಸಂಖ್ಯೆಯನ್ನು 6 ರಿಂದ ಭಾಗಿಸಿದಾಗ ಶೇಷ ಸೊನ್ನೆ ಆಗುವ ಕನಿಷ್ಠ ಸಂಖ್ಯೆಯು:",
+    "options": [
+     "138",
+     "318",
+     "633",
+     "948"
+    ],
+    "correct": 1,
+    "explanation": "ಮೊದಲು 5, 7 ಮತ್ತು 9ರಿಂದ ನಿಖರವಾಗಿ ಭಾಗವಾಗುವ ಕನಿಷ್ಠ ಮೌಲ್ಯವನ್ನು ಕಂಡುಹಿಡಿಯಬೇಕು. ಇವು ಸಹ-ಅವಿಭಾಜ್ಯ ಸಂಖ್ಯೆಗಳಾಗಿರುವುದರಿಂದ, ಲ.ಸಾ.ಅ = 5 × 7 × 9 = 315 ಆದ್ದರಿಂದ 5, 7 ಮತ್ತು 9ರಿಂದ ಭಾಗಿಸಿದಾಗ 3 ಉಳಿಯುವ ಸಂಖ್ಯೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
