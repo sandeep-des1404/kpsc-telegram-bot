@@ -11862,6 +11862,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 638,
+   "ts": "2026-12-20T10:31:12.806190+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಸಸ್ಯಗಳ ಬೆಳವಣಿಗೆಗೆ ಸಣ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ಬೇಕಾಗುವ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/638",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಸಸ್ಯಗಳ ಬೆಳವಣಿಗೆಗೆ ಸಣ್ಣ ಪ್ರಮಾಣದಲ್ಲಿ ಬೇಕಾಗುವ ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳು",
+    "options": [
+     "ಬೋರಾನ್, ತಾಮ್ರ, ಕ್ಲೋರಿನ್, ಸತು",
+     "ಸಾರಜನಕ, ಪೊಟ್ಯಾಸಿಯಂ, ರಂಜಕ, ಕಬ್ಬಿಣ",
+     "ರಂಜಕ, ಕಬ್ಬಿಣ, ಮಾಲಿಬ್ಡಿನಮ್, ಸತು",
+     "ಪೊಟ್ಯಾಸಿಯಂ, ಸಾರಜನಕ, ಸತು, ಕಬ್ಬಿಣ"
+    ],
+    "correct": 0,
+    "explanation": "ಸಸ್ಯಗಳ ಸಮರ್ಪಕ ಬೆಳವಣಿಗೆಗೆ ಅಗತ್ಯವಿರುವ ಪೋಷಕಾಂಶಗಳನ್ನು ಅವುಗಳ ಬಳಕೆಯ ಅಗತ್ಯತೆಗೆ ತಕ್ಕಂತೆ ಎರಡು ಮುಖ್ಯ ವಿಧಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ: ಸೂಕ್ಷ್ಮ ಪೋಷಕಾಂಶಗಳು (Micronutrients): ಇವು ಸಸ್ಯಗಳಿಗೆ ಅತಿ ಕಡಿಮೆ ಪ್ರಮಾಣದಲ್ಲಿ…",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
