@@ -12812,6 +12812,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 684,
+   "ts": "2026-12-21T13:31:24.613004+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಹಸಿರು ಲೆಕ್ಕಾಚಾರವು ಈ ಕೆಳಗಿನ ಯಾವ ವಿಷಯಗಳಿಗೆ ಸಂಬಂಧಿಸಿದೆ?\n(a) ಪ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Economics",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Economics"
+   ],
+   "link": "https://t.me/spardha_sandesha/684",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಹಸಿರು ಲೆಕ್ಕಾಚಾರವು ಈ ಕೆಳಗಿನ ಯಾವ ವಿಷಯಗಳಿಗೆ ಸಂಬಂಧಿಸಿದೆ?\n(a) ಪರಿಸರ ಸಂಬಂಧಿತ ರಾಷ್ಟ್ರಾದಾಯ ಅಂದಾಜು (b) ಆರ್ಥಿಕ ಪ್ರತಿನಿಧಿಗಳಿಂದ ಉಂಟಾಗುವ ಪರಿಸರ ವೆಚ್ಚದ ಮಾಪನ (c) ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ (d) ಮಾಲಿನ್ಯಕಾರ ಪಾವತಿ ತತ್ವ",
+    "options": [
+     "(a), (b) ಮತ್ತು (c)",
+     "(a) ಮತ್ತು (b)",
+     "(a), (b), (c) ಮತ್ತು (d)",
+     "(a), (b) ಮತ್ತು (d)"
+    ],
+    "correct": 2,
+    "explanation": "ಹಸಿರು ಲೆಕ್ಕಾಚಾರ ಹಸಿರು ಲೆಕ್ಕಾಚಾರ (Green Accounting) ಎನ್ನುವುದು ಒಂದು ರಾಷ್ಟ್ರದ ಆರ್ಥಿಕ ಪ್ರಗತಿಯನ್ನು ಅಳೆಯುವಾಗ ಪರಿಸರದ ಅಂಶಗಳನ್ನು ಗಣನೆಗೆ ತೆಗೆದುಕೊಳ್ಳುವ ಪದ್ಧತಿಯಾಗಿದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Economics",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Economics"
+    ]
+   }
   }
  ]
 }
