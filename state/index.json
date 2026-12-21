@@ -12500,6 +12500,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 670,
+   "ts": "2026-12-21T07:31:15.382025+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\n2025-26ರ ಕರ್ನಾಟಕ ರಾಜ್ಯ ಬಜೆಟ್‌ನಲ್ಲಿ, ಈ ಕೆಳಕಂಡ ಯಾವ ನಗರಗಳಲ್ಲಿ ಕೆಜಿಟ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Karnataka Schemes",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Karnataka Schemes"
+   ],
+   "link": "https://t.me/spardha_sandesha/670",
+   "data": {
+    "question": "[KPSC FDA 2026]\n2025-26ರ ಕರ್ನಾಟಕ ರಾಜ್ಯ ಬಜೆಟ್‌ನಲ್ಲಿ, ಈ ಕೆಳಕಂಡ ಯಾವ ನಗರಗಳಲ್ಲಿ ಕೆಜಿಟಿಟಿಐ ಕೇಂದ್ರಗಳಲ್ಲಿ ಕೈಗಾರಿಕೆ 4.0 ತಾಂತ್ರಿಕತೆ ತಂತ್ರಜ್ಞಾನಾಧಾರಿತ ಪಠ್ಯಕ್ರಮದ ಹೊಸ ಪ್ರಯೋಗಾಲಯಗಳನ್ನು ಪ್ರಾರಂಭಿಸಲಾಗುವುದು ಎಂದು ಘೋಷಿಸಲಾಗಿದೆ?\n(a) ಬೆಂಗಳೂರು(b) ಕಲಬುರಗಿ(c) ಮಂಗಳೂರು (d) ಧಾರವಾಡ(e) ಬೆಳಗಾವಿ",
+    "options": [
+     "a, b ಮತ್ತು e",
+     "a, b, c, d ಮತ್ತು e",
+     "a, b, c ಮತ್ತು d",
+     "a, b, c ಮತ್ತು e"
+    ],
+    "correct": 1,
+    "explanation": "ಕೈಗಾರಿಕೆ 4.0 (Industry 4.0) KGTTI (Karnataka German Technical Training Institute) ಸ್ಥಳಗಳು: ಬೆಂಗಳೂರು, ಕಲಬುರಗಿ, ಮಂಗಳೂರು,",
+    "title_kn": "PYQ · KPSC FDA 2026 · Karnataka Schemes",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Karnataka Schemes"
+    ]
+   }
   }
  ]
 }
