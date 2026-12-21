@@ -12402,6 +12402,36 @@
     "title_kn": "ಸಂಸತ್ತಿನ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ: ಪ್ರಮುಖ ಮಸೂದೆಗಳು"
    },
    "source_url": "https://indianexpress.com/article/india/parliament-winter-session-live-updates-gst-amendments-corporate-laws-bill-and-supplementary-grants-lok-sabha-rajya-sabha-pm-modi-rahul-gandhi-11014388/"
+  },
+  {
+   "id": 666,
+   "ts": "2026-12-21T05:31:24.053412+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಎರಡು ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧವು 924 ಆಗಿದೆ ಮತ್ತು ಅವುಗಳ ವ್ಯತ್ಯಾಸವು",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/666",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಎರಡು ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧವು 924 ಆಗಿದೆ ಮತ್ತು ಅವುಗಳ ವ್ಯತ್ಯಾಸವು 20 ಆಗಿದ್ದರೆ ಅವುಗಳ ವ್ಯತ್ತಮ (ರೆಸಿಪ್ರೋಕಲ್)ಗಳ ಮೊತ್ತವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.",
+    "options": [
+     "5/16",
+     "16/231",
+     "27/10",
+     "10/27"
+    ],
+    "correct": 1,
+    "explanation": "ಆ ಸಂಖ್ಯೆಗಳನ್ನು x ಹಾಗೂ y ಎಂದು ಪರಿಗಣಿಸಿ. ವ್ಯತ್ಯಾಸ (x - y) = 20 x = 20 + y ಗುಣಲಬ್ಧ (xy) = 924 (y + 20) × y = 924 y2 + 20y = 924 y2 + 20y – 924 = 0 ವರ್ಗ ಸಮೀಕರಣ ಬಿಡಿಸಿದಾಗ y = 22 ಸಿಗುತ್ತದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
