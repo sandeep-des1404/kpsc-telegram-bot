@@ -12328,6 +12328,47 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 662,
+   "ts": "2026-12-21T04:31:12.042329+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/662"
+  },
+  {
+   "id": 663,
+   "ts": "2026-12-21T04:31:18.986647+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ವಿಟಮಿನ್‌ಗಳು ಮತ್ತು ಖನಿಜ ಲವಣಗಳು ಅಥವಾ ಅಧಿಕ ಪ್",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/663",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಹೆಚ್ಚಿನ ಪ್ರಮಾಣದ ವಿಟಮಿನ್‌ಗಳು ಮತ್ತು ಖನಿಜ ಲವಣಗಳು ಅಥವಾ ಅಧಿಕ ಪ್ರೋಟೀನ್ ಮತ್ತು ಆರೋಗ್ಯಕಾರಕ ಕೊಬ್ಬುಗಳುಳ್ಳ ತಳಿಬೆಳೆಗಳನ್ನು ಸಂವರ್ಧನೆಗೊಳಿಸುವುದನ್ನು ಹೀಗೆ ಕರೆಯುತ್ತಾರೆ.",
+    "options": [
+     "ಜೈವಿಕ ವರ್ಧನೆ",
+     "ಜೈವಿಕ ಸಾರವರ್ಧನೆ",
+     "ಜೈವಿಕ ಪರಿಶೋಧನೆ",
+     "ಜೈವಿಕ ಪರಿಹಾರ"
+    ],
+    "correct": 1,
+    "explanation": "ಜೈವಿಕ ಸಾರವರ್ಧನೆ (Biofortification): ಸಾರ್ವಜನಿಕರ ಆರೋಗ್ಯ ಮಟ್ಟವನ್ನು ವೃದ್ಧಿಸುವ ಸಲುವಾಗಿ, ಬೆಳೆಗಳಲ್ಲಿ ವಿಟಮಿನ್‌ಗಳು,",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
