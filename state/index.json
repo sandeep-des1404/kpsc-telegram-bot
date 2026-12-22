@@ -13540,6 +13540,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 718,
+   "ts": "2026-12-22T14:31:14.874345+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಒಂದು ಕೋಡಿಂಗ್ ಭಾಷೆಯಲ್ಲಿ BLOOD ನ್ನು 12 ಎಂದು ಸಂಕೇತಿಸಲಾಗುತ್ತದೆ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/718",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಒಂದು ಕೋಡಿಂಗ್ ಭಾಷೆಯಲ್ಲಿ BLOOD ನ್ನು 12 ಎಂದು ಸಂಕೇತಿಸಲಾಗುತ್ತದೆ. ಹಾಗಾದರೆ ಅದೇ ಕೋಡಿಂಗ್ ಭಾಷೆಯಲ್ಲಿ MAP ಎಂಬುದರ ಕೋಡಿಂಗ್ ಏನು?",
+    "options": [
+     "10",
+     "15",
+     "30",
+     "12"
+    ],
+    "correct": 0,
+    "explanation": "BLOOD ಪದದಲ್ಲಿ ಒಟ್ಟು 4 ಅಕ್ಷರಗಳಿವೆ (O ಅಕ್ಷರವು ಎರಡು ಬಾರಿ ಪುನರಾವರ್ತನೆಯಾಗಿದೆ). ಈ ಅಕ್ಷರಗಳ ವರ್ಣಮಾಲೆಯ ಸ್ಥಾನಬೆಲೆಗಳ ಮೊತ್ತ: 2 + 12 + 15 + 15 + 4 = 48 ಈ ಮೊತ್ತವನ್ನು ಒಟ್ಟು ಅಕ್ಷರಗಳ ಸಂಖ್ಯೆಯಿಂದ ಭಾಗಿಸಿದಾಗ:…",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
