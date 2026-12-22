@@ -12872,6 +12872,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 688,
+   "ts": "2026-12-22T01:31:25.511276+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nರಾಷ್ಟ್ರೀಯ ಕೈಮಗ್ಗ ದಿನವನ್ನು ಆಗಸ್ಟ್ 7 ರಂದು ಆಚರಿಸಲಾಗುತ್ತದೆ. ಇದು ಯಾವ ",
+   "title_kn": "PYQ · KPSC SDA 2026 · Modern Indian History",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Modern Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/688",
+   "data": {
+    "question": "[KPSC SDA 2026]\nರಾಷ್ಟ್ರೀಯ ಕೈಮಗ್ಗ ದಿನವನ್ನು ಆಗಸ್ಟ್ 7 ರಂದು ಆಚರಿಸಲಾಗುತ್ತದೆ. ಇದು ಯಾವ ಚಳವಳಿಯ ಪ್ರಾರಂಭದ ಸ್ಮರಣಾರ್ಥವಾಗಿದೆ?",
+    "options": [
+     "ಕ್ವಿಟ್ ಇಂಡಿಯಾ ಚಳವಳಿ",
+     "ನಾಗರಿಕ ಅಸಹಕಾರ ಚಳವಳಿ",
+     "ಅಸಹಕಾರ ಚಳವಳಿ",
+     "ಸ್ವದೇಶಿ ಚಳವಳಿ"
+    ],
+    "correct": 3,
+    "explanation": "ಸ್ವದೇಶಿ ಚಳವಳಿ ಆಗಸ್ಟ್ 7, 1905ರಂದು ಕಲ್ಕತ್ತಾದ ಟೌನ್ ಹಾಲ್‌ನಲ್ಲಿ ಜರುಗಿದ ವಿಶಾಲ ಸಭೆಯಲ್ಲಿ ಸ್ವದೇಶಿ ಚಳವಳಿಯನ್ನು ಅಧಿಕೃತವಾಗಿ ಘೋಷಿಸಲಾಯಿತು.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Modern Indian History",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Modern Indian History"
+    ]
+   }
   }
  ]
 }
