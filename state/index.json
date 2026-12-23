@@ -13824,6 +13824,47 @@
      "Environment"
     ]
    }
+  },
+  {
+   "id": 734,
+   "ts": "2026-12-23T04:31:10.901273+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/734"
+  },
+  {
+   "id": 735,
+   "ts": "2026-12-23T04:31:17.891964+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ (CSS) 2020 ಈ ಕೆಳಗಿನ ಯಾವ ಕಾರ್ಮಿಕರನ್ನು ಒಳಗೊಳ",
+   "title_kn": "PYQ · BWSSB AE 2026 · Economics",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Economics"
+   ],
+   "link": "https://t.me/spardha_sandesha/735",
+   "data": {
+    "question": "[BWSSB AE 2026]\nಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ (CSS) 2020 ಈ ಕೆಳಗಿನ ಯಾವ ಕಾರ್ಮಿಕರನ್ನು ಒಳಗೊಳ್ಳುವುದಿಲ್ಲ?\n(a) ಅಸಂಘಟಿತ ವಲಯದ ಕಾರ್ಮಿಕರು (b) IDA 1947 ರ ಅಡಿಯಲ್ಲಿರುವ ಸಂಘಟಿತ ವಲಯದಕಾರ್ಮಿಕರು (c) IDA 1947 ರ ಅಡಿಯಲ್ಲಿರದ ಅಸಂಘಟಿತ ವಲಯದಕಾರ್ಮಿಕರು ಸಂಕೇತಗಳು:",
+    "options": [
+     "(a) ಮಾತ್ರ",
+     "(a) ಮತ್ತು (b)",
+     "(b) ಮಾತ್ರ",
+     "(c) ಮಾತ್ರ"
+    ],
+    "correct": 2,
+    "explanation": "ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಸಂಹಿತೆ (Code on Social Security), 2020 ಅನ್ನು ಈ ಹಿಂದೆ ಚಾಚಿಯಲ್ಲಿದ್ದ ವಿವಿಧ ಪ್ರತ್ಯೇಕ ಕಾರ್ಮಿಕ ಕಾಯ್ದೆಗಳನ್ನು ಒಗ್ಗೂಡಿಸಿ ರಚಿಸಲಾಗಿದೆ.",
+    "title_kn": "PYQ · BWSSB AE 2026 · Economics",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Economics"
+    ]
+   }
   }
  ]
 }
