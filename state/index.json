@@ -13668,6 +13668,36 @@
     "title_kn": "AB-PMJAY ಅಡಿಯಲ್ಲಿ ಮಕ್ಕಳ ಕ್ಯಾನ್ಸರ್ ಚಿಕಿತ್ಸೆ"
    },
    "source_url": "https://www.thehindu.com/sci-tech/health/over-69000-child-cancer-admissions-worth-rs-27540-cr-authorised-under-ab-pmjay-govt-in-rs/article71845347.ece"
+  },
+  {
+   "id": 727,
+   "ts": "2026-12-23T01:31:23.807842+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nಋಗ್ವೇದ ಕಾಲದ ಯುದ್ಧಗಳ ಕುರಿತು ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ತಪ್ಪಾಗಿದೆ?",
+   "title_kn": "PYQ · BWSSB AE 2026 · Ancient Indian History",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Ancient Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/727",
+   "data": {
+    "question": "[BWSSB AE 2026]\nಋಗ್ವೇದ ಕಾಲದ ಯುದ್ಧಗಳ ಕುರಿತು ಈ ಕೆಳಗಿನ ಯಾವ ಹೇಳಿಕೆ ತಪ್ಪಾಗಿದೆ?",
+    "options": [
+     "ಋಗ್ವೇದ ಅಶ್ವದಳವನ್ನು ಮತ್ತೆ ಮತ್ತೆ ಉಲ್ಲೇಖಿಸುತ್ತದೆ.",
+     "ಸೈನಿಕರು ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ ಹೋರಾಡುತ್ತಿದ್ದರು.",
+     "ಸೈನಿಕರು ಶಿರಸ್ತ್ರಾಣ ಬಳಸುತ್ತಿದ್ದರು.",
+     "ಕುದುರೆಗಳಿಂದ ಎಳೆಯಲ್ಪಡುವ ರಥಗಳನ್ನು ಬಳಸುತ್ತಿದ್ದರು."
+    ],
+    "correct": 0,
+    "explanation": "ಋಗ್ವೇದ ಕಾಲದಲ್ಲಿ ಆರ್ಯರು ಹೆಚ್ಚಾಗಿ ಯುದ್ಧಗಳಲ್ಲಿ ರಥಗಳನ್ನೇ ಬಳಸುತ್ತಿದ್ದರು. ಅವರು ರಥಗಳ ಮೇಲೆ ಕುಳಿತು ಹೋರಾಡುತ್ತಿದ್ದರು.",
+    "title_kn": "PYQ · BWSSB AE 2026 · Ancient Indian History",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Ancient Indian History"
+    ]
+   }
   }
  ]
 }
