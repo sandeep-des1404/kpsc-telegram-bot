@@ -14153,6 +14153,36 @@
      "Indian Human Geography"
     ]
    }
+  },
+  {
+   "id": 749,
+   "ts": "2026-12-23T10:31:18.540454+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nUNIVERSE ನ ಕೋಡ್ RLHSCQPC ಆದರೆ AXIOM ನ ಸರಿಯಾದ ಕೋಡ್ ಯಾವುದಾ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/749",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nUNIVERSE ನ ಕೋಡ್ RLHSCQPC ಆದರೆ AXIOM ನ ಸರಿಯಾದ ಕೋಡ್ ಯಾವುದಾಗಿರುತ್ತದೆ?",
+    "options": [
+     "YVHMK",
+     "XVHLK",
+     "YVHLK",
+     "YVHMJ"
+    ],
+    "correct": 1,
+    "explanation": "UNIVERSE ಪದದ ಕೋಡ್ RLHSCQPC U - 3 = R, N - 2 = L, I - 1 = H, V - 3 = S, E - 2 = C, R - 1 = Q, S - 3 = P, E - 2 = C. ಪ್ರತಿ ವರ್ಣವನ್ನು ಅನುಕ್ರಮವಾಗಿ -3, -2, -1 ರಂತೆ ಇಳಿಕೆ ಮಾಡಲಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
