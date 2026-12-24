@@ -32,7 +32,7 @@
    "at": null,
    "status": "published",
    "attempts": 0,
-   "tg_shared": false,
+   "tg_shared": true,
    "ig_url": "https://www.instagram.com/reel/DhUuR-UsEUQ/",
    "yt_url": "https://youtu.be/44sSqsIS8vk"
   }

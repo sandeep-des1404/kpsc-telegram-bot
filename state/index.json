@@ -14857,6 +14857,36 @@
     "title_kn": "DPDP ಕಾಯ್ದೆ 2023: ಮಕ್ಕಳ ಡೇಟಾ ಸುರಕ್ಷತೆಗೆ ಪೋಷಕರ ಸಮ್ಮತಿ ಕಡ್ಡಾಯ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354369"
+  },
+  {
+   "id": 784,
+   "ts": "2026-12-24T08:31:21.347517+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಒಬ್ಬ ಅಂಗಡಿಯವನು ಒಂದು ವಸ್ತುವನ್ನು 10% ನಷ್ಟದಲ್ಲಿ ಮಾರುತ್ತಾನೆ. ಮ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/784",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಒಬ್ಬ ಅಂಗಡಿಯವನು ಒಂದು ವಸ್ತುವನ್ನು 10% ನಷ್ಟದಲ್ಲಿ ಮಾರುತ್ತಾನೆ. ಮಾರಾಟದ ಬೆಲೆ ₹40 ಹೆಚ್ಚು ಇದ್ದಿದ್ದರೆ ಅವನು 10% ಲಾಭ ಪಡೆಯುತ್ತಿದ್ದನು. ಆ ವಸ್ತುವಿನ ವೆಚ್ಚ ಬೆಲೆ ಎಷ್ಟು ?",
+    "options": [
+     "₹250",
+     "₹150",
+     "₹200",
+     "₹300"
+    ],
+    "correct": 2,
+    "explanation": "ಆರಂಭಿಕ ಹಂತ: 10% ನಷ್ಟ (ವೆಚ್ಚ ಬೆಲೆಯ 90% ಗೆ ಮಾರಾಟ) ಮುಂದಿನ ಹಂತ: 10% ಲಾಭ (ವೆಚ್ಚ ಬೆಲೆಯ 110% ಗೆ ಮಾರಾಟ) ಮಾರಾಟದ ಬೆಲೆಯಲ್ಲಿ ₹40 ಹೆಚ್ಚಳವಾದಾಗ ಲಾಭ ಬರುತ್ತದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
