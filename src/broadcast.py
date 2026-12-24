@@ -29,7 +29,7 @@ import requests
 
 from . import config, poster, state
 
-GRAPH = "https://graph.facebook.com/v21.0"
+IGRAPH = "https://graph.facebook.com/v21.0"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 YT_CATEGORY = "27"  # Education
 YT_UPLOAD = "https://www.googleapis.com/upload/youtube/v3/videos"
@@ -76,7 +76,7 @@ def ig_publish(video_url, caption):
     _need("IG_ACCESS_TOKEN", "IG_BUSINESS_ACCOUNT_ID")
     uid = config.IG_BUSINESS_ACCOUNT_ID
     auth = {"access_token": config.IG_ACCESS_TOKEN}
-    r = requests.post(f"{GRAPH}/{uid}/media", data={
+    r = requests.post(f"{IGRAPH}/{uid}/media", data={
         "media_type": "REELS", "video_url": video_url,
         "caption": caption, **auth}, timeout=60)
     _raise(r)
@@ -84,7 +84,7 @@ def ig_publish(video_url, caption):
 
     for _ in range(40):  # ~10 min of processing headroom
         time.sleep(15)
-        s = requests.get(f"{GRAPH}/{cid}", params={
+        s = requests.get(f"{IGRAPH}/{cid}", params={
             "fields": "status_code", **auth}, timeout=30)
         _raise(s)
         code = s.json().get("status_code")
@@ -95,14 +95,27 @@ def ig_publish(video_url, caption):
     else:
         raise TimeoutError(f"IG container {cid} not FINISHED after ~10 min")
 
-    p = requests.post(f"{GRAPH}/{uid}/media_publish",
+    p = requests.post(f"{IGRAPH}/{uid}/media_publish",
                       data={"creation_id": cid, **auth}, timeout=60)
     _raise(p)
     mid = p.json()["id"]
-    pl = requests.get(f"{GRAPH}/{mid}", params={
+    pl = requests.get(f"{IGRAPH}/{mid}", params={
         "fields": "permalink", **auth}, timeout=30)
     _raise(pl)
     return pl.json().get("permalink") or f"https://www.instagram.com/reel/{mid}/"
+
+
+def _env_set(key, value):
+    env = os.path.join(os.path.dirname(__file__), "..", ".env")
+    lines = open(env, encoding="utf-8").read().splitlines()
+    for i, line in enumerate(lines):
+        if line.startswith(key + "="):
+            lines[i] = f"{key}={value}"
+            break
+    else:
+        lines.append(f"{key}={value}")
+    with open(env, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
 
 
 # ------------------------------------------------------------------ YouTube
@@ -321,7 +334,7 @@ def _check():
             auth=(config.CLOUDINARY_API_KEY, config.CLOUDINARY_API_SECRET), timeout=30)
         print(f"cloudinary ping        {r.status_code}")
     if config.IG_ACCESS_TOKEN and config.IG_BUSINESS_ACCOUNT_ID:
-        r = requests.get(f"{GRAPH}/{config.IG_BUSINESS_ACCOUNT_ID}", params={
+        r = requests.get(f"{IGRAPH}/{config.IG_BUSINESS_ACCOUNT_ID}", params={
             "fields": "username", "access_token": config.IG_ACCESS_TOKEN}, timeout=30)
         print(f"instagram ping         {r.status_code} {r.text[:120]}")
     if config.YT_CLIENT_ID and config.YT_CLIENT_SECRET and config.YT_REFRESH_TOKEN:
