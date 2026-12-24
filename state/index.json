@@ -14949,6 +14949,36 @@
      "Modern Indian History"
     ]
    }
+  },
+  {
+   "id": 789,
+   "ts": "2026-12-24T10:32:02.879297+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಈ ಕೆಳಗಿನ ಯಾವ ರೋಗವು ಸ್ಥಾನಿಕ ವ್ಯಾಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/789",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಈ ಕೆಳಗಿನ ಯಾವ ರೋಗವು ಸ್ಥಾನಿಕ ವ್ಯಾಧಿಗೆ ಉದಾಹರಣೆಯಾಗಿದೆ?",
+    "options": [
+     "ಮಲೇರಿಯಾ",
+     "ಸರಳ ಗಳಗಂಡ",
+     "ನ್ಯೂಮೋನಿಯ",
+     "ಟೈಫಾಯಿಡ್"
+    ],
+    "correct": 1,
+    "explanation": "ಸ್ಥಾನಿಕ ವ್ಯಾಧಿ ಸ್ಥಾನಿಕ ವ್ಯಾಧಿ ಮತ್ತು ಸಾಂಕ್ರಾಮಿಕ ರೋಗದ ನಡುವಿನ ವ್ಯತ್ಯಾಸ: ರೋಗಗಳಲ್ಲಿ ಹಲವು ವಿಧಗಳಿದ್ದು, ಅವು ಹರಡುವ ರೀತಿಯ ಆಧಾರದ ಮೇಲೆ ಸ್ಥಾನಿಕ ವ್ಯಾಧಿ,",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
