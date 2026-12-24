@@ -253,7 +253,7 @@ def process_queue():
 
 
 def _tg_text(job):
-    lines = ["🎬 ಹೊಸ Reel ಹೊರಟಿದೆ!", ""]
+    lines = ["🎬 ಹೊಸ Video!", ""]
     if job.get("ig_url"):
         lines.append(f"📸 Instagram: {job['ig_url']}")
     if job.get("yt_url"):
