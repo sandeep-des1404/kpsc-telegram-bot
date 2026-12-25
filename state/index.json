@@ -15420,6 +15420,47 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 813,
+   "ts": "2026-12-25T04:31:38.575785+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/813"
+  },
+  {
+   "id": 814,
+   "ts": "2026-12-25T04:31:46.033801+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nಅಲ್ಲಾವುದ್ದೀನ್ ಖಲ್ಜಿಯ ಆರ್ಥಿಕ ಸುಧಾರಣೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ “ಸೆರಾ-ಇ-ಅದ",
+   "title_kn": "PYQ · KPSC SDA 2026 · Medieval Indian History",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Medieval Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/814",
+   "data": {
+    "question": "[KPSC SDA 2026]\nಅಲ್ಲಾವುದ್ದೀನ್ ಖಲ್ಜಿಯ ಆರ್ಥಿಕ ಸುಧಾರಣೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ “ಸೆರಾ-ಇ-ಅದ್ಲ್\" ಎಂಬ ಪದವು ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+    "options": [
+     "ಕುದುರೆ ಮತ್ತು ಗುಲಾಮರ ವ್ಯಾಪಾರದ ಮಾರುಕಟ್ಟೆ",
+     "ತಯಾರಿಸಿದ ಸರಕುಗಳು ಮತ್ತು ಆಮದು ಮಾಡಿಕೊಂಡ ಬಟ್ಟೆಗಳ ಕೇಂದ್ರ ಮಾರುಕಟ್ಟೆ",
+     "ಪುರಸಭೆಯ ಧಾನ್ಯ ನಿರೀಕ್ಷಕರ ಕಛೇರಿ",
+     "ಸ್ಥಳೀಯ ಕುಶಲಕರ್ಮಿಗಳಿಗಾಗಿ ಸ್ಥಾಪಿಸಲಾದ ತೆರಿಗೆ-ಮುಕ್ತ ವಲಯಗಳು"
+    ],
+    "correct": 1,
+    "explanation": "ಅಲ್ಲಾವುದ್ದೀನ್ ಖಿಲ್ಜಿ (1296 - 1316) ಈತನ ಮೂಲ ಹೆಸರು ಆಲಿ ಗುರ್ಷಾಪ್. ದಕ್ಷಿಣ ಭಾರತದ ಮೇಲೆ ದಂಡೆತ್ತಿ ಹೋದ ಪ್ರಥಮ ಮುಸ್ಲಿಂ ದೊರೆ ಎಂಬ ಖ್ಯಾತಿ ಪಡೆದಿದ್ದಾನೆ.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Medieval Indian History",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Medieval Indian History"
+    ]
+   }
   }
  ]
 }
