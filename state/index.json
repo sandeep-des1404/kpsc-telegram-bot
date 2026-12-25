@@ -15746,6 +15746,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 828,
+   "ts": "2026-12-25T10:31:21.652322+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಇತ್ತೀಚೆಗೆ ಜಂಟಿ ನೌಕಾ ಅಭ್ಯಾಸ ‘ಮೆರಿಟೈಮ್ ಸೆಕ್ಯುರಿಟಿ ಬೆಲ್ಟ್ 202",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/828",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಇತ್ತೀಚೆಗೆ ಜಂಟಿ ನೌಕಾ ಅಭ್ಯಾಸ ‘ಮೆರಿಟೈಮ್ ಸೆಕ್ಯುರಿಟಿ ಬೆಲ್ಟ್ 2025' ಸುದ್ದಿಯಲ್ಲಿತ್ತು. ಈ ಅಭ್ಯಾಸದಲ್ಲಿ ಪಾಲ್ಗೊಂಡ ದೇಶಗಳು ಮತ್ತು ನೌಕಾಭ್ಯಾಸ ನಡೆದ ಸ್ಥಳವನ್ನು ಆಯ್ಕೆ ಮಾಡಿರಿ.",
+    "options": [
+     "ಚೀನಾ, ವಿಯೆಟ್ನಾಂ ಮತ್ತು ಫಿಲಿಪೈನ್ಸ್, ದಕ್ಷಿಣ ಚೀನಾ ಸಮುದ್ರದಲ್ಲಿ",
+     "ಭಾರತ ಮತ್ತು ಜಪಾನ್, ಬಂಗಾಳ ಕೊಲ್ಲಿಯಲ್ಲಿ",
+     "ಯು. ಎಸ್.ಎ, ಯು.ಕೆ ಮತ್ತು ಫ್ರಾನ್ಸ್, ಗ್ರೀನ್‌ಲ್ಯಾಂಡ್ ಸಮುದ್ರದಲ್ಲಿ",
+     "ಇರಾನ್, ರಷ್ಯಾ ಮತ್ತು ಚೀನಾ, ಗಲ್ಫ್ ಆಫ್ ಓಮನ್‌ನಲ್ಲಿ"
+    ],
+    "correct": 3,
+    "explanation": "ಇಂದ್ರ (INDRA) | ಭಾರತ ಮತ್ತು ರಷ್ಯಾ ಸಮುದ್ರ ಶಕ್ತಿ (Samudra Shakti) | ಭಾರತ ಮತ್ತು ಇಂಡೋನೇಷ್ಯಾ ನಸೀಮ್-ಅಲ್-ಬಹರ್ (Naseem Al Bahr) | ಭಾರತ ಮತ್ತು ಓಮನ್ AUSINDEX | ಭಾರತ ಮತ್ತು ಆಸ್ಟ್ರೇಲಿಯಾ KHANJAR | ಭಾರತ…",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
