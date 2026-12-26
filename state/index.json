@@ -16544,6 +16544,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 867,
+   "ts": "2026-12-26T10:31:21.920832+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nನಗರದ ವಾಯುಗುಣ ಮಟ್ಟವನ್ನು ಅಳೆಯುವ ಜೈವಿಕಸೂಚಕ_________",
+   "title_kn": "PYQ · KPSC FDA 2026 · Environment",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Environment"
+   ],
+   "link": "https://t.me/spardha_sandesha/867",
+   "data": {
+    "question": "[KPSC FDA 2026]\nನಗರದ ವಾಯುಗುಣ ಮಟ್ಟವನ್ನು ಅಳೆಯುವ ಜೈವಿಕಸೂಚಕ_________",
+    "options": [
+     "ಫಂಗೈ",
+     "ಆಲ್ಗೆ",
+     "ಮೊಸೆಸ್",
+     "ಲಿಚೆನ್ಸ್"
+    ],
+    "correct": 3,
+    "explanation": "ಲಿಚೆನ್‌ಗಳನ್ನು ಪರಿಸರ ವಿಜ್ಞಾನದಲ್ಲಿ ‘ಪರಿಸರ ಮಾಲಿನ್ಯದ ನೈಸರ್ಗಿಕ ಸೂಚಕಗಳು' (Natural Indicators of Pollution) ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Environment",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Environment"
+    ]
+   }
   }
  ]
 }
