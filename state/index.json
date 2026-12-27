@@ -17243,6 +17243,36 @@
     "title_kn": "ತುಂಗಭದ್ರಾ ಜಲಾಶಯ: ಐಸಿಸಿ ನಿಯಮ ಉಲ್ಲಂಘನೆ"
    },
    "source_url": "https://www.prajavani.net/news/karnataka-news/koppal-farmers-protest-tungabhadra-dam-water-supply-to-factories-4491360"
+  },
+  {
+   "id": 902,
+   "ts": "2026-12-27T08:31:27.444718+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nಒಂದು ಸೆಕೆಂಡು ಗಂಟೆಯ ದಶಮಾಂಶ ರೂಪದಲ್ಲಿ ಎಷ್ಟು ಆಗುತ್ತದೆ?",
+   "title_kn": "PYQ · BWSSB AE 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/902",
+   "data": {
+    "question": "[BWSSB AE 2026]\nಒಂದು ಸೆಕೆಂಡು ಗಂಟೆಯ ದಶಮಾಂಶ ರೂಪದಲ್ಲಿ ಎಷ್ಟು ಆಗುತ್ತದೆ?",
+    "options": [
+     "0.0025",
+     "0.0256",
+     "0.00027",
+     "0.000126"
+    ],
+    "correct": 2,
+    "explanation": "1 ಗಂಟೆ = 60 ನಿಮಿಷಗಳು 1 ನಿಮಿಷ = 60 ಸೆಕೆಂಡುಗಳು ಒಟ್ಟು 1 ಗಂಟೆಗೆ = 60 × 60 = 3600 ಸೆಕೆಂಡುಗಳು ಒಂದು ಸೆಕೆಂಡು ಎನ್ನುವುದು ಗಂಟೆಯ ಎಷ್ಟು ಭಾಗ ಎಂದು ತಿಳಿಯಲು 1ನ್ನು 3600ರಿಂದ ಭಾಗಿಸಬೇಕು. ಅದರ ದಶಮಾಂಶ ರೂಪ = 0.00027",
+    "title_kn": "PYQ · BWSSB AE 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
