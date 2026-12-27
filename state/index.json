@@ -17010,6 +17010,47 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 890,
+   "ts": "2026-12-27T04:31:39.918861+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/890"
+  },
+  {
+   "id": 891,
+   "ts": "2026-12-27T04:31:47.282111+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಕರ್ನಾಟಕ ಭೂ ಸುಧಾರಣಾ ಕಾಯ್ದೆ 1974ರ ಅನ್ವಯ, ಲೀಸ್‌ಗೆ ಒಳಪಟ್ಟ ಭೂಮಿಯನ್ನು ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Karnataka Schemes",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Karnataka Schemes"
+   ],
+   "link": "https://t.me/spardha_sandesha/891",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಕರ್ನಾಟಕ ಭೂ ಸುಧಾರಣಾ ಕಾಯ್ದೆ 1974ರ ಅನ್ವಯ, ಲೀಸ್‌ಗೆ ಒಳಪಟ್ಟ ಭೂಮಿಯನ್ನು ಹೀಗೆ ವರ್ಗೀಕರಣ ಮಾಡಲಾಗಿದೆ.",
+    "options": [
+     "ABC ಮತ್ತು DM",
+     "ABC ಮತ್ತು DE",
+     "KAR ಮತ್ತು TAK",
+     "KAR ಮತ್ತು LAS"
+    ],
+    "correct": 1,
+    "explanation": "ಕರ್ನಾಟಕ ಭೂ ಸುಧಾರಣಾ ಕಾಯ್ದೆ ಅಡಿಯಲ್ಲಿ ಭೂಮಿಯ ಫಲವತ್ತತೆ ಮತ್ತು ನೀರಾವರಿ ಸೌಕರ್ಯಗಳನ್ನು ಪರಿಗಣಿಸಿ ಭೂಮಿಯನ್ನು ವಿವಿಧ ವರ್ಗಗಳಾಗಿ (Classes) ವಿಂಗಡಿಸಲಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Karnataka Schemes",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Karnataka Schemes"
+    ]
+   }
   }
  ]
 }
