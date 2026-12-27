@@ -17523,6 +17523,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 914,
+   "ts": "2026-12-27T14:31:22.618338+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಇದರ ಮೌಲ್ಯ ಎಷ್ಟು?",
+   "title_kn": "PYQ · KPSC FDA 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/914",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಇದರ ಮೌಲ್ಯ ಎಷ್ಟು?",
+    "options": [
+     "4",
+     "-4",
+     "3",
+     "-3"
+    ],
+    "correct": 0,
+    "explanation": "ಅನಂತ ಸಂಕಲನ ಶ್ರೇಣಿ (Infinite Addition): ಸಮಸ್ಯೆಯು ಈ ಸ್ವರೂಪದಲ್ಲಿದ್ದರೆ: ನೀಡಿರುವ ಸಂಖ್ಯೆಯನ್ನು ಎರಡು ಅನುಕ್ರಮ ಸಂಖ್ಯೆಗಳ ಗುಣಲಬ್ಧವಾಗಿ (n × (n+1)) ವಿಂಗಡಿಸಬೇಕು.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
