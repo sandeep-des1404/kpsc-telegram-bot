@@ -17335,6 +17335,36 @@
      "Modern Indian History"
     ]
    }
+  },
+  {
+   "id": 906,
+   "ts": "2026-12-27T10:31:09.791557+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಕಾಂತಕ್ಷೇತ್ರದಲ್ಲಿ ವಿದ್ಯುತ್‌ಭರಿತ (ಚಾರ್ಜ್) ಕಣವು ಹೆಚ್ಚು ಮುಕ್",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/906",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಕಾಂತಕ್ಷೇತ್ರದಲ್ಲಿ ವಿದ್ಯುತ್‌ಭರಿತ (ಚಾರ್ಜ್) ಕಣವು ಹೆಚ್ಚು ಮುಕ್ತವಾಗಿ ಚಲನೆಯಲ್ಲಿದ್ದಾಗ ಈ ಕೆಳಗಿನ ಯಾವ ಗುಣಲಕ್ಷಣಗಳು ಬದಲಾಗುವುದಿಲ್ಲ\n(a) ದ್ರವ್ಯರಾಶಿ(b) ವಿದ್ಯುತ್‌ಭಾರ (c) ವೇಗೋತ್ಕರ್ಷ(d) ಮೊಮೆಂಟಮ್ (ಆವೇಗ)",
+    "options": [
+     "(a) ಮತ್ತು (b) ಮಾತ್ರ",
+     "(a) ಮತ್ತು (c) ಮಾತ್ರ",
+     "(b) ಮತ್ತು (c) ಮಾತ್ರ",
+     "(c) ಮತ್ತು (d) ಮಾತ್ರ"
+    ],
+    "correct": 0,
+    "explanation": "ಒಂದು ವಿದ್ಯುತ್‌ಭರಿತ ಕಣವು (Charged Particle) ಏಕರೂಪದ ಕಾಂತಕ್ಷೇತ್ರದಲ್ಲಿ (Magnetic Field) ಚಲಿಸಿದಾಗ, ಅದರ ಮೇಲೆ ಲೊರೆಂಜ್ ಬಲ (Lorentz Force) ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
