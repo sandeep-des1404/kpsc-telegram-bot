@@ -17180,6 +17180,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 898,
+   "ts": "2026-12-27T07:31:26.886900+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಪಟ್ಟಿ-1 (ರಾಷ್ಟ್ರ) | ಪಟ್ಟಿ-II (ರಾಷ್ಟ್ರಧ್ಯಕ್ಷರು)\n(a) ಜರ್ಮನ",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/898",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಪಟ್ಟಿ-1 (ರಾಷ್ಟ್ರ) | ಪಟ್ಟಿ-II (ರಾಷ್ಟ್ರಧ್ಯಕ್ಷರು)\n(a) ಜರ್ಮನಿ | ಲೂಯಿಸ್ ಇನಾಷಿಯೋ ಲುಲಾ ಡಿ ಸಿಲ್ವಾ\n(b) ಬ್ರೆಜಿಲ್ | ರೆಸಿಪ್ ಟಯಿಪ್ ಎರ್ಡೋಗಾನ್\n(c) ಟರ್ಕಿ | ಎಮಾನ್ಯುಯೆಲ್ ಮ್ಯಾಕ್ರಾನ್\n(d) ಫ್ರಾನ್ಸ್ | ಫ್ರಾಂಕ್ ವಾಲ್ಟರ್ ಸ್ಟೈನ್‌ಮೈರ್\nಸಂಕೇತಗಳು:",
+    "options": [
+     "a-i, b-ii, c-iii, d-iv",
+     "a-iv, b-i, c-ii, d-iii",
+     "a-iii, b-ii, c-i, d-iv",
+     "a-iv, b-ii, c-i, d-iii"
+    ],
+    "correct": 1,
+    "explanation": "ಜರ್ಮನಿ - ಫ್ರಾಂಕ್ ವಾಲ್ಟರ್ ಸ್ಟೈನ್‌ಮೈರ್ ಸ್ಟೈನ್‌ಮೈರ್ ಅವರು 2017 ರಿಂದ ರಾಷ್ಟ್ರಧ್ಯಕ್ಷರಾಗಿ ಸೇವೆ ಸಲ್ಲಿಸುತ್ತಿದ್ದಾರೆ. ಇವರು ಎರಡನೇ ಬಾರಿಗೆ ಈ ಉನ್ನತ ಹುದ್ದೆಗೆ ಆಯ್ಕೆಯಾಗಿದ್ದಾರೆ.",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
