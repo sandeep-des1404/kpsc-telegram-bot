@@ -17493,6 +17493,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 913,
+   "ts": "2026-12-27T13:31:20.701670+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಭಾರತದಲ್ಲಿ ಸಂಸದೀಯ ಸ್ವರೂಪದ ಸರಕಾರವು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದರ ಉಪಸ್ಥಿತ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Polity",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Polity"
+   ],
+   "link": "https://t.me/spardha_sandesha/913",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಭಾರತದಲ್ಲಿ ಸಂಸದೀಯ ಸ್ವರೂಪದ ಸರಕಾರವು ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದರ ಉಪಸ್ಥಿತಿಯಿಂದ ಬಲಗೊಳ್ಳುತ್ತದೆ.",
+    "options": [
+     "ದ್ವಿಸದನ ಶಾಸಕಾಂಗ",
+     "ಸ್ವತಂತ್ರ ನ್ಯಾಯಾಂಗ",
+     "ಸಕ್ರಿಯ ಅಧ್ಯಕ್ಷ",
+     "ಮಂತ್ರಿಮಂಡಲವು ಲೋಕಸಭೆಗೆ ಉತ್ತರದಾಯಿಯಾಗಿರುತ್ತದೆ"
+    ],
+    "correct": 3,
+    "explanation": "ಭಾರತದ ಸಂಸದೀಯ ಮಾದರಿಯ ಸರಕಾರದ (Parliamentary Form of Government) ಅತ್ಯಂತ ಪ್ರಮುಖ ಗುಣಲಕ್ಷಣವೆಂದರೆ ಕಾರ್ಯಾಂಗವು (Executive) ಶಾಸಕಾಂಗಕ್ಕೆ (Legislature) ಜವಾಬ್ದಾರನಾಗಿರುವುದು.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Polity",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Polity"
+    ]
+   }
   }
  ]
 }
