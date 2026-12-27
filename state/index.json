@@ -17399,6 +17399,36 @@
     "title_kn": "2026ರಲ್ಲಿ ಕೃಷಿ ಸಂಶೋಧನೆಯ ಸಾಧನೆಗಳು"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355681"
+  },
+  {
+   "id": 909,
+   "ts": "2026-12-27T11:31:19.211708+00:00",
+   "type": "quiz",
+   "title_en": "[BWSSB AE 2026]\nನೀರನ್ನು ವಿಲೋಮ ಪರಾಸರಣದ (ರಿವರ್ಸ್ ಆಸ್ಮೋಸಿಸ್) ಮೂಲಕ ಶುದ್ದೀಕರಿಸುತ್ತಾರೆ",
+   "title_kn": "PYQ · BWSSB AE 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "BWSSB AE",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/909",
+   "data": {
+    "question": "[BWSSB AE 2026]\nನೀರನ್ನು ವಿಲೋಮ ಪರಾಸರಣದ (ರಿವರ್ಸ್ ಆಸ್ಮೋಸಿಸ್) ಮೂಲಕ ಶುದ್ದೀಕರಿಸುತ್ತಾರೆ. ವಿಲೋಮ ಪರಾಸರಣೆ ಘಟಕದ ಪದರವನ್ನು ಇವುಗಳಿಂದ ಮಾಡಲಾಗಿದೆ.",
+    "options": [
+     "ಸೆಲ್ಯುಲೋಸ್ ಲ್ಯಾಕ್ಟೇಟ್",
+     "ಸೆಲ್ಯುಲೋಸ್ ಆಕ್ಸಲೇಟ್",
+     "ಸೆಲ್ಯುಲೋಸ್ ಅಸಿಟೇಟ್",
+     "ಸೆಲ್ಯುಲೋಸ್ ಫಾರ್ಮೇಟ್"
+    ],
+    "correct": 2,
+    "explanation": "ಜಲ ಶುದ್ಧೀಕರಣಕ್ಕಾಗಿ ವಿಲೋಮ ಪರಾಸರಣ (Reverse Osmosis - RO) ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಬಳಸಲಾಗುವ ಅರೆಪಾರಗಮ್ಯ ಪೊರೆಯನ್ನು (Membrane) ಸೆಲ್ಯುಲೋಸ್ ಅಸಿಟೇಟ್ (Cellulose Acetate) ನಿಂದ ತಯಾರಿಸಲಾಗುತ್ತದೆ.",
+    "title_kn": "PYQ · BWSSB AE 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "BWSSB AE",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
