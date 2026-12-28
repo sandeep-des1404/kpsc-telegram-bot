@@ -17975,6 +17975,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 938,
+   "ts": "2026-12-28T07:31:57.979467+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಅತೀ ಕಡಿಮೆ ಅಪಾಯವುಳ್ಳ ಅತ್ಯುತ್ತಮ ಹಾಗೂ ವಾರದಲ್ಲಿ ಒಮ್ಮೆ ಬಳಸಬಹು",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/938",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಅತೀ ಕಡಿಮೆ ಅಪಾಯವುಳ್ಳ ಅತ್ಯುತ್ತಮ ಹಾಗೂ ವಾರದಲ್ಲಿ ಒಮ್ಮೆ ಬಳಸಬಹುದಾದ ಗರ್ಭನಿರೋಧಕ ಗುಳಿಗೆ i ಅನ್ನು ಸೆಂಟ್ರಲ್ ಡ್ರಗ್ ರಿಸರ್ಚ್ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್(CDRI) ನಲ್ಲಿ ಸಿದ್ದಪಡಿಸಲಾಯಿತು. ಇದು ii ನಲ್ಲಿದೆ.",
+    "options": [
+     "i - ರತ್ನ, ii – ದೆಹಲಿ",
+     "i - ಜಯಾ, ii - ಬೆಂಗಳೂರು",
+     "i – ಸಹೇಲಿ, ii – ಲಕ್ನೋ",
+     "i - ಸೊನಾಲಿಕಾ, ii – ಪೂನಾ"
+    ],
+    "correct": 2,
+    "explanation": "ಸಹೇಲಿ (Saheli): ಇದು ಜಗತ್ತಿನಲ್ಲೇ ಮೊದಲ ಬಾರಿಗೆ ತಯಾರಿಸಲಾದ ಸ್ಟೆರಾಯ್ಡ್ ರಹಿತ, ವಾರಕ್ಕೊಮ್ಮೆ ತೆಗೆದುಕೊಳ್ಳುವ ಗರ್ಭನಿರೋಧಕ ಗುಳಿಗೆಯಾಗಿದೆ (Oral Contraceptive Pill).",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
