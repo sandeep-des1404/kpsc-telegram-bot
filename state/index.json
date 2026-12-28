@@ -18318,6 +18318,36 @@
      "Karnataka History"
     ]
    }
+  },
+  {
+   "id": 954,
+   "ts": "2026-12-28T14:31:52.769044+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಕೀಟಾಹಾರಿ ಸಸ್ಯಗಳು ಚೌಗು ಪ್ರದೇಶಗಳಲ್ಲಿ ಕಂಡು ಬರುತ್ತವೆ. ಇವುಗಳಲ್ಲಿ ಕೊರತ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/954",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಕೀಟಾಹಾರಿ ಸಸ್ಯಗಳು ಚೌಗು ಪ್ರದೇಶಗಳಲ್ಲಿ ಕಂಡು ಬರುತ್ತವೆ. ಇವುಗಳಲ್ಲಿ ಕೊರತೆಯಾಗಿರುವ ಅಂಶ",
+    "options": [
+     "ಗಂಧಕ",
+     "ರಂಜಕ",
+     "ಸಾರಜನಕ",
+     "ಪೊಟ್ಯಾಸಿಯಂ"
+    ],
+    "correct": 2,
+    "explanation": "ಹೂಜಿಗಿಡ, ಕೋಬ್ರಲಿಲ್ಲಿ, ಡ್ರಾಸೆರಾ ಮುಂತಾದ ಸಸ್ಯಗಳು ಕೀಟಗಳನ್ನು ತಿನ್ನುವುದರಿಂದ ಇವುಗಳನ್ನು ಕೀಟಾಹಾರಿ ಸಸ್ಯಗಳೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ಕೀಟಾಹಾರಿ ಸಸ್ಯಗಳು ನೈಟ್ರೋಜನ್ ಕೊರತೆಯಿರುವ ಮಣ್ಣಿನಲ್ಲಿ ಬೆಳೆಯುತ್ತವೆ.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
