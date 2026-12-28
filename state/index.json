@@ -18132,6 +18132,36 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 945,
+   "ts": "2026-12-28T10:31:27.208665+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಜನಸಂಖ್ಯಾ ಶ್ರೇಣಿಯ ಆಧಾರದ ಮೇಲೆ ಜನವಸತಿಗಳನ್ನು ಆರೋಹಣ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ.",
+   "title_kn": "PYQ · KPSC FDA 2026 · Indian Human Geography",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Indian Human Geography"
+   ],
+   "link": "https://t.me/spardha_sandesha/945",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಜನಸಂಖ್ಯಾ ಶ್ರೇಣಿಯ ಆಧಾರದ ಮೇಲೆ ಜನವಸತಿಗಳನ್ನು ಆರೋಹಣ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸಿ.\n(a) ಮೆಟ್ರೋಪಾಲಿಟನ್ ಸಿಟಿ(b) ಮೆಗಾಸಿಟಿ (c) ಒಂದು ಲಕ್ಷ ನಗರ (ಒನ್ ಲ್ಯಾಕ್ ಸಿಟಿ)(d) ಪಟ್ಟಣಗಳು (e) ಮಧ್ಯಂತರ ಪಟ್ಟಣಗಳು (ಇಂಟರ್ ಮೀಡಿಯಟ್ ಟೌನ್ಸ್) ಕೋಡ್‌ಗಳು :",
+    "options": [
+     "d, e, c, a, b",
+     "a, b, c, d, e",
+     "e, d, c, b, a",
+     "b, c, d, e, a"
+    ],
+    "correct": 0,
+    "explanation": "ಜನವಸತಿಗಳ ವರ್ಗೀಕರಣ (ಆರೋಹಣ ಕ್ರಮದಲ್ಲಿ): ಪಟ್ಟಣಗಳು (Towns): ಇವು ಸಾಮಾನ್ಯವಾಗಿ ಹಳ್ಳಿಗಳಿಗಿಂತ ದೊಡ್ಡದಾದ ಮತ್ತು ನಗರಗಳಿಗಿಂತ ಚಿಕ್ಕದಾದ ಜನವಸತಿ ಪ್ರದೇಶಗಳು. (ಜನಸಂಖ್ಯೆ ಸಾಮಾನ್ಯವಾಗಿ 5,000 ಕ್ಕಿಂತ ಹೆಚ್ಚು).",
+    "title_kn": "PYQ · KPSC FDA 2026 · Indian Human Geography",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Indian Human Geography"
+    ]
+   }
   }
  ]
 }
