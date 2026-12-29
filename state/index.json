@@ -18448,6 +18448,36 @@
     "title_kn": "ವಿನ್ಯಾಸ ತಿದ್ದುಪಡಿ ಮಸೂದೆ 2026: ಪ್ರಮುಖ ಅಂಶಗಳು"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356134"
+  },
+  {
+   "id": 963,
+   "ts": "2026-12-29T01:31:27.808479+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಯಾವುದು ಒಕ್ಕೂಟ (ಸಂಯುಕ್ತ) ವ್ಯವಸ್ಥೆಯ ಲಕ್ಷಣವಲ್ಲ ",
+   "title_kn": "PYQ · KPSC SDA 2026 · Polity",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Polity"
+   ],
+   "link": "https://t.me/spardha_sandesha/963",
+   "data": {
+    "question": "[KPSC SDA 2026]\nಕೆಳಗಿನ ಹೇಳಿಕೆಗಳಲ್ಲಿ ಯಾವುದು ಒಕ್ಕೂಟ (ಸಂಯುಕ್ತ) ವ್ಯವಸ್ಥೆಯ ಲಕ್ಷಣವಲ್ಲ ?",
+    "options": [
+     "ಸಂವಿಧಾನದ ಶ್ರೇಷ್ಠತೆ",
+     "ಕಠಿಣ ಸಂವಿಧಾನ",
+     "ಅಧಿಕಾರದ ವಿಕೇಂದ್ರೀಕರಣವಿರುವುದಿಲ್ಲ",
+     "ಸ್ವತಂತ್ರ ನ್ಯಾಯಾಂಗ"
+    ],
+    "correct": 2,
+    "explanation": "ಅಧಿಕಾರದ ವಿಕೇಂದ್ರೀಕರಣವು ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆಗೆ ವಿರುದ್ಧವಾದದ್ದಲ್ಲ; ಬದಲಿಗೆ, ಅಧಿಕಾರದ ಹಂಚಿಕೆ (Division of Powers) ಒಕ್ಕೂಟ ವ್ಯವಸ್ಥೆಯ ಮೂಲಾಧಾರವಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Polity",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Polity"
+    ]
+   }
   }
  ]
 }
