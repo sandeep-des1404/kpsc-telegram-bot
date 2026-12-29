@@ -18994,6 +18994,36 @@
     "title_kn": "ಭಾರತದ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ರಫ್ತು 4.24 ಲಕ್ಷ ಕೋಟಿ"
    },
    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356436"
+  },
+  {
+   "id": 994,
+   "ts": "2026-12-29T11:31:22.396907+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಸರಿಯಾದ ಕಾರಣವನ್ನು /ಗಳನ್ನು ಆರಿಸಿ.",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/994",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಸರಿಯಾದ ಕಾರಣವನ್ನು /ಗಳನ್ನು ಆರಿಸಿ.",
+    "options": [
+     "ಓಸ್ಮೋಸಿಸ್ ಮತ್ತು ಡಿಪ್ಯೂಷನ್",
+     "ಓಸ್ಮೋಸಿಸ್ ಮತ್ತು ಸೆಡಿಮೆಂಟೇಷನ್",
+     "ಓಸ್ಮೋಸಿಸ್ ಮಾತ್ರ",
+     "ಹೀರಿಕೊಳ್ಳುವಿಕೆ ಮಾತ್ರ(Absorption only)"
+    ],
+    "correct": 2,
+    "explanation": "ಓಸ್ಮೋಸಿಸ್ (Osmosis) ಎಂದರೇನು? ದ್ರವದ ಅಣುಗಳು (ವಿಶೇಷವಾಗಿ ನೀರು) ಕಡಿಮೆ ಸಾಂದ್ರತೆಯಿರುವ ದ್ರಾವಣದಿಂದ ಅರೆವ್ಯಾಪ್ಯ ಪೊರೆಯ (Semi-permeable membrane) ಮೂಲಕ ಹೆಚ್ಚಿನ ಸಾಂದ್ರತೆಯ ದ್ರಾವಣದ ಕಡೆಗೆ ಚಲಿಸುವ ಪರಿಪಾಠವೇ…",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
