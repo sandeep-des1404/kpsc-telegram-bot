@@ -19117,6 +19117,36 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 1000,
+   "ts": "2026-12-29T14:31:27.845211+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nP, Q ಮತ್ತು R ಎಂಬ ಮೂರು ವ್ಯಕ್ತಿಗಳ ಸರಾಸರಿ ವಯಸ್ಸು 25 ವರ್ಷಗಳು. ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/1000",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nP, Q ಮತ್ತು R ಎಂಬ ಮೂರು ವ್ಯಕ್ತಿಗಳ ಸರಾಸರಿ ವಯಸ್ಸು 25 ವರ್ಷಗಳು. S ಎಂಬ ವ್ಯಕ್ತಿಯು ಗುಂಪಿಗೆ ಸೇರಿಕೊಂಡಾಗ ಸರಾಸರಿ ವಯಸ್ಸು 30 ವರ್ಷಗಳಾಗುತ್ತದೆ. S ಎಂಬ ವ್ಯಕ್ತಿಗಿಂತ 5 ವರ್ಷ ದೊಡ್ಡವರಾದ T ಎಂಬ ವ್ಯಕ್ತಿಯು ಗುಂಪಿಗೆ ಸೇರಿಕೊಂಡಾಗ, ಐದು ಜನರ ಸರಾಸರಿ ವಯಸ್ಸು.",
+    "options": [
+     "36",
+     "38",
+     "34",
+     "35"
+    ],
+    "correct": 2,
+    "explanation": "P, Q ಮತ್ತು R ಮೂವರ ಸರಾಸರಿ ವಯಸ್ಸು 25 ವರ್ಷಗಳು. P, Q ಮತ್ತು R ಒಟ್ಟು ವಯಸ್ಸು = 25 × 3 = 75 S ಈ ಗುಂಪಿಗೆ ಸೇರಿದಾಗ ಸರಾಸರಿ ವಯಸ್ಸು 30 ವರ್ಷಗಳಾಗುತ್ತದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
