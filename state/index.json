@@ -19309,6 +19309,36 @@
     "title_kn": "ಮಹಿಳೆಯ ಗರ್ಭಪಾತದ ಹಕ್ಕಿನ ಬಗ್ಗೆ ಬಾಂಬೆ ಹೈಕೋರ್ಟ್ ತೀರ್ಪು"
    },
    "source_url": "https://www.prajavani.net/news/india-news/bombay-high-court-allows-student-to-abort-4496665"
+  },
+  {
+   "id": 1012,
+   "ts": "2026-12-30T02:31:22.141812+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nA ಅನ್ನುವುದು ‘+’, B ಅನ್ನುವುದು ‘- C ಅನ್ನುವುದು ‘x’ ಮತ್ತು D ಅನ್ನುವುದ",
+   "title_kn": "PYQ · KPSC SDA 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/1012",
+   "data": {
+    "question": "[KPSC SDA 2026]\nA ಅನ್ನುವುದು ‘+’, B ಅನ್ನುವುದು ‘- C ಅನ್ನುವುದು ‘x’ ಮತ್ತು D ಅನ್ನುವುದು ‘’, ಆದರೆ,\n30 B 24 D 4 C 3 A 2 =",
+    "options": [
+     "12",
+     "14",
+     "16",
+     "18"
+    ],
+    "correct": 1,
+    "explanation": "30 B 24 D 4 C 3 A 2 ಬೋಡ್ಮಸ್ (BODMAS) ನಿಯಮದಂತೆ, = 30 – 24 ÷ 4 × 3 + 2 = 30 – 6 × 3 + 2 = 30 – 18 + 2 = 30 – 16 = 14",
+    "title_kn": "PYQ · KPSC SDA 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
