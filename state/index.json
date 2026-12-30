@@ -19402,6 +19402,47 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 1016,
+   "ts": "2026-12-30T04:31:54.511606+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/1016"
+  },
+  {
+   "id": 1017,
+   "ts": "2026-12-30T04:32:01.926901+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಕೆಳಕಂಡ ಯೋಜನೆ (ಪ್ರಾಜೆಕ್ಟ್)ಗಳನ್ನು ಪರಿಗಣಿಸಿರಿ.\n(a) ಪುನತ್ಸಂಗ್ಚ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Current Affairs",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Current Affairs"
+   ],
+   "link": "https://t.me/spardha_sandesha/1017",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಕೆಳಕಂಡ ಯೋಜನೆ (ಪ್ರಾಜೆಕ್ಟ್)ಗಳನ್ನು ಪರಿಗಣಿಸಿರಿ.\n(a) ಪುನತ್ಸಂಗ್ಚು-II (b) ಅರುಣ್-3 (c) ಸಂಪೂರ್ ಸೋಲಾರ್ ಪ್ರಾಜೆಕ್ಟ್ (d) ಸಲ್ಮಾ ಅಣೆಕಟ್ಟು ಪ್ರಾಜೆಕ್ಟ್ ಮೇಲಿನ ಯಾವ ಯೋಜನೆ / ಯೋಜನೆಗಳನ್ನು ಭಾರತದ ನೆರವಿನೊಂದಿಗೆ ವಿದೇಶಗಳಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾಗಿದೆ?",
+    "options": [
+     "(a), (b), (c) ಮತ್ತು (d)",
+     "(c) ಮಾತ್ರ",
+     "(c) ಮತ್ತು (d) ಮಾತ್ರ",
+     "(d) ಮಾತ್ರ"
+    ],
+    "correct": 0,
+    "explanation": "(a) ಪುನತ್ಸಂಗ್ಚು-II: ದೇಶ: ಭೂತಾನ್. ವಿವರ: ಇದು ಭಾರತ ಮತ್ತು ಭೂತಾನ್ ದೇಶಗಳು ಜಂಟಿಯಾಗಿ ಕೈಗೊಂಡಿರುವ ಬೃಹತ್ ಜಲವಿದ್ಯುತ್ ಯೋಜನೆಯಾಗಿದ್ದು, ಇದಕ್ಕೆ ಭಾರತವು ಆರ್ಥಿಕ ಹಾಗೂ ತಾಂತ್ರಿಕ ನೆರವು ನೀಡಿದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Current Affairs",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Current Affairs"
+    ]
+   }
   }
  ]
 }
