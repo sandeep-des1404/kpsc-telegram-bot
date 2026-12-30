@@ -19735,6 +19735,36 @@
      "Karnataka Schemes"
     ]
    }
+  },
+  {
+   "id": 1031,
+   "ts": "2026-12-30T10:31:41.963185+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಫಿರೋಜ್‌ಷಾ ತುಘಲಕ್ ಸ್ಥಾಪಿಸಿದ ನಗರಗಳನ್ನು ಗುರುತಿಸಿ",
+   "title_kn": "PYQ · KPSC FDA 2026 · Medieval Indian History",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Medieval Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/1031",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಫಿರೋಜ್‌ಷಾ ತುಘಲಕ್ ಸ್ಥಾಪಿಸಿದ ನಗರಗಳನ್ನು ಗುರುತಿಸಿ",
+    "options": [
+     "ದೆಹಲಿ ಹಾಗೂ ಲಾಹೋರ್",
+     "ತೋಪ್ರಾ ಮತ್ತು ಮೀರತ್",
+     "ಪಾಣಿಪತ್ ಮತ್ತು ಸಿಕಂದರಾ",
+     "ಫತೇಬಾದ್ ಮತ್ತು ಹಿಸ್ಸಾರ್"
+    ],
+    "correct": 3,
+    "explanation": "ಫಿರೋಜ್‌ಷಾ ತುಘಲಕ್ ನಿರ್ಮಿಸಿದ ಪ್ರಮುಖ ನಗರಗಳು: ಹಿಸ್ಸಾರ್: ಈ ನಗರವನ್ನು ಮೂಲತಃ 'ಹಿಸ್ಸಾರ್-ಎ-ಫಿರೋಜಾ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು. ಫತೇಬಾದ್: ತನ್ನ ಮಗನಾದ ಫತೇ ಖಾನ್ ಸ್ಮರಣಾರ್ಥ ಈ ಹೊಸ ನಗರವನ್ನು ರಚಿಸಿದನು.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Medieval Indian History",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Medieval Indian History"
+    ]
+   }
   }
  ]
 }
