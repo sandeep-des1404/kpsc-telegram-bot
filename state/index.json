@@ -20494,6 +20494,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 1069,
+   "ts": "2026-12-31T10:31:22.902974+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಒಂದು ಟ್ಯೂಬ್‌ದೀಪ ಒಡೆದಾಗ, ಸಿಡಿಯುವ ಶಬ್ದ ಬರಲು ಕಾರಣ.",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/1069",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಒಂದು ಟ್ಯೂಬ್‌ದೀಪ ಒಡೆದಾಗ, ಸಿಡಿಯುವ ಶಬ್ದ ಬರಲು ಕಾರಣ.",
+    "options": [
+     "ಟ್ಯೂಬ್‌ದೀಪ ಪಾದರಸ ಅನಿಲದಿಂದ ತುಂಬಿರುತ್ತದೆ.",
+     "ಟ್ಯೂಬ್‌ದೀಪ ಸಿಡಿಯುವ ಅನಿಲಗಳಿಂದ ತುಂಬಿರುತ್ತದೆ.",
+     "ಟ್ಯೂಬ್‌ದೀಪದ ಒಳಗಿನ ಒತ್ತಡ ವಾತಾವರಣದ ಒತ್ತಡಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿರುತ್ತದೆ.",
+     "ಟ್ಯೂಬ್‌ದೀಪದ ಒಳಗಿನ ಒತ್ತಡ ವಾತಾವರಣದ ಒತ್ತಡಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುತ್ತದೆ."
+    ],
+    "correct": 3,
+    "explanation": "ಒಂದು ಟ್ಯೂಬ್‌ದೀಪ ಒಡೆದಾಗ ಧ್ವನಿ ಬರಲು ಪ್ರಮುಖ ಕಾರಣಗಳು: ಶೂನ್ಯ ಅಥವಾ ಕಡಿಮೆ ಒತ್ತಡ: ಟ್ಯೂಬ್‌ಲೈಟ್‌ನ ಒಳಗಿನ ಗಾಳಿಯನ್ನು ಹೊರತೆಗೆದು ಅತ್ಯಂತ ಕಡಿಮೆ ವಾತಾವರಣದ ಒತ್ತಡವನ್ನು ಕಾಪಾಡಲಾಗಿರುತ್ತದೆ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
