@@ -20649,6 +20649,36 @@
      "Mental Ability"
     ]
    }
+  },
+  {
+   "id": 1076,
+   "ts": "2026-12-31T13:31:22.326021+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nಸ್ಕೂಬಾ ಡೈವರ್‌ಗಳು ಬಳಸುವ ಟ್ಯಾಂಕ್‌ಗಳಲ್ಲಿರುವ ಅನಿಲಗಳ ಮಿಶ್ರಣವು",
+   "title_kn": "PYQ · KPSC SDA 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/1076",
+   "data": {
+    "question": "[KPSC SDA 2026]\nಸ್ಕೂಬಾ ಡೈವರ್‌ಗಳು ಬಳಸುವ ಟ್ಯಾಂಕ್‌ಗಳಲ್ಲಿರುವ ಅನಿಲಗಳ ಮಿಶ್ರಣವು",
+    "options": [
+     "ಹೀಲಿಯಂ, ಆಮ್ಲಜನಕ, ಸಾರಜನಕ",
+     "ಆಮ್ಲಜನಕ, ಸಾರಜನಕ, ಜಲಜನಕ",
+     "ಜಲಜನಕ, ಆಮ್ಲಜನಕ, ಹೀಲಿಯಂ",
+     "ಜಲಜನಕ, ಹೀಲಿಯಂ, ಸಾರಜನಕ"
+    ],
+    "correct": 0,
+    "explanation": "ಸಾಮಾನ್ಯವಾಗಿ ನಾವು ಉಸಿರಾಡುವ ವಾತಾವರಣದ ಗಾಳಿಯಲ್ಲಿ ಸಾರಜನಕದ ಪ್ರಮಾಣ ಹೆಚ್ಚಿರುತ್ತದೆ. ಆದರೆ ಸಮುದ್ರದ ಆಳಕ್ಕೆ ಇಳಿದಂತೆ ನೀರಿನ ಒತ್ತಡ ಹೆಚ್ಚಾಗುತ್ತಾ ಹೋಗುತ್ತದೆ.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
