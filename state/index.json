@@ -20169,6 +20169,47 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 1054,
+   "ts": "2026-12-31T04:31:07.656051+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/1054"
+  },
+  {
+   "id": 1055,
+   "ts": "2026-12-31T04:31:15.843121+00:00",
+   "type": "quiz",
+   "title_en": "[NWKRTC Group B 2026]\nಭಾರತದ ಪ್ರಮುಖ ಪ್ರಾದೇಶಿಕ ಪಕ್ಷಗಳು ಮತ್ತು ಅವುಗಳ ಸ್ಥಾಪಕರಿಗೆ ಸಂಬಂ",
+   "title_kn": "PYQ · NWKRTC Group B 2026 · Modern Indian History",
+   "tags": [
+    "pyq",
+    "NWKRTC Group B",
+    "Modern Indian History"
+   ],
+   "link": "https://t.me/spardha_sandesha/1055",
+   "data": {
+    "question": "[NWKRTC Group B 2026]\nಭಾರತದ ಪ್ರಮುಖ ಪ್ರಾದೇಶಿಕ ಪಕ್ಷಗಳು ಮತ್ತು ಅವುಗಳ ಸ್ಥಾಪಕರಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ತಪ್ಪಾಗಿ ಹೊಂದಿಸಲಾಗಿರುವ ಜೋಡಿಗಳನ್ನು ಗುರುತಿಸಿ.\n(a) ದ್ರಾವಿಡ ಮುನ್ನೇಟ್ರ ಕಳಗಂ - ಎಂ. ಕರುಣಾನಿಧಿ (b) ಶಿವಸೇನಾ - ಬಾಳ ಠಾಕ್ರೆ (c) ಸಮಾಜವಾದಿ ಪಕ್ಷ - ಅಖಲೇಶ್ ಯಾದವ್ (d) ರಾಷ್ಟ್ರೀಯ ಲೋಕ ದಳ - ಲಾಲೂ ಪ್ರಸಾದ್ ಯಾದವ್",
+    "options": [
+     "(a), (b) ಮತ್ತು (c)",
+     "(b), (c) ಮತ್ತು (d)",
+     "(a) ಮತ್ತು (d)",
+     "(a), (c) ಮತ್ತು (d)"
+    ],
+    "correct": 3,
+    "explanation": "ಪ್ರಮುಖ ಪ್ರಾದೇಶಿಕ ರಾಜಕೀಯ ಪಕ್ಷಗಳು ಮತ್ತು ಅವುಗಳ ಸ್ಥಾಪಕರ ಪಟ್ಟಿ: ಪ್ರಾದೇಶಿಕ ಪಕ್ಷ | ಸ್ಥಾಪಕರು | ಸ್ಥಾಪಿತ ವರ್ಷ | ರಾಜ್ಯ --- | --- | --- | --- ತೆಲುಗು ದೇಶಂ ಪಕ್ಷ (TDP) | ಎನ್. ಟಿ.",
+    "title_kn": "PYQ · NWKRTC Group B 2026 · Modern Indian History",
+    "tags": [
+     "pyq",
+     "NWKRTC Group B",
+     "Modern Indian History"
+    ]
+   }
   }
  ]
 }
