@@ -20556,6 +20556,36 @@
     "title_kn": "ಕ್ಷೇತ್ರ ಮರುವಿಂಗಡಣೆ ಆಯೋಗದ ಅಧ್ಯಕ್ಷರಾಗಿ ನ್ಯಾ.ಶರ್ಮಾ ನೇಮಕ"
    },
    "source_url": "https://www.prajavani.net/explainer/digest/justice-satish-chandra-sharma-delimitation-commission-head-4500299"
+  },
+  {
+   "id": 1072,
+   "ts": "2026-12-31T11:31:20.444145+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC FDA 2026]\nಭಾರತೀಯ ಆರ್ಥಿಕ ಸಮೀಕ್ಷೆ ವರದಿ 2024-25 ಗಿನಿ ಗುಣಾಂಕ (Gini Coefficient",
+   "title_kn": "PYQ · KPSC FDA 2026 · Economics",
+   "tags": [
+    "pyq",
+    "KPSC FDA",
+    "Economics"
+   ],
+   "link": "https://t.me/spardha_sandesha/1072",
+   "data": {
+    "question": "[KPSC FDA 2026]\nಭಾರತೀಯ ಆರ್ಥಿಕ ಸಮೀಕ್ಷೆ ವರದಿ 2024-25 ಗಿನಿ ಗುಣಾಂಕ (Gini Coefficient) ಬಗ್ಗೆ ಉಲ್ಲೇಖಿಸುತ್ತದೆ. ಗಿನಿ ಗುಣಾಂಕವೆಂದರೇನು?",
+    "options": [
+     "ಉಪಭೋಗ ವೆಚ್ಚದಲ್ಲಿನ ಅಸಮಾನತೆಯನ್ನು ಮಾಪನ ಮಾಡುತ್ತದೆ.",
+     "ಲಿಂಗಾನುಪಾತದಲ್ಲಿನ ಅಸಮಾನತೆಯನ್ನು ಮಾಪನ ಮಾಡುತ್ತದೆ.",
+     "ನಗರ ಮತ್ತು ಗ್ರಾಮೀಣ ನಿರುದ್ಯೋಗದ ಅಸಮಾನತೆಯನ್ನು ಮಾಪನ ಮಾಡುತ್ತದೆ.",
+     "ರಾಜ್ಯಗಳ ನಡುವೆ ಗ್ರಾಮೀಣ ಆರೋಗ್ಯ ಕೇಂದ್ರಗಳಲ್ಲಿನ ಅಸಮಾನತೆಯನ್ನು ಮಾಪನ ಮಾಡುತ್ತದೆ."
+    ],
+    "correct": 0,
+    "explanation": "ಗಿನಿ ಗುಣಾಂಕ (Gini Coefficient) ಎಂದರೇನು? ಗಿನಿ ಗುಣಾಂಕವು ದೇಶ ಅಥವಾ ಸಮಾಜದ ಆದಾಯ ಅಥವಾ ಉಪಭೋಗ ವೆಚ್ಚದ ಹಂಚಿಕೆಯಲ್ಲಿನ ಅಸಮಾನತೆಯನ್ನು ಅಳೆಯುವ ಸಾಂಖ್ಯಿಕ ಮಾಪಕವಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC FDA 2026 · Economics",
+    "tags": [
+     "pyq",
+     "KPSC FDA",
+     "Economics"
+    ]
+   }
   }
  ]
 }
