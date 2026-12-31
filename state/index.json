@@ -20679,6 +20679,36 @@
      "Science and Technology"
     ]
    }
+  },
+  {
+   "id": 1077,
+   "ts": "2026-12-31T14:31:51.307754+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nKTCP ಯನ್ನು ವಿಸ್ತರಿಸಿ.",
+   "title_kn": "PYQ · KPSC SDA 2026 · Polity",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Polity"
+   ],
+   "link": "https://t.me/spardha_sandesha/1077",
+   "data": {
+    "question": "[KPSC SDA 2026]\nKTCP ಯನ್ನು ವಿಸ್ತರಿಸಿ.",
+    "options": [
+     "ಕರ್ನಾಟಕ ಟ್ರಾನ್ಸ್‌ಪರೆನ್ಸಿ ಆ್ಯಂಡ್ ಕಂಟ್ರೋಲ್ಡ್ ಪ್ಲಾನ್",
+     "ಕರ್ನಾಟಕ ಟೌನ್ ಆ್ಯಂಡ್ ಕಂಟ್ರಿ ಪ್ಲಾನಿಂಗ್",
+     "ಕರ್ನಾಟಕ ಟೌನ್ ಕಂಟ್ರೋಲಿಂಗ್ ಪ್ಲಾನ್",
+     "ಕರ್ನಾಟಕ ಟ್ರಾನ್ಸ್‌ಪೋರ್ಟ್ ಕಂಟ್ರೋಲ್ ಪ್ಲಾನ್"
+    ],
+    "correct": 1,
+    "explanation": "KTCP ಈ ಸಂಕ್ಷಿಪ್ತ ರೂಪದ ವಿಸ್ತರಣೆ Karnataka Town and Country Planning Act, 1961 ಎಂದಾಗುತ್ತದೆ. ಕರ್ನಾಟಕದಲ್ಲಿ ವ್ಯವಸ್ಥಿತ ನಗರಾಭಿವೃದ್ಧಿ ಹಾಗೂ ಭೂ ಬಳಕೆ ಮೇಲೆ ನಿಗಾ ಇಡಲು ಈ ಕಾಯ್ದೆಯನ್ನು ಜಾರಿಗೆ ತರಲಾಗಿದೆ.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Polity",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Polity"
+    ]
+   }
   }
  ]
 }
