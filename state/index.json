@@ -20402,6 +20402,36 @@
     "title_kn": "ಸತೀಶ್ ಚಂದ್ರ ಶರ್ಮಾ ಕ್ಷೇತ್ರ ಮರು ವಿಂಗಡಣೆ ಆಯೋಗದ ಅಧ್ಯಕ್ಷ"
    },
    "source_url": "https://www.prajavani.net/news/india-news/satish-chandra-sharma-delimitation-commission-chairman-4500331"
+  },
+  {
+   "id": 1065,
+   "ts": "2026-12-31T08:31:38.146091+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nಒಂದು ವೇಳೆ ಪ್ರತಿ ಕಂಬಗಳು 12ಮೀಟರಿನಷ್ಟು ದೂರದಲ್ಲಿದ್ದರೆ, 600 ಮೀಟರ್ ಉದ್",
+   "title_kn": "PYQ · KPSC SDA 2026 · Mental Ability",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Mental Ability"
+   ],
+   "link": "https://t.me/spardha_sandesha/1065",
+   "data": {
+    "question": "[KPSC SDA 2026]\nಒಂದು ವೇಳೆ ಪ್ರತಿ ಕಂಬಗಳು 12ಮೀಟರಿನಷ್ಟು ದೂರದಲ್ಲಿದ್ದರೆ, 600 ಮೀಟರ್ ಉದ್ದದ ಸೇತುವೆ ನಿರ್ಮಾಣಕ್ಕೆ ಎಷ್ಟು ಕಂಬಗಳ ಅಗತ್ಯವಿದೆ?",
+    "options": [
+     "18",
+     "24",
+     "48",
+     "12"
+    ],
+    "correct": 2,
+    "explanation": "ಪ್ರತಿ ಕಂಬದ ನಡುವಿನ ಅಂತರ = 12 ಮೀಟರ್ ಸೇತುವೆಯ ಒಟ್ಟು ಉದ್ದ = 600 ಮೀಟರ್ ಅಗತ್ಯವಿರುವ ಒಟ್ಟು ಕಂಬಗಳ ಸಂಖ್ಯೆ = 600 / 12.5 ಅಲ್ಲ, ನೇರವಾಗಿ 600 / 12 = 48 ಕಂಬಗಳು (ಲೆಕ್ಕದ ಪ್ರಕಾರ 48).",
+    "title_kn": "PYQ · KPSC SDA 2026 · Mental Ability",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Mental Ability"
+    ]
+   }
   }
  ]
 }
