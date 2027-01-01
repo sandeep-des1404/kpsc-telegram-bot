@@ -20960,6 +20960,47 @@
      "Current Affairs"
     ]
    }
+  },
+  {
+   "id": 1093,
+   "ts": "2027-01-01T04:31:15.094232+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/1093"
+  },
+  {
+   "id": 1094,
+   "ts": "2027-01-01T04:31:23.589321+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\n‘ಜೈವಿಕ-ಗೊಬ್ಬರ’ ತಯಾರಿಕೆಯಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಸೂಕ್ಷ್ಮಜೀವಿಗಳನ್ನು ಬಳಸುತ",
+   "title_kn": "PYQ · KPSC SDA 2026 · Science and Technology",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Science and Technology"
+   ],
+   "link": "https://t.me/spardha_sandesha/1094",
+   "data": {
+    "question": "[KPSC SDA 2026]\n‘ಜೈವಿಕ-ಗೊಬ್ಬರ’ ತಯಾರಿಕೆಯಲ್ಲಿ ಈ ಕೆಳಗಿನ ಯಾವ ಸೂಕ್ಷ್ಮಜೀವಿಗಳನ್ನು ಬಳಸುತ್ತಾರೆ?",
+    "options": [
+     "ವೈರಸ್ ಮತ್ತು ಬ್ಯಾಕ್ಟಿರಿಯಾ",
+     "ಬ್ಯಾಕ್ಟಿರಿಯಾ ಮತ್ತು ನೀಲಿ-ಹಸಿರು ಶೈವಲ",
+     "ಆದಿಜೀವಿಗಳು ಮತ್ತು ನೀಲಿ-ಹಸಿರು ಶೈವಲ",
+     "ಆದಿಜೀವಿಗಳು ಮತ್ತು ಬ್ಯಾಕ್ಟಿರಿಯಾ"
+    ],
+    "correct": 1,
+    "explanation": "ಜೈವಿಕ ಗೊಬ್ಬರಗಳು (Bio-fertilizers) ಎಂದರೆ ನಿರ್ದಿಷ್ಟ ಸೂಕ್ಷ್ಮಜೀವಿಗಳನ್ನು ಹೊಂದಿರುವ ನೈಸರ್ಗಿಕ ಉತ್ಪನ್ನಗಳು. ಇವು ಮಣ್ಣಿನ ಸಾರವನ್ನು ಹೆಚ್ಚಿಸುವ ಮೂಲಕ ಸಸ್ಯಗಳ ಬೆಳವಣಿಗೆಗೆ ನೆರವಾಗುತ್ತವೆ.",
+    "title_kn": "PYQ · KPSC SDA 2026 · Science and Technology",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Science and Technology"
+    ]
+   }
   }
  ]
 }
