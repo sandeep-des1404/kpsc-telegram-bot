@@ -21289,6 +21289,36 @@
      "Karnataka History"
     ]
    }
+  },
+  {
+   "id": 1109,
+   "ts": "2027-01-01T10:31:12.780336+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC Group A & B 2026]\nPM - SVA Nidhiಯನ್ನು ವಿಸ್ತರಿಸಿ.",
+   "title_kn": "PYQ · KPSC Group A & B 2026 · National Schemes",
+   "tags": [
+    "pyq",
+    "KPSC Group A & B",
+    "National Schemes"
+   ],
+   "link": "https://t.me/spardha_sandesha/1109",
+   "data": {
+    "question": "[KPSC Group A & B 2026]\nPM - SVA Nidhiಯನ್ನು ವಿಸ್ತರಿಸಿ.",
+    "options": [
+     "ಪ್ರೈಮ್ ಮಿನಿಸ್ಟರ್ ಸ್ಟ್ರೀಟ್ ವೆಂಡರ್ಸ್ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ",
+     "ಪ್ರೈಮ್ ಮಿನಿಸ್ಟರ್ ಸೈನಿಕ್ ವಿಕಾಸ್ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ",
+     "ಪ್ರೈಮ್ ಮಿನಿಸ್ಟರ್ ಸುರಕ್ಷಾ ವಿಧಿ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ.",
+     "ಪ್ರೈಮ್ ಮಿನಿಸ್ಟರ್ ಸ್ಕಿಲ್ ವಿಕಾಸ್ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ"
+    ],
+    "correct": 0,
+    "explanation": "ಪ್ರೈಮ್ ಮಿನಿಸ್ಟರ್ ಸ್ಟ್ರೀಟ್ ವೆಂಡರ್ಸ್ ಆತ್ಮನಿರ್ಭರ ನಿಧಿ",
+    "title_kn": "PYQ · KPSC Group A & B 2026 · National Schemes",
+    "tags": [
+     "pyq",
+     "KPSC Group A & B",
+     "National Schemes"
+    ]
+   }
   }
  ]
 }
