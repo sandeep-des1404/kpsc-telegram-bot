@@ -21352,6 +21352,36 @@
     "title_kn": "ಇಸ್ರೋದ XPoSat ಮಿಷನ್: ಸಂಶೋಧನೆಗೆ ಅವಕಾಶ"
    },
    "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+  },
+  {
+   "id": 1112,
+   "ts": "2027-01-01T11:31:08.355170+00:00",
+   "type": "quiz",
+   "title_en": "[KPSC SDA 2026]\nಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಓದಿರಿ.\nಹೇಳಿಕೆ I: ಸಾಮಾನ್ಯವಾಗಿ ಮಳೆ ನೀರು pH 5",
+   "title_kn": "PYQ · KPSC SDA 2026 · Environment",
+   "tags": [
+    "pyq",
+    "KPSC SDA",
+    "Environment"
+   ],
+   "link": "https://t.me/spardha_sandesha/1112",
+   "data": {
+    "question": "[KPSC SDA 2026]\nಈ ಕೆಳಗಿನ ಹೇಳಿಕೆಗಳನ್ನು ಓದಿರಿ.\nಹೇಳಿಕೆ I: ಸಾಮಾನ್ಯವಾಗಿ ಮಳೆ ನೀರು pH 5.6 (ಮೌಲ್ಯ) ಹೊಂದಿದೆ. ಹೇಳಿಕೆ II: ನೈಟ್ರೋಜನ್ ಆಕ್ಸೆಡ್‌ಗಳು ಮತ್ತು ಸಲ್ಪರ್ ಡೈ ಆಕ್ಸೆಡ್‌ಗಳು ಆಮ್ಲೀಯ ಮಳೆಯನ್ನುಂಟು ಮಾಡುತ್ತವೆ. ಕೆಳಗೆ ನೀಡಿದ ಆಯ್ಕೆಗಳಿಂದ ಸರಿಯಾದ ಉತ್ತರವನ್ನು ಆರಿಸಿ.",
+    "options": [
+     "ಹೇಳಿಕೆ I ಸರಿಯಾಗಿದೆ ಮತ್ತು ಹೇಳಿಕೆ II ಸರಿಯಾಗಿರುವುದಿಲ್ಲ",
+     "ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿವೆ",
+     "ಹೇಳಿಕೆ I ಮತ್ತು ಹೇಳಿಕೆ II ಎರಡೂ ಸರಿಯಾಗಿರುವುದಿಲ್ಲ",
+     "ಹೇಳಿಕೆ I ಸರಿಯಾಗಿರುವುದಿಲ್ಲ ಮತ್ತು ಹೇಳಿಕೆ II ಸರಿಯಾಗಿದೆ"
+    ],
+    "correct": 1,
+    "explanation": "ಹೇಳಿಕೆ I: ಮಳೆ ನೀರಿನ pH ಮೌಲ್ಯವನ್ನು ಗಮನಿಸಿದರೆ ಸಾಮಾನ್ಯ ಮಳೆ ನೀರು ಸಂಪೂರ್ಣ ತಟಸ್ಥ ಸ್ಥಿತಿಯಲ್ಲಿ ಇರುವುದಿಲ್ಲ (pH 7).",
+    "title_kn": "PYQ · KPSC SDA 2026 · Environment",
+    "tags": [
+     "pyq",
+     "KPSC SDA",
+     "Environment"
+    ]
+   }
   }
  ]
 }
