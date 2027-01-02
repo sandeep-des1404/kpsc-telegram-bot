@@ -22273,6 +22273,38 @@
      "Current Affairs"
     ]
    }
+  },
+  {
+   "id": 1157,
+   "ts": "2027-01-02T14:32:32.985803+00:00",
+   "type": "quiz",
+   "title_en": "ವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯ (WTO) ಕೃಷಿ ಒಪ್ಪಂದದ (Agreement on Agriculture - AoA) ಅಡಿಯಲ್",
+   "title_kn": "ವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆ ಮತ್ತು ಕೃಷಿ ಸಬ್ಸಿಡಿಗಳು",
+   "tags": [
+    "Economy",
+    "International Trade",
+    "WTO",
+    "Agreement on Agriculture"
+   ],
+   "link": "https://t.me/spardha_sandesha/1157",
+   "data": {
+    "question": "ವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯ (WTO) ಕೃಷಿ ಒಪ್ಪಂದದ (Agreement on Agriculture - AoA) ಅಡಿಯಲ್ಲಿ, ವ್ಯಾಪಾರವನ್ನು ವಿರೂಪಗೊಳಿಸದ (non-trade distorting) ಅಥವಾ ಕನಿಷ್ಠ ವಿರೂಪಗೊಳಿಸುವ ಸಬ್ಸಿಡಿಗಳನ್ನು ಯಾವ ಬಾಕ್ಸ್ (Box) ಅಡಿಯಲ್ಲಿ ವರ್ಗೀಕರಿಸಲಾಗಿದೆ?",
+    "options": [
+     "ಆಂಬರ್ ಬಾಕ್ಸ್ (Amber Box)",
+     "ಗ್ರೀನ್ ಬಾಕ್ಸ್ (Green Box)",
+     "ಬ್ಲೂ ಬಾಕ್ಸ್ (Blue Box)",
+     "ರೆಡ್ ಬಾಕ್ಸ್ (Red Box)"
+    ],
+    "correct": 1,
+    "explanation": "ವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯ (WTO) ನಿಯಮಗಳ ಪ್ರಕಾರ 'ಗ್ರೀನ್ ಬಾಕ್ಸ್' (Green Box) ಸಬ್ಸಿಡಿಗಳು ವ್ಯಾಪಾರವನ್ನು ವಿರೂಪಗೊಳಿಸುವುದಿಲ್ಲ. ಇವುಗಳ ಮೇಲೆ ಯಾವುದೇ ಹಣಕಾಸಿನ ಮಿತಿ (financial limit) ಇರುವುದಿಲ್ಲ. ಉದಾಹರಣೆಗೆ, ಕೃಷಿ ಸಂಶೋಧನೆ, ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ಪರಿಸರ ಸಂರಕ್ಷಣೆಗೆ ಸರ್ಕಾರ ನೀಡುವ ನೆರವು ಇದರಲ್ಲಿ ಸೇರಿದೆ.",
+    "title_kn": "ವಿಶ್ವ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆ ಮತ್ತು ಕೃಷಿ ಸಬ್ಸಿಡಿಗಳು",
+    "tags": [
+     "Economy",
+     "International Trade",
+     "WTO",
+     "Agreement on Agriculture"
+    ]
+   }
   }
  ]
 }
