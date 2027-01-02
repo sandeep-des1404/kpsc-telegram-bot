@@ -21756,6 +21756,47 @@
      "Polity"
     ]
    }
+  },
+  {
+   "id": 1133,
+   "ts": "2027-01-02T04:31:09.462295+00:00",
+   "type": "promo",
+   "title_en": "Karnataka Darpana 2026",
+   "title_kn": "ಕರ್ನಾಟಕ ದರ್ಪಣ 2026",
+   "tags": [
+    "promo"
+   ],
+   "link": "https://t.me/spardha_sandesha/1133"
+  },
+  {
+   "id": 1134,
+   "ts": "2027-01-02T04:31:20.738586+00:00",
+   "type": "quiz",
+   "title_en": "ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಭೌಗೋಳಿಕ ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು (Forest Cover) ಹೊಂ",
+   "title_kn": "ಕರ್ನಾಟಕದ ಅರಣ್ಯ ಸಂಪತ್ತು",
+   "tags": [
+    "Geography",
+    "Karnataka",
+    "Environment"
+   ],
+   "link": "https://t.me/spardha_sandesha/1134",
+   "data": {
+    "question": "ಕರ್ನಾಟಕದ ಯಾವ ಜಿಲ್ಲೆಯಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಭೌಗೋಳಿಕ ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು (Forest Cover) ಹೊಂದಲಾಗಿದೆ?",
+    "options": [
+     "ಉತ್ತರ ಕನ್ನಡ (Uttara Kannada)",
+     "ಶಿವಮೊಗ್ಗ (Shivamogga)",
+     "ಚಿಕ್ಕಮಗಳೂರು (Chikkamagaluru)",
+     "ಕೊಡಗು (Kodagu)"
+    ],
+    "correct": 0,
+    "explanation": "ಇಂಡಿಯಾ ಸ್ಟೇಟ್ ಆಫ್ ಫಾರೆಸ್ಟ್ ರಿಪೋರ್ಟ್ (ISFR) 2021 ರ ಪ್ರಕಾರ, ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲೆಯು ರಾಜ್ಯದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಭೌಗೋಳಿಕ ಅರಣ್ಯ ಪ್ರದೇಶವನ್ನು ಹೊಂದಿದೆ. ರಾಜ್ಯದ ಒಟ್ಟು ಅರಣ್ಯ ಪ್ರದೇಶದ ಶೇಕಡಾವಾರು ಪ್ರಮಾಣದಲ್ಲಿಯೂ ಇದು ಅಗ್ರಸ್ಥಾನದಲ್ಲಿದೆ.",
+    "title_kn": "ಕರ್ನಾಟಕದ ಅರಣ್ಯ ಸಂಪತ್ತು",
+    "tags": [
+     "Geography",
+     "Karnataka",
+     "Environment"
+    ]
+   }
   }
  ]
 }
